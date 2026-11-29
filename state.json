@@ -831,62 +831,6 @@
  ],
  "signals": [
   {
-   "t": 1795960489561,
-   "mint": "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump",
-   "sym": "Memeball",
-   "score": 64,
-   "priceNative": 0.00002301
-  },
-  {
-   "t": 1795960511529,
-   "mint": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
-   "sym": "MemeGuys",
-   "score": 73,
-   "priceNative": 0.000009255
-  },
-  {
-   "t": 1795960511529,
-   "mint": "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump",
-   "sym": "Memeball",
-   "score": 64,
-   "priceNative": 0.00002301
-  },
-  {
-   "t": 1795960548669,
-   "mint": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
-   "sym": "MemeGuys",
-   "score": 63,
-   "priceNative": 0.000009008
-  },
-  {
-   "t": 1795960575566,
-   "mint": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
-   "sym": "MemeGuys",
-   "score": 63,
-   "priceNative": 0.000009008
-  },
-  {
-   "t": 1795960602805,
-   "mint": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
-   "sym": "MemeGuys",
-   "score": 63,
-   "priceNative": 0.000008441
-  },
-  {
-   "t": 1795960615119,
-   "mint": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
-   "sym": "MemeGuys",
-   "score": 63,
-   "priceNative": 0.000008441
-  },
-  {
-   "t": 1795960615119,
-   "mint": "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump",
-   "sym": "Memeball",
-   "score": 63,
-   "priceNative": 0.0000231
-  },
-  {
    "t": 1795960637572,
    "mint": "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump",
    "sym": "Memeball",
@@ -7829,6 +7773,62 @@
    "sym": "CEO",
    "score": 66,
    "priceNative": 0.000006962
+  },
+  {
+   "t": 1795972116082,
+   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+   "sym": "CEO",
+   "score": 66,
+   "priceNative": 0.000006962
+  },
+  {
+   "t": 1795972173426,
+   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+   "sym": "CEO",
+   "score": 71,
+   "priceNative": 0.000007025
+  },
+  {
+   "t": 1795972196039,
+   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+   "sym": "CEO",
+   "score": 71,
+   "priceNative": 0.000007025
+  },
+  {
+   "t": 1795972218545,
+   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+   "sym": "CEO",
+   "score": 70,
+   "priceNative": 0.000007014
+  },
+  {
+   "t": 1795972241358,
+   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+   "sym": "CEO",
+   "score": 70,
+   "priceNative": 0.000006952
+  },
+  {
+   "t": 1795972264770,
+   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+   "sym": "CEO",
+   "score": 70,
+   "priceNative": 0.000006952
+  },
+  {
+   "t": 1795972286925,
+   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+   "sym": "CEO",
+   "score": 71,
+   "priceNative": 0.000006966
+  },
+  {
+   "t": 1795972309623,
+   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+   "sym": "CEO",
+   "score": 71,
+   "priceNative": 0.000006966
   }
  ],
  "alerts": [
@@ -9300,7 +9300,8 @@
     "pressione in acquisto"
    ],
    "last": 0,
-   "min": 0
+   "min": 0,
+   "p5": 0
   },
   {
    "id": "atp9wvy",
@@ -9318,8 +9319,9 @@
    "liq": 72119.12,
    "ageMin": 6.7,
    "why": [],
-   "last": -11.8,
-   "min": -11.8
+   "last": 78.8,
+   "min": -11.8,
+   "p5": 77.4
   }
  ],
  "grokLog": [],
@@ -9331,6 +9333,20 @@
  "halted": null,
  "seq": 689,
  "events": [
+  "17:13:18 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 287 veto",
+  "17:12:56 ORACLE   360 raccolti, 290 analizzati, 0 BUY, 288 veto",
+  "17:12:34 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 287 veto",
+  "17:12:12 ORACLE   360 raccolti, 284 analizzati, 0 BUY, 282 veto",
+  "17:11:49 ORACLE   360 raccolti, 296 analizzati, 1 BUY, 293 veto",
+  "17:11:26 ORACLE   360 raccolti, 290 analizzati, 1 BUY, 287 veto",
+  "17:11:04 ORACLE   360 raccolti, 294 analizzati, 1 BUY, 291 veto",
+  "17:10:41 ORACLE   360 raccolti, 294 analizzati, 1 BUY, 291 veto",
+  "17:10:18 ORACLE   360 raccolti, 291 analizzati, 1 BUY, 288 veto",
+  "17:09:56 ORACLE   360 raccolti, 293 analizzati, 1 BUY, 290 veto",
+  "17:09:33 ORACLE   360 raccolti, 291 analizzati, 1 BUY, 288 veto",
+  "17:09:10 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 287 veto",
+  "17:08:48 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 278 veto",
+  "17:08:36 ORACLE   360 raccolti, 298 analizzati, 1 BUY, 295 veto",
   "17:08:07 ORACLE   360 raccolti, 293 analizzati, 1 BUY, 290 veto",
   "17:07:40 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 283 veto",
   "17:07:10 QUARTER  SEGNALE $MoonBoy score 55 (semi-automatico)",
@@ -9616,21 +9632,7 @@
   "15:29:45 ORACLE   360 raccolti, 285 analizzati, 3 BUY, 282 veto",
   "15:29:23 ORACLE   360 raccolti, 289 analizzati, 3 BUY, 286 veto",
   "15:29:01 ORACLE   360 raccolti, 292 analizzati, 3 BUY, 289 veto",
-  "15:28:39 ORACLE   360 raccolti, 284 analizzati, 3 BUY, 281 veto",
-  "15:28:17 ORACLE   360 raccolti, 288 analizzati, 3 BUY, 285 veto",
-  "15:27:56 ORACLE   360 raccolti, 295 analizzati, 3 BUY, 292 veto",
-  "15:27:34 ORACLE   360 raccolti, 287 analizzati, 3 BUY, 284 veto",
-  "15:27:12 ORACLE   360 raccolti, 291 analizzati, 3 BUY, 288 veto",
-  "15:26:50 ORACLE   360 raccolti, 292 analizzati, 3 BUY, 289 veto",
-  "15:26:29 ORACLE   360 raccolti, 284 analizzati, 3 BUY, 281 veto",
-  "15:26:07 ORACLE   360 raccolti, 294 analizzati, 3 BUY, 291 veto",
-  "15:25:44 ORACLE   360 raccolti, 297 analizzati, 3 BUY, 294 veto",
-  "15:25:32 ORACLE   360 raccolti, 290 analizzati, 2 BUY, 287 veto",
-  "15:24:57 ORACLE   360 raccolti, 293 analizzati, 3 BUY, 290 veto",
-  "15:24:36 ORACLE   360 raccolti, 293 analizzati, 3 BUY, 290 veto",
-  "15:24:14 ORACLE   360 raccolti, 293 analizzati, 3 BUY, 290 veto",
-  "15:24:13 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)",
-  "15:23:53 ORACLE   360 raccolti, 292 analizzati, 3 BUY, 289 veto"
+  "15:28:39 ORACLE   360 raccolti, 284 analizzati, 3 BUY, 281 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
