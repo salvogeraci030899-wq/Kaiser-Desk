@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-11-29 21:49 UTC · in esecuzione da 7.0 giorni · 520 run
+Aggiornato: 2026-11-29 21:53 UTC · in esecuzione da 7.0 giorni · 520 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-11-29 21:49 UTC · in esecuzione da 7.0 giorni · 520 run
 | Cassa | 5.9317 SOL |
 | Trade chiusi | 19 |
 | Win rate | 32% |
-| P&L realizzato | -0.0683 SOL (~$-4.83) |
+| P&L realizzato | -0.0683 SOL (~$-4.82) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.72 |
 | Circuit breaker | no |
@@ -59,20 +59,20 @@ Diagnosi dei prezzi: 3 trade chiusi con le letture registrate, 0 con almeno un c
 | Prendo chiusi | 19 di 50, netto medio -2.9% (intervallo -14.0% / +8.2%), in utile 31.6% |
 | Scarto simulati chiusi | 3, netto medio -38.0% (intervallo -102.1% / +26.1%), in utile 33.3%; ancora aperti 0 |
 | Prendo meno Scarto (limite inferiore) | +35.0% (-30.0%) |
-| Avvisi senza risposta | 52 |
+| Avvisi senza risposta | 50 |
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 370166 lanci noti, 64214 creatori; 123 Coin in fascia alta viste (105 creatori), 45 raddoppiate (37 creatori). Creatore trovato: tabella 133, richiesta esterna 0, sconosciuto 0.
-Richieste esterne per il creatore: nessuna ancora.
+Memoria: 370311 lanci noti, 64241 creatori; 125 Coin in fascia alta viste (107 creatori), 45 raddoppiate (37 creatori). Creatore trovato: tabella 146, richiesta esterna 1, sconosciuto 0.
+Richieste esterne per il creatore: pump v3: 0 riuscite, 1 fallite (ultimo errore: HTTP 404); pump v1: 0 riuscite, 1 fallite (ultimo errore: HTTP 530); jupiter: 1 riuscite, 0 fallite.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
 |---|---|---|---|---|
-| 500K-1M | 53 | 4 / 2 | 18 | -2.0% |
-| 1M-2M | 7 | 0 / 1 | 1 | -19.6% |
+| 500K-1M | 52 | 4 / 2 | 18 | -2.0% |
+| 1M-2M | 8 | 0 / 1 | 1 | -19.6% |
 | 2M+ | 0 | 0 / 0 | 0 | n/d |
 
-Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 11-26: 20 / 20; 11-27: 21 / 18; 11-28: 24 / 21; 11-29: 17 / 16.
+Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 11-26: 20 / 20; 11-27: 21 / 18; 11-28: 24 / 21; 11-29: 19 / 18.
 
 ## Uscite per motivo
 | Motivo | Trade | P&L SOL |
@@ -106,6 +106,19 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+21:53:59 SCRIBE   fine run · trade 19 · win 32% · P&L -0.0683 SOL · equity 5.9317 SOL
+21:53:51 ORACLE   360 raccolti, 301 analizzati, 1 BUY, 299 veto
+21:53:38 ORACLE   360 raccolti, 308 analizzati, 1 BUY, 306 veto
+21:53:11 QUARTER  SEGNALE $JENSEN score 72 (semi-automatico)
+21:53:11 ORACLE   360 raccolti, 303 analizzati, 1 BUY, 301 veto
+21:52:47 QUARTER  SEGNALE $Fortnite2 score 61 (semi-automatico)
+21:52:47 ORACLE   360 raccolti, 312 analizzati, 1 BUY, 310 veto
+21:52:09 ORACLE   360 raccolti, 308 analizzati, 1 BUY, 307 veto
+21:51:47 ORACLE   360 raccolti, 299 analizzati, 1 BUY, 298 veto
+21:51:25 ORACLE   360 raccolti, 303 analizzati, 1 BUY, 302 veto
+21:51:03 ORACLE   360 raccolti, 299 analizzati, 1 BUY, 298 veto
+21:50:42 ORACLE   360 raccolti, 287 analizzati, 1 BUY, 286 veto
+21:50:19 ORACLE   360 raccolti, 302 analizzati, 1 BUY, 301 veto
 21:49:57 ORACLE   360 raccolti, 303 analizzati, 1 BUY, 302 veto
 21:49:35 ORACLE   360 raccolti, 293 analizzati, 1 BUY, 292 veto
 21:49:12 ORACLE   360 raccolti, 305 analizzati, 1 BUY, 304 veto
@@ -133,19 +146,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 21:41:13 ORACLE   360 raccolti, 304 analizzati, 1 BUY, 303 veto
 21:40:51 ORACLE   360 raccolti, 303 analizzati, 1 BUY, 302 veto
 21:40:29 ORACLE   360 raccolti, 288 analizzati, 1 BUY, 286 veto
-21:40:07 ORACLE   360 raccolti, 299 analizzati, 1 BUY, 297 veto
-21:39:44 ORACLE   360 raccolti, 302 analizzati, 1 BUY, 301 veto
-21:39:22 ORACLE   360 raccolti, 294 analizzati, 1 BUY, 292 veto
-21:39:09 QUARTER  SEGNALE $Fortnite2 score 62 (semi-automatico)
-21:39:09 ORACLE   360 raccolti, 294 analizzati, 1 BUY, 292 veto
-21:38:32 ORACLE   360 raccolti, 297 analizzati, 1 BUY, 296 veto
-21:38:10 ORACLE   360 raccolti, 291 analizzati, 1 BUY, 290 veto
-21:37:48 ORACLE   360 raccolti, 293 analizzati, 1 BUY, 292 veto
-21:37:27 ORACLE   360 raccolti, 295 analizzati, 1 BUY, 294 veto
-21:37:04 ORACLE   360 raccolti, 294 analizzati, 1 BUY, 293 veto
-21:36:42 ORACLE   360 raccolti, 294 analizzati, 1 BUY, 293 veto
-21:36:21 ORACLE   360 raccolti, 296 analizzati, 1 BUY, 295 veto
-21:35:59 ORACLE   360 raccolti, 290 analizzati, 1 BUY, 289 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
