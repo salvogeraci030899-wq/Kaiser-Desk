@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-11-29 08:14 UTC · in esecuzione da 6.4 giorni · 504 run
+Aggiornato: 2026-11-29 08:20 UTC · in esecuzione da 6.4 giorni · 504 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-11-29 08:14 UTC · in esecuzione da 6.4 giorni · 504 run
 | Cassa | 5.9317 SOL |
 | Trade chiusi | 19 |
 | Win rate | 32% |
-| P&L realizzato | -0.0683 SOL (~$-4.84) |
+| P&L realizzato | -0.0683 SOL (~$-4.83) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.72 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 3 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 347969 lanci noti, 60602 creatori; 115 Coin in fascia alta viste (98 creatori), 41 raddoppiate (33 creatori). Creatore trovato: tabella 291, richiesta esterna 0, sconosciuto 0.
+Memoria: 348074 lanci noti, 60613 creatori; 115 Coin in fascia alta viste (98 creatori), 41 raddoppiate (33 creatori). Creatore trovato: tabella 336, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -106,6 +106,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+08:19:50 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 284 veto
+08:19:26 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 289 veto
+08:19:13 ORACLE   360 raccolti, 294 analizzati, 0 BUY, 291 veto
+08:18:58 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 286 veto
+08:18:43 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 282 veto
+08:18:16 ORACLE   360 raccolti, 293 analizzati, 0 BUY, 290 veto
+08:17:53 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 283 veto
+08:17:38 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 282 veto
+08:17:11 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 276 veto
+08:16:48 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 276 veto
+08:16:24 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 274 veto
+08:16:11 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 283 veto
+08:15:54 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 278 veto
+08:15:28 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 286 veto
+08:15:15 ORACLE   360 raccolti, 284 analizzati, 0 BUY, 281 veto
 08:14:48 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 289 veto
 08:14:24 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 286 veto
 08:14:09 ORACLE   360 raccolti, 284 analizzati, 0 BUY, 281 veto
@@ -131,21 +146,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 08:07:08 ORACLE   360 raccolti, 294 analizzati, 0 BUY, 291 veto
 08:06:43 ORACLE   360 raccolti, 298 analizzati, 0 BUY, 295 veto
 08:06:19 ORACLE   360 raccolti, 296 analizzati, 0 BUY, 293 veto
-08:06:04 ORACLE   360 raccolti, 300 analizzati, 0 BUY, 297 veto
-08:05:47 ORACLE   360 raccolti, 294 analizzati, 0 BUY, 291 veto
-08:05:31 ORACLE   360 raccolti, 302 analizzati, 0 BUY, 299 veto
-08:05:06 ORACLE   360 raccolti, 299 analizzati, 0 BUY, 296 veto
-08:04:42 ORACLE   360 raccolti, 298 analizzati, 0 BUY, 295 veto
-08:04:18 ORACLE   360 raccolti, 294 analizzati, 0 BUY, 291 veto
-08:04:05 ORACLE   360 raccolti, 299 analizzati, 0 BUY, 296 veto
-08:03:39 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 292 veto
-08:03:15 ORACLE   360 raccolti, 302 analizzati, 0 BUY, 299 veto
-08:02:50 ORACLE   360 raccolti, 297 analizzati, 0 BUY, 294 veto
-08:02:26 ORACLE   360 raccolti, 298 analizzati, 0 BUY, 295 veto
-08:02:03 ORACLE   360 raccolti, 299 analizzati, 0 BUY, 296 veto
-08:01:38 ORACLE   360 raccolti, 301 analizzati, 0 BUY, 298 veto
-08:01:14 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 292 veto
-08:00:51 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 292 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
