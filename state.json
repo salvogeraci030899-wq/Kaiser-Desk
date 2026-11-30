@@ -7833,30 +7833,6 @@
  ],
  "alerts": [
   {
-   "id": "atp4cdm",
-   "band": "500K-1M",
-   "cr": "3Yqb4snq9rtmethzQ1w6QdCMpco6QEfHj7FGcUtuRM4n",
-   "cline": "creatore: 1 Coin in fascia alta, 0 raddoppiate; 1 token lanciati, 0 arrivati in alto",
-   "t": 1795712170945,
-   "mint": "57sCZ82FwS5Dfs7FN9nshtU5Mkb3w1dqhmPUuCPvpump",
-   "sym": "MSTR",
-   "name": "Meme Stock Treasury Reserve",
-   "score": 86,
-   "pair": "4AnnBv33wongAykjf1JeLU6LzfmU1tTHsznNhtwwRabk",
-   "priceNative": 0.000007331,
-   "mc": 519423,
-   "liq": 50325.88,
-   "ageMin": 14.8,
-   "why": [
-    "turnover 4.3x/h",
-    "pressione in acquisto"
-   ],
-   "last": -20.1,
-   "min": -91.8,
-   "p5": -51.6,
-   "p15": -20.1
-  },
-  {
    "id": "atp4d75",
    "band": "500K-1M",
    "cr": "Hdt2rhT1DdKh9vCSoypSqjbxTWepX2CvKyfAKLZyYfZx",
@@ -9351,6 +9327,27 @@
    },
    "p5": 47,
    "p15": 16.5
+  },
+  {
+   "id": "atpajsg",
+   "band": "500K-1M",
+   "cr": "FsAoCof5DfVtxfLyiZHuj2LCt9w1aQaLxbcacGbWUq2r",
+   "cline": "creatore: 1 Coin in fascia alta, 0 raddoppiate",
+   "t": 1796001712218,
+   "mint": "3VbmhAbgRYskVGYb95RCNL8oeJDvpYznjUWJYT3hASCy",
+   "sym": "CLAUDIA",
+   "name": "Claudia",
+   "score": 71,
+   "pair": "FW5XKBiq1aDE9FnKZ3AMhn3W24igHBxzvz6AX7QQGm3F",
+   "priceNative": 0.000007324,
+   "mc": 525600,
+   "liq": 50214.45,
+   "ageMin": 4.9,
+   "why": [
+    "pressione in acquisto"
+   ],
+   "last": 4.2,
+   "min": -2.7
   }
  ],
  "grokLog": [],
@@ -9362,6 +9359,20 @@
  "halted": null,
  "seq": 689,
  "events": [
+  "01:25:22 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 270 veto",
+  "01:24:58 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 274 veto",
+  "01:24:35 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 274 veto",
+  "01:24:12 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 269 veto",
+  "01:23:48 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 267 veto",
+  "01:23:25 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 264 veto",
+  "01:23:01 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 269 veto",
+  "01:22:38 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 268 veto",
+  "01:22:15 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 263 veto",
+  "01:21:52 QUARTER  SEGNALE $CLAUDIA score 71 (semi-automatico)",
+  "01:21:52 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 265 veto",
+  "01:21:28 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 273 veto",
+  "01:21:06 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 261 veto",
+  "01:20:42 ORACLE   344 raccolti, 263 analizzati, 0 BUY, 260 veto",
   "01:20:19 ORACLE   333 raccolti, 246 analizzati, 0 BUY, 243 veto",
   "01:19:56 ORACLE   326 raccolti, 234 analizzati, 0 BUY, 231 veto",
   "01:19:33 ORACLE   303 raccolti, 224 analizzati, 0 BUY, 221 veto",
@@ -9647,21 +9658,7 @@
   "23:36:29 ORACLE   250 raccolti, 180 analizzati, 2 BUY, 176 veto",
   "23:36:07 ORACLE   242 raccolti, 179 analizzati, 1 BUY, 176 veto",
   "23:35:55 ORACLE   208 raccolti, 157 analizzati, 1 BUY, 153 veto",
-  "23:35:27 ORACLE   200 raccolti, 147 analizzati, 1 BUY, 143 veto",
-  "23:34:53 ORACLE   198 raccolti, 147 analizzati, 1 BUY, 144 veto",
-  "23:34:51 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com",
-  "23:34:51 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper",
-  "23:34:50 KAISER   run #523 · 0 posizioni · equity 5.9317 SOL · GMGN spenta (nessuna chiave) · Grok off",
-  "23:34:50 CREATORI memoria: 373070 lanci, 64781 creatori, 128 Coin in fascia alta",
-  "23:34:36 SCRIBE   fine run · trade 19 · win 32% · P&L -0.0683 SOL · equity 5.9317 SOL",
-  "23:34:30 ORACLE   360 raccolti, 289 analizzati, 1 BUY, 286 veto",
-  "23:34:07 ORACLE   360 raccolti, 300 analizzati, 2 BUY, 297 veto",
-  "23:33:45 ORACLE   360 raccolti, 298 analizzati, 2 BUY, 295 veto",
-  "23:33:24 ORACLE   360 raccolti, 297 analizzati, 2 BUY, 294 veto",
-  "23:33:01 ORACLE   360 raccolti, 294 analizzati, 2 BUY, 291 veto",
-  "23:32:39 ORACLE   360 raccolti, 298 analizzati, 2 BUY, 295 veto",
-  "23:32:18 ORACLE   360 raccolti, 294 analizzati, 3 BUY, 290 veto",
-  "23:31:55 ORACLE   360 raccolti, 300 analizzati, 3 BUY, 296 veto"
+  "23:35:27 ORACLE   200 raccolti, 147 analizzati, 1 BUY, 143 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -22226,22 +22223,24 @@
    ]
   },
   "2026-11-30": {
-   "c": 6,
-   "nv": 5,
+   "c": 7,
+   "nv": 6,
    "m": [
     "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
     "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
     "ZeKpt3PBnfBixyEWRpq8bxYibYsa3tPP8iFo459X9sf",
     "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
     "2o1xCq4KmuJRnAUeZd4jNGYA9EawDT5o3TkrH99GaGZP",
-    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump"
+    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump",
+    "3VbmhAbgRYskVGYb95RCNL8oeJDvpYznjUWJYT3hASCy"
    ],
    "q": [
     "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
     "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
     "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
     "ZeKpt3PBnfBixyEWRpq8bxYibYsa3tPP8iFo459X9sf",
-    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump"
+    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump",
+    "3VbmhAbgRYskVGYb95RCNL8oeJDvpYznjUWJYT3hASCy"
    ]
   }
  },
