@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-11-30 18:00 UTC · in esecuzione da 7.8 giorni · 544 run
+Aggiornato: 2026-11-30 18:06 UTC · in esecuzione da 7.8 giorni · 545 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-11-30 18:00 UTC · in esecuzione da 7.8 giorni · 544 run
 | Cassa | 5.9317 SOL |
 | Trade chiusi | 19 |
 | Win rate | 32% |
-| P&L realizzato | -0.0683 SOL (~$-4.84) |
+| P&L realizzato | -0.0683 SOL (~$-4.83) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.72 |
 | Circuit breaker | no |
@@ -59,11 +59,11 @@ Diagnosi dei prezzi: 3 trade chiusi con le letture registrate, 0 con almeno un c
 | Prendo chiusi | 19 di 50, netto medio -2.9% (intervallo -14.0% / +8.2%), in utile 31.6% |
 | Scarto simulati chiusi | 3, netto medio -42.5% (intervallo -105.5% / +20.4%), in utile 33.3%; ancora aperti 0 |
 | Prendo meno Scarto (limite inferiore) | +39.6% (-24.3%) |
-| Avvisi senza risposta | 55 |
+| Avvisi senza risposta | 54 |
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 401138 lanci noti, 69398 creatori; 147 Coin in fascia alta viste (124 creatori), 48 raddoppiate (39 creatori). Creatore trovato: tabella 232, richiesta esterna 0, sconosciuto 0.
+Memoria: 401320 lanci noti, 69446 creatori; 148 Coin in fascia alta viste (124 creatori), 48 raddoppiate (39 creatori). Creatore trovato: tabella 32, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -72,7 +72,7 @@ Richieste esterne per il creatore: nessuna ancora.
 | 1M-2M | 11 | 0 / 1 | 1 | -19.6% |
 | 2M+ | 0 | 0 / 0 | 0 | n/d |
 
-Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 11-27: 21 / 18; 11-28: 24 / 21; 11-29: 23 / 22; 11-30: 23 / 15.
+Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 11-27: 21 / 18; 11-28: 24 / 21; 11-29: 23 / 22; 11-30: 24 / 16.
 
 ## Uscite per motivo
 | Motivo | Trade | P&L SOL |
@@ -106,6 +106,27 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+18:06:35 ORACLE   360 raccolti, 249 analizzati, 1 BUY, 247 veto
+18:06:09 ORACLE   360 raccolti, 237 analizzati, 1 BUY, 235 veto
+18:05:46 ORACLE   360 raccolti, 256 analizzati, 1 BUY, 254 veto
+18:05:22 ORACLE   353 raccolti, 243 analizzati, 2 BUY, 240 veto
+18:05:07 QUARTER  SEGNALE $INF score 81 (semi-automatico)
+18:05:07 ORACLE   350 raccolti, 241 analizzati, 2 BUY, 238 veto
+18:04:42 ORACLE   319 raccolti, 215 analizzati, 1 BUY, 213 veto
+18:04:30 ORACLE   308 raccolti, 199 analizzati, 1 BUY, 197 veto
+18:04:03 ORACLE   296 raccolti, 192 analizzati, 1 BUY, 190 veto
+18:03:52 ORACLE   295 raccolti, 192 analizzati, 1 BUY, 190 veto
+18:03:22 ORACLE   267 raccolti, 151 analizzati, 1 BUY, 149 veto
+18:02:59 ORACLE   251 raccolti, 150 analizzati, 1 BUY, 148 veto
+18:02:47 ORACLE   243 raccolti, 130 analizzati, 1 BUY, 128 veto
+18:02:47 SCOUT    DexScreener errore: This operation was aborted
+18:02:09 ORACLE   210 raccolti, 129 analizzati, 1 BUY, 127 veto
+18:01:47 ORACLE   201 raccolti, 112 analizzati, 1 BUY, 110 veto
+18:01:24 ORACLE   197 raccolti, 112 analizzati, 1 BUY, 110 veto
+18:01:21 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
+18:01:20 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
+18:01:20 KAISER   run #545 · 0 posizioni · equity 5.9317 SOL · GMGN spenta (nessuna chiave) · Grok off
+18:01:20 CREATORI memoria: 401138 lanci, 69398 creatori, 147 Coin in fascia alta
 18:00:51 SCRIBE   fine run · trade 19 · win 32% · P&L -0.0683 SOL · equity 5.9317 SOL
 18:00:44 ORACLE   360 raccolti, 217 analizzati, 1 BUY, 215 veto
 18:00:28 ORACLE   360 raccolti, 219 analizzati, 1 BUY, 217 veto
@@ -125,27 +146,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 17:55:31 ORACLE   360 raccolti, 257 analizzati, 1 BUY, 255 veto
 17:55:08 ORACLE   360 raccolti, 258 analizzati, 1 BUY, 256 veto
 17:54:55 ORACLE   360 raccolti, 257 analizzati, 1 BUY, 255 veto
-17:54:28 ORACLE   360 raccolti, 259 analizzati, 1 BUY, 258 veto
-17:54:05 ORACLE   360 raccolti, 257 analizzati, 1 BUY, 256 veto
-17:53:42 ORACLE   360 raccolti, 254 analizzati, 1 BUY, 253 veto
-17:53:30 ORACLE   360 raccolti, 258 analizzati, 1 BUY, 257 veto
-17:53:04 ORACLE   360 raccolti, 255 analizzati, 1 BUY, 254 veto
-17:52:41 ORACLE   360 raccolti, 256 analizzati, 1 BUY, 255 veto
-17:52:19 ORACLE   360 raccolti, 243 analizzati, 1 BUY, 242 veto
-17:51:56 ORACLE   360 raccolti, 243 analizzati, 1 BUY, 242 veto
-17:51:44 ORACLE   360 raccolti, 244 analizzati, 1 BUY, 243 veto
-17:51:18 ORACLE   360 raccolti, 236 analizzati, 1 BUY, 235 veto
-17:51:05 ORACLE   360 raccolti, 247 analizzati, 1 BUY, 246 veto
-17:50:50 ORACLE   360 raccolti, 251 analizzati, 1 BUY, 250 veto
-17:50:25 ORACLE   360 raccolti, 227 analizzati, 1 BUY, 226 veto
-17:50:01 ORACLE   360 raccolti, 251 analizzati, 1 BUY, 250 veto
-17:49:38 ORACLE   360 raccolti, 256 analizzati, 1 BUY, 255 veto
-17:49:16 ORACLE   360 raccolti, 239 analizzati, 1 BUY, 238 veto
-17:48:53 ORACLE   360 raccolti, 251 analizzati, 1 BUY, 250 veto
-17:48:30 ORACLE   360 raccolti, 255 analizzati, 1 BUY, 254 veto
-17:48:07 ORACLE   360 raccolti, 224 analizzati, 1 BUY, 223 veto
-17:47:44 ORACLE   360 raccolti, 236 analizzati, 1 BUY, 235 veto
-17:47:31 ORACLE   360 raccolti, 236 analizzati, 1 BUY, 235 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
