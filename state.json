@@ -831,48 +831,6 @@
  ],
  "signals": [
   {
-   "t": 1796043242629,
-   "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-   "sym": "STEADY",
-   "score": 68,
-   "priceNative": 0.00001044
-  },
-  {
-   "t": 1796043264341,
-   "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
-   "sym": "GROKTIMUS",
-   "score": 74,
-   "priceNative": 0.00002137
-  },
-  {
-   "t": 1796043264341,
-   "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-   "sym": "STEADY",
-   "score": 63,
-   "priceNative": 0.0000111
-  },
-  {
-   "t": 1796043286078,
-   "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
-   "sym": "GROKTIMUS",
-   "score": 74,
-   "priceNative": 0.00002137
-  },
-  {
-   "t": 1796043286078,
-   "mint": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
-   "sym": "Fortnite2",
-   "score": 68,
-   "priceNative": 0.000009096
-  },
-  {
-   "t": 1796043286078,
-   "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-   "sym": "STEADY",
-   "score": 63,
-   "priceNative": 0.0000111
-  },
-  {
    "t": 1796043308644,
    "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
    "sym": "GROKTIMUS",
@@ -7829,6 +7787,48 @@
    "sym": "GROKTIMUS",
    "score": 70,
    "priceNative": 0.00001506
+  },
+  {
+   "t": 1796057039186,
+   "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+   "sym": "GROKTIMUS",
+   "score": 69,
+   "priceNative": 0.00001583
+  },
+  {
+   "t": 1796057061497,
+   "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+   "sym": "GROKTIMUS",
+   "score": 69,
+   "priceNative": 0.00001583
+  },
+  {
+   "t": 1796057083960,
+   "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+   "sym": "GROKTIMUS",
+   "score": 69,
+   "priceNative": 0.00001622
+  },
+  {
+   "t": 1796057106913,
+   "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+   "sym": "GROKTIMUS",
+   "score": 69,
+   "priceNative": 0.00001622
+  },
+  {
+   "t": 1796057129901,
+   "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+   "sym": "GROKTIMUS",
+   "score": 68,
+   "priceNative": 0.00001627
+  },
+  {
+   "t": 1796057152389,
+   "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+   "sym": "GROKTIMUS",
+   "score": 68,
+   "priceNative": 0.00001627
   }
  ],
  "alerts": [
@@ -9310,9 +9310,10 @@
    "why": [
     "turnover 8.7x/h"
    ],
-   "last": -5.2,
-   "min": -11.4,
-   "p5": -4.9
+   "last": -19,
+   "min": -19,
+   "p5": -4.9,
+   "p15": -19
   }
  ],
  "grokLog": [],
@@ -9324,6 +9325,20 @@
  "halted": null,
  "seq": 689,
  "events": [
+  "16:45:52 ORACLE   360 raccolti, 263 analizzati, 1 BUY, 261 veto",
+  "16:45:29 ORACLE   360 raccolti, 274 analizzati, 1 BUY, 272 veto",
+  "16:45:06 ORACLE   360 raccolti, 268 analizzati, 1 BUY, 266 veto",
+  "16:44:43 ORACLE   360 raccolti, 284 analizzati, 1 BUY, 282 veto",
+  "16:44:21 ORACLE   360 raccolti, 282 analizzati, 1 BUY, 280 veto",
+  "16:43:59 ORACLE   360 raccolti, 285 analizzati, 1 BUY, 283 veto",
+  "16:43:36 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 267 veto",
+  "16:43:13 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 272 veto",
+  "16:42:51 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 275 veto",
+  "16:42:29 ORACLE   360 raccolti, 290 analizzati, 0 BUY, 288 veto",
+  "16:42:06 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 281 veto",
+  "16:41:43 ORACLE   360 raccolti, 260 analizzati, 0 BUY, 258 veto",
+  "16:41:21 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 276 veto",
+  "16:40:56 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 276 veto",
   "16:40:34 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 267 veto",
   "16:40:11 ORACLE   360 raccolti, 293 analizzati, 1 BUY, 291 veto",
   "16:39:48 ORACLE   360 raccolti, 287 analizzati, 1 BUY, 285 veto",
@@ -9609,21 +9624,7 @@
   "15:00:14 ORACLE   360 raccolti, 245 analizzati, 3 BUY, 242 veto",
   "14:59:47 ORACLE   360 raccolti, 249 analizzati, 3 BUY, 246 veto",
   "14:59:24 ORACLE   360 raccolti, 231 analizzati, 3 BUY, 228 veto",
-  "14:59:02 ORACLE   360 raccolti, 243 analizzati, 3 BUY, 240 veto",
-  "14:58:40 ORACLE   360 raccolti, 257 analizzati, 3 BUY, 254 veto",
-  "14:58:18 ORACLE   360 raccolti, 246 analizzati, 3 BUY, 243 veto",
-  "14:57:56 ORACLE   360 raccolti, 260 analizzati, 2 BUY, 257 veto",
-  "14:57:33 ORACLE   360 raccolti, 255 analizzati, 2 BUY, 252 veto",
-  "14:57:11 ORACLE   360 raccolti, 254 analizzati, 2 BUY, 251 veto",
-  "14:56:49 ORACLE   360 raccolti, 252 analizzati, 2 BUY, 249 veto",
-  "14:56:27 ORACLE   360 raccolti, 252 analizzati, 1 BUY, 250 veto",
-  "14:56:05 ORACLE   360 raccolti, 255 analizzati, 1 BUY, 253 veto",
-  "14:55:42 ORACLE   360 raccolti, 262 analizzati, 1 BUY, 260 veto",
-  "14:55:20 ORACLE   360 raccolti, 265 analizzati, 1 BUY, 263 veto",
-  "14:54:58 ORACLE   360 raccolti, 264 analizzati, 1 BUY, 262 veto",
-  "14:54:53 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com",
-  "14:54:36 ORACLE   360 raccolti, 273 analizzati, 1 BUY, 271 veto",
-  "14:54:13 ORACLE   360 raccolti, 265 analizzati, 1 BUY, 263 veto"
+  "14:59:02 ORACLE   360 raccolti, 243 analizzati, 3 BUY, 240 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
