@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-01 03:19 UTC · in esecuzione da 8.2 giorni · 556 run
+Aggiornato: 2026-12-01 03:24 UTC · in esecuzione da 8.2 giorni · 556 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-01 03:19 UTC · in esecuzione da 8.2 giorni · 556 run
 | Cassa | 5.9317 SOL |
 | Trade chiusi | 19 |
 | Win rate | 32% |
-| P&L realizzato | -0.0683 SOL (~$-5.02) |
+| P&L realizzato | -0.0683 SOL (~$-5.04) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.72 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 3 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 420679 lanci noti, 72701 creatori; 155 Coin in fascia alta viste (128 creatori), 49 raddoppiate (40 creatori). Creatore trovato: tabella 42, richiesta esterna 0, sconosciuto 0.
+Memoria: 420785 lanci noti, 72720 creatori; 155 Coin in fascia alta viste (128 creatori), 49 raddoppiate (40 creatori). Creatore trovato: tabella 84, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -106,6 +106,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+03:24:44 ORACLE   360 raccolti, 287 analizzati, 3 BUY, 284 veto
+03:24:19 ORACLE   360 raccolti, 286 analizzati, 3 BUY, 283 veto
+03:23:54 ORACLE   360 raccolti, 270 analizzati, 3 BUY, 267 veto
+03:23:32 ORACLE   360 raccolti, 283 analizzati, 3 BUY, 280 veto
+03:23:08 ORACLE   360 raccolti, 284 analizzati, 3 BUY, 281 veto
+03:22:44 ORACLE   360 raccolti, 281 analizzati, 3 BUY, 278 veto
+03:22:22 ORACLE   360 raccolti, 285 analizzati, 3 BUY, 282 veto
+03:22:00 ORACLE   360 raccolti, 277 analizzati, 3 BUY, 274 veto
+03:21:35 ORACLE   360 raccolti, 275 analizzati, 3 BUY, 272 veto
+03:21:31 SCOUT    gecko top: HTTP 429 (riuso l'ultimo elenco)
+03:21:20 ORACLE   360 raccolti, 277 analizzati, 3 BUY, 274 veto
+03:20:55 ORACLE   360 raccolti, 277 analizzati, 3 BUY, 274 veto
+03:20:41 ORACLE   360 raccolti, 276 analizzati, 3 BUY, 273 veto
+03:20:25 ORACLE   360 raccolti, 277 analizzati, 3 BUY, 274 veto
+03:19:59 ORACLE   352 raccolti, 274 analizzati, 3 BUY, 271 veto
 03:19:36 ORACLE   343 raccolti, 265 analizzati, 3 BUY, 262 veto
 03:19:14 ORACLE   342 raccolti, 254 analizzati, 3 BUY, 251 veto
 03:19:01 ORACLE   325 raccolti, 251 analizzati, 3 BUY, 248 veto
@@ -131,21 +146,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 03:13:38 ORACLE   360 raccolti, 279 analizzati, 3 BUY, 276 veto
 03:13:11 ORACLE   360 raccolti, 282 analizzati, 3 BUY, 279 veto
 03:12:47 ORACLE   360 raccolti, 278 analizzati, 3 BUY, 275 veto
-03:12:35 ORACLE   360 raccolti, 281 analizzati, 3 BUY, 278 veto
-03:12:10 ORACLE   360 raccolti, 287 analizzati, 3 BUY, 284 veto
-03:11:46 ORACLE   360 raccolti, 282 analizzati, 3 BUY, 279 veto
-03:11:21 ORACLE   360 raccolti, 289 analizzati, 3 BUY, 286 veto
-03:10:57 ORACLE   360 raccolti, 286 analizzati, 3 BUY, 283 veto
-03:10:32 ORACLE   360 raccolti, 287 analizzati, 3 BUY, 284 veto
-03:10:09 ORACLE   360 raccolti, 288 analizzati, 3 BUY, 285 veto
-03:09:45 ORACLE   360 raccolti, 287 analizzati, 3 BUY, 284 veto
-03:09:21 ORACLE   360 raccolti, 280 analizzati, 3 BUY, 277 veto
-03:09:08 ORACLE   360 raccolti, 281 analizzati, 3 BUY, 278 veto
-03:08:51 ORACLE   360 raccolti, 284 analizzati, 3 BUY, 281 veto
-03:08:33 ORACLE   360 raccolti, 275 analizzati, 3 BUY, 272 veto
-03:08:17 ORACLE   360 raccolti, 272 analizzati, 3 BUY, 269 veto
-03:07:52 ORACLE   360 raccolti, 275 analizzati, 3 BUY, 272 veto
-03:07:29 ORACLE   360 raccolti, 278 analizzati, 3 BUY, 275 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
