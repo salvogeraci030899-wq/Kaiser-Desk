@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-01 17:55 UTC · in esecuzione da 8.8 giorni · 573 run
+Aggiornato: 2026-12-01 18:00 UTC · in esecuzione da 8.8 giorni · 573 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-01 17:55 UTC · in esecuzione da 8.8 giorni · 573 run
 | Cassa | 5.9317 SOL |
 | Trade chiusi | 19 |
 | Win rate | 32% |
-| P&L realizzato | -0.0683 SOL (~$-5.00) |
+| P&L realizzato | -0.0683 SOL (~$-4.99) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.72 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 3 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 444430 lanci noti, 76144 creatori; 158 Coin in fascia alta viste (131 creatori), 51 raddoppiate (42 creatori). Creatore trovato: tabella 190, richiesta esterna 0, sconosciuto 0.
+Memoria: 444638 lanci noti, 76164 creatori; 158 Coin in fascia alta viste (131 creatori), 51 raddoppiate (42 creatori). Creatore trovato: tabella 220, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -106,6 +106,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+18:00:11 ORACLE   360 raccolti, 260 analizzati, 2 BUY, 258 veto
+17:59:59 ORACLE   360 raccolti, 258 analizzati, 2 BUY, 256 veto
+17:59:41 ORACLE   360 raccolti, 259 analizzati, 2 BUY, 257 veto
+17:59:14 ORACLE   360 raccolti, 257 analizzati, 2 BUY, 255 veto
+17:59:00 ORACLE   360 raccolti, 257 analizzati, 2 BUY, 255 veto
+17:58:32 ORACLE   360 raccolti, 258 analizzati, 2 BUY, 256 veto
+17:58:19 ORACLE   360 raccolti, 255 analizzati, 2 BUY, 253 veto
+17:57:51 ORACLE   360 raccolti, 257 analizzati, 2 BUY, 255 veto
+17:57:37 ORACLE   360 raccolti, 256 analizzati, 2 BUY, 254 veto
+17:57:12 ORACLE   360 raccolti, 259 analizzati, 2 BUY, 257 veto
+17:57:00 ORACLE   360 raccolti, 249 analizzati, 2 BUY, 247 veto
+17:56:32 ORACLE   360 raccolti, 271 analizzati, 2 BUY, 269 veto
+17:56:09 ORACLE   360 raccolti, 267 analizzati, 2 BUY, 265 veto
+17:55:45 ORACLE   360 raccolti, 268 analizzati, 2 BUY, 266 veto
+17:55:33 ORACLE   360 raccolti, 282 analizzati, 2 BUY, 280 veto
 17:55:06 ORACLE   360 raccolti, 281 analizzati, 2 BUY, 279 veto
 17:54:44 ORACLE   360 raccolti, 275 analizzati, 2 BUY, 273 veto
 17:54:22 ORACLE   360 raccolti, 277 analizzati, 2 BUY, 275 veto
@@ -131,21 +146,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 17:47:46 ORACLE   360 raccolti, 258 analizzati, 2 BUY, 256 veto
 17:47:23 ORACLE   360 raccolti, 266 analizzati, 2 BUY, 264 veto
 17:46:59 ORACLE   360 raccolti, 276 analizzati, 2 BUY, 274 veto
-17:46:47 ORACLE   360 raccolti, 269 analizzati, 2 BUY, 267 veto
-17:46:21 ORACLE   360 raccolti, 270 analizzati, 2 BUY, 268 veto
-17:45:59 ORACLE   360 raccolti, 269 analizzati, 2 BUY, 267 veto
-17:45:35 ORACLE   360 raccolti, 269 analizzati, 2 BUY, 267 veto
-17:45:11 ORACLE   360 raccolti, 274 analizzati, 2 BUY, 272 veto
-17:44:47 ORACLE   360 raccolti, 272 analizzati, 2 BUY, 270 veto
-17:44:35 ORACLE   360 raccolti, 260 analizzati, 2 BUY, 258 veto
-17:44:09 ORACLE   360 raccolti, 263 analizzati, 2 BUY, 261 veto
-17:43:57 ORACLE   360 raccolti, 267 analizzati, 2 BUY, 265 veto
-17:43:31 ORACLE   360 raccolti, 257 analizzati, 2 BUY, 255 veto
-17:43:06 ORACLE   360 raccolti, 274 analizzati, 2 BUY, 272 veto
-17:42:42 ORACLE   360 raccolti, 276 analizzati, 2 BUY, 274 veto
-17:42:30 ORACLE   360 raccolti, 270 analizzati, 2 BUY, 268 veto
-17:42:03 ORACLE   360 raccolti, 279 analizzati, 2 BUY, 277 veto
-17:41:38 ORACLE   360 raccolti, 278 analizzati, 2 BUY, 276 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
