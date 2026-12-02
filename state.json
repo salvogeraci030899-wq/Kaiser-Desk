@@ -832,13 +832,6 @@
  "signals": [
   {
    "t": 1796234353379,
-   "mint": "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
-   "sym": "BUFFETT",
-   "score": 86,
-   "priceNative": 0.00001873
-  },
-  {
-   "t": 1796234353379,
    "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
    "sym": "Jellykit",
    "score": 65,
@@ -7829,6 +7822,13 @@
    "sym": "BUFFETT",
    "score": 76,
    "priceNative": 0.000007768
+  },
+  {
+   "t": 1796251644865,
+   "mint": "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
+   "sym": "BUFFETT",
+   "score": 76,
+   "priceNative": 0.000007768
   }
  ],
  "alerts": [
@@ -9255,6 +9255,16 @@
  "halted": null,
  "seq": 689,
  "events": [
+  "22:50:39 SCRIBE   fine run · trade 19 · win 32% · P&L -0.0683 SOL · equity 5.9317 SOL",
+  "22:50:20 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 280 veto",
+  "22:49:57 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 276 veto",
+  "22:49:35 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 272 veto",
+  "22:49:13 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 274 veto",
+  "22:48:51 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 277 veto",
+  "22:48:29 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 272 veto",
+  "22:48:08 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 273 veto",
+  "22:47:46 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 276 veto",
+  "22:47:24 ORACLE   360 raccolti, 275 analizzati, 1 BUY, 272 veto",
   "22:47:02 ORACLE   360 raccolti, 276 analizzati, 1 BUY, 273 veto",
   "22:46:40 ORACLE   360 raccolti, 272 analizzati, 1 BUY, 269 veto",
   "22:46:18 ORACLE   360 raccolti, 259 analizzati, 1 BUY, 256 veto",
@@ -9544,17 +9554,7 @@
   "21:05:16 ORACLE   360 raccolti, 250 analizzati, 1 BUY, 247 veto",
   "21:05:14 SCOUT    gecko nuovi: This operation was aborted (riuso l'ultimo elenco)",
   "21:04:39 ORACLE   360 raccolti, 261 analizzati, 1 BUY, 258 veto",
-  "21:04:16 ORACLE   360 raccolti, 255 analizzati, 1 BUY, 252 veto",
-  "21:03:53 ORACLE   360 raccolti, 254 analizzati, 1 BUY, 251 veto",
-  "21:03:30 ORACLE   360 raccolti, 266 analizzati, 1 BUY, 263 veto",
-  "21:03:07 ORACLE   360 raccolti, 265 analizzati, 1 BUY, 262 veto",
-  "21:02:44 ORACLE   360 raccolti, 255 analizzati, 2 BUY, 252 veto",
-  "21:02:21 ORACLE   360 raccolti, 264 analizzati, 2 BUY, 261 veto",
-  "21:01:59 ORACLE   360 raccolti, 257 analizzati, 2 BUY, 254 veto",
-  "21:01:36 ORACLE   360 raccolti, 254 analizzati, 2 BUY, 251 veto",
-  "21:01:13 ORACLE   360 raccolti, 256 analizzati, 1 BUY, 253 veto",
-  "21:00:50 ORACLE   360 raccolti, 254 analizzati, 1 BUY, 251 veto",
-  "21:00:28 ORACLE   360 raccolti, 248 analizzati, 1 BUY, 245 veto"
+  "21:04:16 ORACLE   360 raccolti, 255 analizzati, 1 BUY, 252 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
