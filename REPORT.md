@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-02 09:06 UTC · in esecuzione da 9.5 giorni · 591 run
+Aggiornato: 2026-12-02 09:11 UTC · in esecuzione da 9.5 giorni · 591 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 3 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 469112 lanci noti, 79899 creatori; 177 Coin in fascia alta viste (145 creatori), 53 raddoppiate (43 creatori). Creatore trovato: tabella 28, richiesta esterna 0, sconosciuto 0.
+Memoria: 469204 lanci noti, 79914 creatori; 177 Coin in fascia alta viste (145 creatori), 53 raddoppiate (43 creatori). Creatore trovato: tabella 40, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -106,6 +106,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+09:11:33 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 275 veto
+09:10:58 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 272 veto
+09:10:35 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 279 veto
+09:10:11 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 278 veto
+09:09:52 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 275 veto
+09:09:35 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 273 veto
+09:09:17 ORACLE   360 raccolti, 254 analizzati, 0 BUY, 253 veto
+09:09:14 SCOUT    DexScreener errore: This operation was aborted
+09:08:49 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 277 veto
+09:08:28 ORACLE   360 raccolti, 246 analizzati, 1 BUY, 245 veto
+09:08:25 SCOUT    DexScreener errore: This operation was aborted
+09:07:55 ORACLE   360 raccolti, 250 analizzati, 1 BUY, 249 veto
+09:07:52 SCOUT    DexScreener errore: This operation was aborted
+09:06:55 ORACLE   360 raccolti, 268 analizzati, 1 BUY, 267 veto
+09:06:41 ORACLE   360 raccolti, 274 analizzati, 1 BUY, 273 veto
 09:06:20 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 255 veto
 09:06:17 SCOUT    DexScreener errore: This operation was aborted
 09:05:49 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 275 veto
@@ -131,21 +146,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 08:58:40 SCOUT    DexScreener errore: This operation was aborted
 08:58:10 ORACLE   360 raccolti, 228 analizzati, 1 BUY, 226 veto
 08:58:09 SCOUT    DexScreener errore: This operation was aborted
-08:57:37 ORACLE   360 raccolti, 248 analizzati, 1 BUY, 246 veto
-08:57:16 ORACLE   360 raccolti, 255 analizzati, 1 BUY, 253 veto
-08:56:51 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 255 veto
-08:56:35 ORACLE   360 raccolti, 250 analizzati, 0 BUY, 249 veto
-08:56:15 ORACLE   360 raccolti, 251 analizzati, 0 BUY, 250 veto
-08:55:54 ORACLE   360 raccolti, 253 analizzati, 0 BUY, 252 veto
-08:55:38 ORACLE   360 raccolti, 228 analizzati, 0 BUY, 228 veto
-08:55:37 SCOUT    DexScreener errore: This operation was aborted
-08:55:07 ORACLE   360 raccolti, 252 analizzati, 0 BUY, 252 veto
-08:54:43 ORACLE   360 raccolti, 221 analizzati, 0 BUY, 221 veto
-08:54:36 SCOUT    DexScreener errore: This operation was aborted
-08:54:21 SCOUT    DexScreener errore: This operation was aborted
-08:53:35 ORACLE   360 raccolti, 263 analizzati, 0 BUY, 263 veto
-08:53:07 ORACLE   360 raccolti, 245 analizzati, 0 BUY, 245 veto
-08:53:05 SCOUT    DexScreener errore: This operation was aborted
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
