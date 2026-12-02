@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-02 11:16 UTC · in esecuzione da 9.6 giorni · 594 run
+Aggiornato: 2026-12-02 11:21 UTC · in esecuzione da 9.6 giorni · 594 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 3 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 471470 lanci noti, 80284 creatori; 178 Coin in fascia alta viste (146 creatori), 54 raddoppiate (44 creatori). Creatore trovato: tabella 32, richiesta esterna 0, sconosciuto 0.
+Memoria: 471562 lanci noti, 80305 creatori; 178 Coin in fascia alta viste (146 creatori), 54 raddoppiate (44 creatori). Creatore trovato: tabella 48, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -106,6 +106,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+11:21:27 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 291 veto
+11:21:05 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 288 veto
+11:20:43 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 286 veto
+11:20:19 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 288 veto
+11:19:57 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 288 veto
+11:19:35 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 287 veto
+11:19:12 ORACLE   360 raccolti, 294 analizzati, 0 BUY, 293 veto
+11:18:50 ORACLE   360 raccolti, 294 analizzati, 0 BUY, 293 veto
+11:18:29 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 288 veto
+11:18:28 SCOUT    jup nuovi: fetch failed (riuso l'ultimo elenco)
+11:18:08 ORACLE   360 raccolti, 294 analizzati, 0 BUY, 293 veto
+11:17:46 ORACLE   360 raccolti, 293 analizzati, 0 BUY, 292 veto
+11:17:24 ORACLE   360 raccolti, 293 analizzati, 0 BUY, 292 veto
+11:17:02 ORACLE   360 raccolti, 300 analizzati, 0 BUY, 298 veto
+11:16:40 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 293 veto
 11:16:17 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 290 veto
 11:16:16 SCOUT    jup trend: fetch failed (riuso l'ultimo elenco)
 11:15:56 ORACLE   360 raccolti, 301 analizzati, 0 BUY, 299 veto
@@ -131,21 +146,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 11:10:34 SCOUT    prezzo SOL non disponibile: fetch failed
 11:10:14 ORACLE   295 raccolti, 231 analizzati, 0 BUY, 230 veto
 11:09:51 ORACLE   284 raccolti, 225 analizzati, 0 BUY, 224 veto
-11:09:30 ORACLE   281 raccolti, 222 analizzati, 0 BUY, 221 veto
-11:09:28 SCOUT    prezzo SOL non disponibile: fetch failed
-11:09:08 ORACLE   269 raccolti, 208 analizzati, 0 BUY, 207 veto
-11:08:44 ORACLE   259 raccolti, 187 analizzati, 0 BUY, 186 veto
-11:08:24 ORACLE   253 raccolti, 187 analizzati, 0 BUY, 186 veto
-11:08:02 ORACLE   234 raccolti, 181 analizzati, 0 BUY, 180 veto
-11:07:39 ORACLE   230 raccolti, 170 analizzati, 0 BUY, 169 veto
-11:07:18 ORACLE   226 raccolti, 166 analizzati, 0 BUY, 165 veto
-11:06:57 ORACLE   206 raccolti, 154 analizzati, 0 BUY, 153 veto
-11:06:36 ORACLE   199 raccolti, 146 analizzati, 0 BUY, 145 veto
-11:06:15 ORACLE   195 raccolti, 144 analizzati, 0 BUY, 143 veto
-11:06:13 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-11:06:13 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
-11:06:13 KAISER   run #594 · 0 posizioni · equity 5.9317 SOL · GMGN spenta (nessuna chiave) · Grok off
-11:06:12 CREATORI memoria: 471260 lanci, 80248 creatori, 178 Coin in fascia alta
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
