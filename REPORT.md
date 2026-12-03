@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-03 20:00 UTC · in esecuzione da 10.9 giorni · 633 run
+Aggiornato: 2026-12-03 20:05 UTC · in esecuzione da 10.9 giorni · 633 run
 
 | | |
 |---|---|
@@ -59,11 +59,11 @@ Diagnosi dei prezzi: 3 trade chiusi con le letture registrate, 0 con almeno un c
 | Prendo chiusi | 19 di 50, netto medio -2.9% (intervallo -14.0% / +8.2%), in utile 31.6% |
 | Scarto simulati chiusi | 1, netto medio -38.7%, in utile 0%; ancora aperti 0 |
 | Prendo meno Scarto (limite inferiore) | +35.8% |
-| Avvisi senza risposta | 58 |
+| Avvisi senza risposta | 57 |
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 523212 lanci noti, 87058 creatori; 193 Coin in fascia alta viste (155 creatori), 56 raddoppiate (44 creatori). Creatore trovato: tabella 30, richiesta esterna 0, sconosciuto 0.
+Memoria: 523410 lanci noti, 87075 creatori; 194 Coin in fascia alta viste (156 creatori), 56 raddoppiate (44 creatori). Creatore trovato: tabella 47, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -72,7 +72,7 @@ Richieste esterne per il creatore: nessuna ancora.
 | 1M-2M | 11 | 0 / 0 | 1 | -19.6% |
 | 2M+ | 0 | 0 / 0 | 0 | n/d |
 
-Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 11-30: 28 / 20; 12-01: 15 / 9; 12-02: 25 / 19; 12-03: 9 / 7.
+Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 11-30: 28 / 20; 12-01: 15 / 9; 12-02: 25 / 19; 12-03: 10 / 8.
 
 ## Uscite per motivo
 | Motivo | Trade | P&L SOL |
@@ -106,6 +106,20 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+20:05:14 ORACLE   360 raccolti, 254 analizzati, 1 BUY, 253 veto
+20:04:51 ORACLE   360 raccolti, 258 analizzati, 1 BUY, 257 veto
+20:04:29 ORACLE   360 raccolti, 253 analizzati, 1 BUY, 252 veto
+20:04:06 ORACLE   360 raccolti, 262 analizzati, 1 BUY, 261 veto
+20:03:44 ORACLE   360 raccolti, 256 analizzati, 1 BUY, 255 veto
+20:03:21 ORACLE   360 raccolti, 270 analizzati, 2 BUY, 268 veto
+20:02:59 ORACLE   360 raccolti, 254 analizzati, 2 BUY, 252 veto
+20:02:36 ORACLE   360 raccolti, 258 analizzati, 2 BUY, 256 veto
+20:02:13 QUARTER  SEGNALE $Qlaudia score 86 (semi-automatico)
+20:02:13 ORACLE   360 raccolti, 264 analizzati, 2 BUY, 262 veto
+20:01:49 ORACLE   360 raccolti, 252 analizzati, 1 BUY, 251 veto
+20:01:27 ORACLE   360 raccolti, 246 analizzati, 1 BUY, 245 veto
+20:01:04 ORACLE   360 raccolti, 251 analizzati, 1 BUY, 250 veto
+20:00:40 ORACLE   360 raccolti, 254 analizzati, 1 BUY, 253 veto
 20:00:18 ORACLE   360 raccolti, 250 analizzati, 1 BUY, 249 veto
 19:59:55 ORACLE   360 raccolti, 257 analizzati, 1 BUY, 256 veto
 19:59:33 ORACLE   360 raccolti, 254 analizzati, 1 BUY, 253 veto
@@ -132,20 +146,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 19:52:58 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
 19:52:35 ORACLE   285 raccolti, 205 analizzati, 1 BUY, 204 veto
 19:52:24 ORACLE   285 raccolti, 205 analizzati, 1 BUY, 204 veto
-19:52:21 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
-19:52:17 SCOUT    token giovani: collegato a PumpPortal
-19:52:17 SCOUT    RPC collegato ma senza creazioni da 90 s: uso PumpPortal come riserva
-19:51:46 ORACLE   250 raccolti, 181 analizzati, 1 BUY, 180 veto
-19:51:23 ORACLE   250 raccolti, 164 analizzati, 1 BUY, 163 veto
-19:51:12 ORACLE   250 raccolti, 164 analizzati, 1 BUY, 163 veto
-19:50:46 ORACLE   209 raccolti, 144 analizzati, 1 BUY, 143 veto
-19:50:34 ORACLE   209 raccolti, 134 analizzati, 1 BUY, 133 veto
-19:50:07 ORACLE   209 raccolti, 134 analizzati, 2 BUY, 132 veto
-19:50:06 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-19:50:02 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
-19:50:02 KAISER   run #633 · 0 posizioni · equity 5.9317 SOL · GMGN spenta (nessuna chiave) · Grok off
-19:50:02 CREATORI memoria: 522894 lanci, 86988 creatori, 193 Coin in fascia alta
-19:48:36 SCRIBE   fine run · trade 19 · win 32% · P&L -0.0683 SOL · equity 5.9317 SOL
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
