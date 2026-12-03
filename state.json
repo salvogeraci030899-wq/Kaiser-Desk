@@ -831,20 +831,6 @@
  ],
  "signals": [
   {
-   "t": 1796234904663,
-   "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
-   "sym": "Warren",
-   "score": 64,
-   "priceNative": 0.0008266
-  },
-  {
-   "t": 1796234926825,
-   "mint": "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
-   "sym": "BUFFETT",
-   "score": 86,
-   "priceNative": 0.00001733
-  },
-  {
    "t": 1796234926825,
    "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
    "sym": "Jellykit",
@@ -7829,6 +7815,20 @@
    "sym": "BUFFETT",
    "score": 86,
    "priceNative": 0.000007332
+  },
+  {
+   "t": 1796255925869,
+   "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+   "sym": "Jellykit",
+   "score": 66,
+   "priceNative": 0.000007853
+  },
+  {
+   "t": 1796255947823,
+   "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+   "sym": "Jellykit",
+   "score": 66,
+   "priceNative": 0.000007853
   }
  ],
  "alerts": [
@@ -9248,13 +9248,27 @@
  ],
  "grokLog": [],
  "day": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "startEq": 5.931667177411696
  },
  "cooldownUntil": 1795853442401,
  "halted": null,
  "seq": 689,
  "events": [
+  "00:02:06 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 283 veto",
+  "00:01:42 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 275 veto",
+  "00:01:20 ORACLE   360 raccolti, 290 analizzati, 0 BUY, 288 veto",
+  "00:00:58 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 281 veto",
+  "00:00:36 ORACLE   360 raccolti, 284 analizzati, 0 BUY, 282 veto",
+  "00:00:13 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 287 veto",
+  "23:59:51 ORACLE   360 raccolti, 290 analizzati, 0 BUY, 288 veto",
+  "23:59:30 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 281 veto",
+  "23:59:07 ORACLE   360 raccolti, 286 analizzati, 1 BUY, 284 veto",
+  "23:58:45 ORACLE   360 raccolti, 288 analizzati, 1 BUY, 286 veto",
+  "23:58:24 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 284 veto",
+  "23:58:02 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 286 veto",
+  "23:57:40 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 287 veto",
+  "23:57:19 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 283 veto",
   "23:56:56 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 278 veto",
   "23:56:35 ORACLE   360 raccolti, 293 analizzati, 0 BUY, 291 veto",
   "23:56:12 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 280 veto",
@@ -9540,21 +9554,7 @@
   "22:15:52 ORACLE   360 raccolti, 260 analizzati, 2 BUY, 257 veto",
   "22:15:31 ORACLE   360 raccolti, 263 analizzati, 2 BUY, 260 veto",
   "22:15:07 ORACLE   360 raccolti, 253 analizzati, 2 BUY, 250 veto",
-  "22:14:45 ORACLE   360 raccolti, 257 analizzati, 2 BUY, 254 veto",
-  "22:14:23 ORACLE   360 raccolti, 262 analizzati, 2 BUY, 259 veto",
-  "22:14:01 ORACLE   360 raccolti, 261 analizzati, 2 BUY, 258 veto",
-  "22:13:38 ORACLE   360 raccolti, 242 analizzati, 2 BUY, 239 veto",
-  "22:13:17 ORACLE   360 raccolti, 249 analizzati, 2 BUY, 246 veto",
-  "22:12:54 ORACLE   360 raccolti, 245 analizzati, 2 BUY, 242 veto",
-  "22:12:33 ORACLE   360 raccolti, 257 analizzati, 2 BUY, 254 veto",
-  "22:12:10 ORACLE   360 raccolti, 259 analizzati, 2 BUY, 256 veto",
-  "22:11:48 ORACLE   360 raccolti, 253 analizzati, 2 BUY, 250 veto",
-  "22:11:26 ORACLE   360 raccolti, 272 analizzati, 1 BUY, 269 veto",
-  "22:11:04 ORACLE   360 raccolti, 276 analizzati, 1 BUY, 273 veto",
-  "22:10:41 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 268 veto",
-  "22:10:19 ORACLE   360 raccolti, 283 analizzati, 1 BUY, 280 veto",
-  "22:09:56 ORACLE   360 raccolti, 287 analizzati, 2 BUY, 284 veto",
-  "22:09:34 ORACLE   360 raccolti, 261 analizzati, 2 BUY, 258 veto"
+  "22:14:45 ORACLE   360 raccolti, 257 analizzati, 2 BUY, 254 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -21771,10 +21771,6 @@
  "snipeNotified": 2,
  "topups": null,
  "bandDays": {
-  "2026-11-22": {
-   "c": 28,
-   "nv": 25
-  },
   "2026-11-23": {
    "c": 61,
    "nv": 58,
@@ -22256,6 +22252,17 @@
     "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
     "Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump",
     "tMYB3sY7MqajAJJvaQ1p1Bv8zGUksbnCqidPqsJpump"
+   ]
+  },
+  "2026-12-03": {
+   "c": 2,
+   "nv": 1,
+   "m": [
+    "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+    "4qsoLNAv7EwPSuGMaMqU76wyVT5Be4h7Sg2AMdF7pump"
+   ],
+   "q": [
+    "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump"
    ]
   }
  },
