@@ -1,16 +1,16 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-04 12:48 UTC · in esecuzione da 11.6 giorni · 653 run
+Aggiornato: 2026-12-04 12:53 UTC · in esecuzione da 11.6 giorni · 653 run
 
 | | |
 |---|---|
-| Equity | **5.9317 SOL** (-1.1% dal capitale iniziale di 6 SOL) |
-| Cassa | 5.9317 SOL |
-| Trade chiusi | 19 |
-| Win rate | 32% |
-| P&L realizzato | -0.0683 SOL (~$-4.52) |
+| Equity | **5.9130 SOL** (-1.5% dal capitale iniziale di 6 SOL) |
+| Cassa | 5.9130 SOL |
+| Trade chiusi | 20 |
+| Win rate | 30% |
+| P&L realizzato | -0.0870 SOL (~$-5.73) |
 | Media vincite / perdite | +24.6% / -15.6% |
-| Profit factor | 0.72 |
+| Profit factor | 0.67 |
 | Circuit breaker | no |
 
 ## Posizioni aperte
@@ -51,39 +51,40 @@ Regola decisa in anticipo: orizzonte 300 s (gli altri sono solo descrittivi), al
 Il paper e' il registro di cio' che decidi sugli avvisi di Telegram. Con Prendo si apre subito una posizione paper con le uscite impostate (netto di impatto, commissioni e priority fee); con Scarto si simula la stessa uscita con costi stimati dalla liquidita', per vedere cosa avresti ottenuto. Non c'e' nessun bot a parte.
 Regola decisa in anticipo, sui tuoi Prendo chiusi: almeno 50, netto medio >= +3% con limite inferiore del 95% sopra zero. Il confronto con gli Scarto e' solo descrittivo.
 Il conteggio parte dal 2026-11-23 09:12 UTC (primo run con id unici e senza blocco per slippage): le decisioni precedenti restano nel registro ma non contano.
-Diagnosi dei prezzi: 3 trade chiusi con le letture registrate, 0 con almeno un cambio di pool, scarto massimo tra pool 0%.
+Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un cambio di pool, scarto massimo tra pool 0%.
 
 | | |
 |---|---|
 | Esito | **in corso** |
-| Prendo chiusi | 19 di 50, netto medio -2.9% (intervallo -14.0% / +8.2%), in utile 31.6% |
+| Prendo chiusi | 20 di 50, netto medio -3.6% (intervallo -14.2% / +7.0%), in utile 30% |
 | Scarto simulati chiusi | 1, netto medio -38.7%, in utile 0%; ancora aperti 0 |
-| Prendo meno Scarto (limite inferiore) | +35.8% |
-| Avvisi senza risposta | 58 |
+| Prendo meno Scarto (limite inferiore) | +35.1% |
+| Avvisi senza risposta | 57 |
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 532042 lanci noti, 87667 creatori; 204 Coin in fascia alta viste (160 creatori), 59 raddoppiate (44 creatori). Creatore trovato: tabella 58, richiesta esterna 0, sconosciuto 0.
+Memoria: 532169 lanci noti, 87677 creatori; 205 Coin in fascia alta viste (161 creatori), 59 raddoppiate (44 creatori). Creatore trovato: tabella 89, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
 |---|---|---|---|---|
-| 500K-1M | 53 | 0 / 1 | 18 | -2.0% |
+| 500K-1M | 53 | 1 / 1 | 19 | -2.7% |
 | 1M-2M | 7 | 0 / 0 | 1 | -19.6% |
 | 2M+ | 0 | 0 / 0 | 0 | n/d |
 
-Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 12-01: 15 / 9; 12-02: 25 / 19; 12-03: 13 / 11; 12-04: 10 / 8.
+Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 12-01: 15 / 9; 12-02: 25 / 19; 12-03: 13 / 11; 12-04: 11 / 9.
 
 ## Uscite per motivo
 | Motivo | Trade | P&L SOL |
 |---|---|---|
-| Stop loss | 10 | -0.2125 |
+| Stop loss | 11 | -0.2312 |
 | Chiusura manuale (app) | 8 | +0.0696 |
 | Trailing stop | 1 | +0.0746 |
 
 ## Ultimi 25 trade
 | Token | Score | Esito | P&L SOL | Picco | Prezzo allo scatto | Motivo | Durata |
 |---|---|---|---|---|---|---|---|
+| $Suzy | 55 | -15.6% | -0.0187 | +0% | -22% | Stop loss | 2m |
 | $Claude | 57 | -4.4% | -0.0053 | +321% | -99% | Stop loss | 42m |
 | $Elfball | 86 | -7.9% | -0.0095 | +0% | -32% | Stop loss | 1m |
 | $Hoppy | 86 | -8.1% | -0.0097 | +4% | +4% | Chiusura manuale (app) | 0m |
@@ -106,6 +107,24 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+12:53:40 ORACLE   360 raccolti, 280 analizzati, 2 BUY, 278 veto
+12:53:28 ORACLE   360 raccolti, 277 analizzati, 2 BUY, 275 veto
+12:53:03 ORACLE   360 raccolti, 280 analizzati, 2 BUY, 278 veto
+12:52:41 ORACLE   360 raccolti, 288 analizzati, 2 BUY, 286 veto
+12:52:16 ORACLE   360 raccolti, 284 analizzati, 2 BUY, 282 veto
+12:51:53 ORACLE   360 raccolti, 286 analizzati, 2 BUY, 284 veto
+12:51:28 SCRIBE   chiuso P-0690 $Suzy -0.0187 SOL (-15.6%)
+12:51:28 CHARON   Stop loss $Suzy vendo 100% a -22.1% -> 0.1010 SOL
+12:51:28 ORACLE   360 raccolti, 288 analizzati, 2 BUY, 286 veto
+12:51:07 ORACLE   360 raccolti, 286 analizzati, 2 BUY, 284 veto
+12:50:45 ORACLE   360 raccolti, 291 analizzati, 2 BUY, 289 veto
+12:50:33 ORACLE   360 raccolti, 290 analizzati, 2 BUY, 288 veto
+12:50:03 ORACLE   360 raccolti, 284 analizzati, 2 BUY, 282 veto
+12:49:51 ORACLE   360 raccolti, 288 analizzati, 2 BUY, 285 veto
+12:49:35 ORACLE   360 raccolti, 281 analizzati, 2 BUY, 278 veto
+12:49:24 QUARTER  BUY $Suzy 0.119 SOL score 55 impatto 1.83% (Jupiter)
+12:49:03 QUARTER  SEGNALE $Suzy score 55 (semi-automatico)
+12:49:03 ORACLE   360 raccolti, 278 analizzati, 2 BUY, 275 veto
 12:48:40 ORACLE   360 raccolti, 283 analizzati, 2 BUY, 281 veto
 12:48:18 ORACLE   360 raccolti, 282 analizzati, 2 BUY, 280 veto
 12:47:53 ORACLE   360 raccolti, 280 analizzati, 2 BUY, 278 veto
@@ -128,24 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 12:41:51 ORACLE   290 raccolti, 190 analizzati, 2 BUY, 188 veto
 12:41:28 ORACLE   287 raccolti, 188 analizzati, 2 BUY, 186 veto
 12:41:07 ORACLE   259 raccolti, 183 analizzati, 2 BUY, 181 veto
-12:40:45 ORACLE   253 raccolti, 173 analizzati, 2 BUY, 171 veto
-12:40:24 ORACLE   247 raccolti, 162 analizzati, 2 BUY, 160 veto
-12:40:02 ORACLE   233 raccolti, 157 analizzati, 2 BUY, 155 veto
-12:39:40 ORACLE   226 raccolti, 153 analizzati, 2 BUY, 151 veto
-12:39:19 ORACLE   223 raccolti, 151 analizzati, 2 BUY, 149 veto
-12:39:07 ORACLE   195 raccolti, 131 analizzati, 2 BUY, 129 veto
-12:38:39 ORACLE   191 raccolti, 122 analizzati, 2 BUY, 120 veto
-12:38:18 ORACLE   189 raccolti, 119 analizzati, 2 BUY, 117 veto
-12:38:16 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
-12:38:15 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-12:38:15 KAISER   run #653 · 0 posizioni · equity 5.9317 SOL · GMGN spenta (nessuna chiave) · Grok off
-12:38:15 CREATORI memoria: 531813 lanci, 87637 creatori, 204 Coin in fascia alta
-12:37:59 SCRIBE   fine run · trade 19 · win 32% · P&L -0.0683 SOL · equity 5.9317 SOL
-12:37:56 ORACLE   360 raccolti, 254 analizzati, 2 BUY, 252 veto
-12:37:55 SCOUT    DexScreener errore: This operation was aborted
-12:37:19 ORACLE   360 raccolti, 278 analizzati, 2 BUY, 276 veto
-12:36:55 ORACLE   360 raccolti, 275 analizzati, 2 BUY, 273 veto
-12:36:33 ORACLE   360 raccolti, 281 analizzati, 2 BUY, 279 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
