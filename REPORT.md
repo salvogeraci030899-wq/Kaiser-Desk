@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-04 13:44 UTC · in esecuzione da 11.7 giorni · 654 run
+Aggiornato: 2026-12-04 13:49 UTC · in esecuzione da 11.7 giorni · 654 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-04 13:44 UTC · in esecuzione da 11.7 giorni · 654 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.78) |
+| P&L realizzato | -0.0870 SOL (~$-5.74) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 532194 lanci noti, 87692 creatori; 205 Coin in fascia alta viste (161 creatori), 59 raddoppiate (44 creatori). Creatore trovato: tabella 82, richiesta esterna 0, sconosciuto 0.
+Memoria: 532279 lanci noti, 87701 creatori; 205 Coin in fascia alta viste (161 creatori), 59 raddoppiate (44 creatori). Creatore trovato: tabella 99, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+13:49:01 ORACLE   360 raccolti, 271 analizzati, 2 BUY, 269 veto
+13:48:32 ORACLE   360 raccolti, 265 analizzati, 2 BUY, 263 veto
+13:48:08 ORACLE   360 raccolti, 269 analizzati, 2 BUY, 267 veto
+13:47:45 ORACLE   360 raccolti, 271 analizzati, 2 BUY, 269 veto
+13:47:23 ORACLE   360 raccolti, 273 analizzati, 1 BUY, 272 veto
+13:47:10 ORACLE   360 raccolti, 249 analizzati, 1 BUY, 248 veto
+13:47:09 SCOUT    DexScreener errore: This operation was aborted
+13:46:33 ORACLE   360 raccolti, 272 analizzati, 1 BUY, 271 veto
+13:46:20 ORACLE   360 raccolti, 282 analizzati, 1 BUY, 281 veto
+13:45:39 ORACLE   360 raccolti, 273 analizzati, 1 BUY, 272 veto
+13:45:17 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 270 veto
+13:45:13 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
+13:45:03 ORACLE   360 raccolti, 284 analizzati, 1 BUY, 283 veto
+13:44:36 ORACLE   360 raccolti, 278 analizzati, 1 BUY, 277 veto
+13:44:12 ORACLE   360 raccolti, 279 analizzati, 1 BUY, 278 veto
 13:44:00 ORACLE   360 raccolti, 257 analizzati, 1 BUY, 256 veto
 13:44:00 SCOUT    DexScreener errore: This operation was aborted
 13:43:23 ORACLE   360 raccolti, 285 analizzati, 1 BUY, 284 veto
@@ -132,21 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 13:36:20 ORACLE   360 raccolti, 250 analizzati, 2 BUY, 248 veto
 13:35:55 ORACLE   360 raccolti, 257 analizzati, 2 BUY, 255 veto
 13:35:33 ORACLE   360 raccolti, 259 analizzati, 2 BUY, 257 veto
-13:35:12 ORACLE   360 raccolti, 257 analizzati, 2 BUY, 255 veto
-13:34:50 ORACLE   360 raccolti, 262 analizzati, 2 BUY, 260 veto
-13:34:29 ORACLE   358 raccolti, 261 analizzati, 2 BUY, 259 veto
-13:34:05 ORACLE   357 raccolti, 258 analizzati, 2 BUY, 256 veto
-13:33:41 ORACLE   343 raccolti, 240 analizzati, 2 BUY, 238 veto
-13:33:28 ORACLE   337 raccolti, 243 analizzati, 2 BUY, 241 veto
-13:32:57 ORACLE   335 raccolti, 239 analizzati, 2 BUY, 237 veto
-13:32:35 ORACLE   312 raccolti, 218 analizzati, 2 BUY, 216 veto
-13:32:13 ORACLE   300 raccolti, 214 analizzati, 2 BUY, 212 veto
-13:31:52 ORACLE   298 raccolti, 211 analizzati, 2 BUY, 209 veto
-13:31:30 ORACLE   285 raccolti, 203 analizzati, 2 BUY, 201 veto
-13:31:07 ORACLE   282 raccolti, 197 analizzati, 2 BUY, 195 veto
-13:30:56 ORACLE   282 raccolti, 197 analizzati, 2 BUY, 195 veto
-13:30:29 ORACLE   261 raccolti, 188 analizzati, 2 BUY, 186 veto
-13:30:07 ORACLE   253 raccolti, 174 analizzati, 2 BUY, 172 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
