@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-04 12:58 UTC · in esecuzione da 11.6 giorni · 653 run
+Aggiornato: 2026-12-04 13:03 UTC · in esecuzione da 11.6 giorni · 653 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-04 12:58 UTC · in esecuzione da 11.6 giorni · 653 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.74) |
+| P&L realizzato | -0.0870 SOL (~$-5.70) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 532268 lanci noti, 87688 creatori; 205 Coin in fascia alta viste (161 creatori), 59 raddoppiate (44 creatori). Creatore trovato: tabella 117, richiesta esterna 0, sconosciuto 0.
+Memoria: 532385 lanci noti, 87696 creatori; 205 Coin in fascia alta viste (161 creatori), 59 raddoppiate (44 creatori). Creatore trovato: tabella 145, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+13:03:58 ORACLE   360 raccolti, 290 analizzati, 2 BUY, 288 veto
+13:03:46 ORACLE   360 raccolti, 273 analizzati, 2 BUY, 271 veto
+13:03:39 SCOUT    DexScreener errore: This operation was aborted
+13:03:13 ORACLE   360 raccolti, 288 analizzati, 2 BUY, 286 veto
+13:02:48 ORACLE   360 raccolti, 290 analizzati, 2 BUY, 288 veto
+13:02:26 ORACLE   360 raccolti, 283 analizzati, 2 BUY, 281 veto
+13:02:14 ORACLE   360 raccolti, 286 analizzati, 2 BUY, 284 veto
+13:01:47 ORACLE   360 raccolti, 281 analizzati, 2 BUY, 279 veto
+13:01:34 ORACLE   360 raccolti, 280 analizzati, 2 BUY, 278 veto
+13:01:06 ORACLE   360 raccolti, 269 analizzati, 2 BUY, 267 veto
+13:00:51 ORACLE   360 raccolti, 273 analizzati, 2 BUY, 271 veto
+13:00:23 ORACLE   360 raccolti, 272 analizzati, 2 BUY, 270 veto
+13:00:00 ORACLE   360 raccolti, 276 analizzati, 2 BUY, 274 veto
+12:59:48 ORACLE   360 raccolti, 281 analizzati, 2 BUY, 279 veto
+12:59:19 ORACLE   360 raccolti, 283 analizzati, 2 BUY, 281 veto
 12:58:57 ORACLE   360 raccolti, 280 analizzati, 2 BUY, 278 veto
 12:58:43 ORACLE   360 raccolti, 270 analizzati, 2 BUY, 268 veto
 12:58:42 SCOUT    DexScreener errore: This operation was aborted
@@ -132,21 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 12:51:28 CHARON   Stop loss $Suzy vendo 100% a -22.1% -> 0.1010 SOL
 12:51:28 ORACLE   360 raccolti, 288 analizzati, 2 BUY, 286 veto
 12:51:07 ORACLE   360 raccolti, 286 analizzati, 2 BUY, 284 veto
-12:50:45 ORACLE   360 raccolti, 291 analizzati, 2 BUY, 289 veto
-12:50:33 ORACLE   360 raccolti, 290 analizzati, 2 BUY, 288 veto
-12:50:03 ORACLE   360 raccolti, 284 analizzati, 2 BUY, 282 veto
-12:49:51 ORACLE   360 raccolti, 288 analizzati, 2 BUY, 285 veto
-12:49:35 ORACLE   360 raccolti, 281 analizzati, 2 BUY, 278 veto
-12:49:24 QUARTER  BUY $Suzy 0.119 SOL score 55 impatto 1.83% (Jupiter)
-12:49:03 QUARTER  SEGNALE $Suzy score 55 (semi-automatico)
-12:49:03 ORACLE   360 raccolti, 278 analizzati, 2 BUY, 275 veto
-12:48:40 ORACLE   360 raccolti, 283 analizzati, 2 BUY, 281 veto
-12:48:18 ORACLE   360 raccolti, 282 analizzati, 2 BUY, 280 veto
-12:47:53 ORACLE   360 raccolti, 280 analizzati, 2 BUY, 278 veto
-12:47:32 ORACLE   360 raccolti, 287 analizzati, 2 BUY, 285 veto
-12:47:10 ORACLE   360 raccolti, 273 analizzati, 2 BUY, 271 veto
-12:46:47 ORACLE   360 raccolti, 281 analizzati, 2 BUY, 279 veto
-12:46:26 ORACLE   360 raccolti, 274 analizzati, 2 BUY, 272 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
