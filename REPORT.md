@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-04 21:31 UTC · in esecuzione da 12.0 giorni · 663 run
+Aggiornato: 2026-12-04 21:36 UTC · in esecuzione da 12.0 giorni · 663 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-04 21:31 UTC · in esecuzione da 12.0 giorni · 663 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.31) |
+| P&L realizzato | -0.0870 SOL (~$-5.35) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 536661 lanci noti, 88252 creatori; 210 Coin in fascia alta viste (163 creatori), 61 raddoppiate (45 creatori). Creatore trovato: tabella 227, richiesta esterna 0, sconosciuto 0.
+Memoria: 537179 lanci noti, 88286 creatori; 210 Coin in fascia alta viste (163 creatori), 61 raddoppiate (45 creatori). Creatore trovato: tabella 269, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+21:36:43 ORACLE   360 raccolti, 182 analizzati, 2 BUY, 179 veto
+21:36:20 ORACLE   360 raccolti, 229 analizzati, 2 BUY, 226 veto
+21:35:58 ORACLE   360 raccolti, 262 analizzati, 2 BUY, 259 veto
+21:35:35 ORACLE   360 raccolti, 269 analizzati, 2 BUY, 266 veto
+21:35:13 ORACLE   360 raccolti, 253 analizzati, 2 BUY, 250 veto
+21:34:51 ORACLE   360 raccolti, 270 analizzati, 2 BUY, 267 veto
+21:34:29 ORACLE   360 raccolti, 276 analizzati, 3 BUY, 273 veto
+21:34:07 ORACLE   360 raccolti, 272 analizzati, 3 BUY, 269 veto
+21:33:44 ORACLE   360 raccolti, 240 analizzati, 3 BUY, 237 veto
+21:33:21 ORACLE   360 raccolti, 206 analizzati, 3 BUY, 203 veto
+21:32:59 ORACLE   360 raccolti, 206 analizzati, 3 BUY, 203 veto
+21:32:37 ORACLE   360 raccolti, 270 analizzati, 3 BUY, 267 veto
+21:32:32 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
+21:32:14 ORACLE   360 raccolti, 264 analizzati, 3 BUY, 261 veto
+21:31:52 ORACLE   360 raccolti, 260 analizzati, 3 BUY, 257 veto
 21:31:30 ORACLE   360 raccolti, 270 analizzati, 3 BUY, 267 veto
 21:31:07 ORACLE   360 raccolti, 260 analizzati, 3 BUY, 257 veto
 21:30:43 ORACLE   360 raccolti, 259 analizzati, 3 BUY, 256 veto
@@ -132,21 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 21:23:24 ORACLE   360 raccolti, 282 analizzati, 2 BUY, 279 veto
 21:23:02 ORACLE   360 raccolti, 276 analizzati, 2 BUY, 273 veto
 21:22:40 ORACLE   360 raccolti, 271 analizzati, 2 BUY, 268 veto
-21:22:18 ORACLE   360 raccolti, 281 analizzati, 2 BUY, 278 veto
-21:21:54 ORACLE   360 raccolti, 279 analizzati, 2 BUY, 276 veto
-21:21:32 ORACLE   360 raccolti, 235 analizzati, 2 BUY, 232 veto
-21:21:30 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)
-21:21:10 ORACLE   360 raccolti, 265 analizzati, 2 BUY, 262 veto
-21:20:48 ORACLE   360 raccolti, 269 analizzati, 2 BUY, 266 veto
-21:20:26 ORACLE   360 raccolti, 264 analizzati, 2 BUY, 261 veto
-21:20:04 ORACLE   360 raccolti, 280 analizzati, 2 BUY, 277 veto
-21:19:41 ORACLE   360 raccolti, 278 analizzati, 2 BUY, 275 veto
-21:19:18 ORACLE   360 raccolti, 274 analizzati, 2 BUY, 271 veto
-21:18:55 ORACLE   360 raccolti, 273 analizzati, 2 BUY, 270 veto
-21:18:33 ORACLE   360 raccolti, 280 analizzati, 2 BUY, 277 veto
-21:18:10 ORACLE   360 raccolti, 272 analizzati, 3 BUY, 269 veto
-21:17:47 ORACLE   360 raccolti, 277 analizzati, 3 BUY, 274 veto
-21:17:23 ORACLE   360 raccolti, 270 analizzati, 3 BUY, 267 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
