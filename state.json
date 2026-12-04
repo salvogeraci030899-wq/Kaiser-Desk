@@ -952,20 +952,6 @@
  ],
  "signals": [
   {
-   "t": 1796414110717,
-   "mint": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
-   "sym": "QEPE",
-   "score": 76,
-   "priceNative": 0.00001026
-  },
-  {
-   "t": 1796414132399,
-   "mint": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
-   "sym": "QEPE",
-   "score": 76,
-   "priceNative": 0.00001026
-  },
-  {
    "t": 1796414154518,
    "mint": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
    "sym": "QEPE",
@@ -7950,6 +7936,20 @@
    "sym": "Jesus",
    "score": 63,
    "priceNative": 0.0000134
+  },
+  {
+   "t": 1796425977597,
+   "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+   "sym": "Jesus",
+   "score": 63,
+   "priceNative": 0.0000134
+  },
+  {
+   "t": 1796425999007,
+   "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+   "sym": "Jesus",
+   "score": 63,
+   "priceNative": 0.0000134
   }
  ],
  "alerts": [
@@ -9365,6 +9365,21 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "23:17:41 ORACLE   360 raccolti, 257 analizzati, 0 BUY, 255 veto",
+  "23:17:20 ORACLE   360 raccolti, 255 analizzati, 0 BUY, 253 veto",
+  "23:16:58 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 263 veto",
+  "23:16:36 ORACLE   360 raccolti, 261 analizzati, 0 BUY, 259 veto",
+  "23:16:14 ORACLE   360 raccolti, 263 analizzati, 0 BUY, 261 veto",
+  "23:16:12 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)",
+  "23:15:52 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 286 veto",
+  "23:15:30 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 271 veto",
+  "23:15:09 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 272 veto",
+  "23:14:46 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 281 veto",
+  "23:14:24 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 279 veto",
+  "23:14:02 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 277 veto",
+  "23:13:40 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 279 veto",
+  "23:13:19 ORACLE   360 raccolti, 280 analizzati, 1 BUY, 279 veto",
+  "23:12:57 ORACLE   360 raccolti, 275 analizzati, 1 BUY, 274 veto",
   "23:12:35 ORACLE   360 raccolti, 284 analizzati, 1 BUY, 283 veto",
   "23:12:14 ORACLE   360 raccolti, 284 analizzati, 1 BUY, 283 veto",
   "23:11:52 ORACLE   360 raccolti, 243 analizzati, 2 BUY, 241 veto",
@@ -9649,22 +9664,7 @@
   "21:31:30 ORACLE   360 raccolti, 270 analizzati, 3 BUY, 267 veto",
   "21:31:07 ORACLE   360 raccolti, 260 analizzati, 3 BUY, 257 veto",
   "21:30:43 ORACLE   360 raccolti, 259 analizzati, 3 BUY, 256 veto",
-  "21:30:21 ORACLE   360 raccolti, 281 analizzati, 3 BUY, 278 veto",
-  "21:29:58 ORACLE   360 raccolti, 279 analizzati, 3 BUY, 276 veto",
-  "21:29:36 ORACLE   360 raccolti, 270 analizzati, 3 BUY, 267 veto",
-  "21:29:13 ORACLE   360 raccolti, 258 analizzati, 2 BUY, 256 veto",
-  "21:28:52 ORACLE   360 raccolti, 270 analizzati, 3 BUY, 267 veto",
-  "21:28:30 ORACLE   360 raccolti, 266 analizzati, 3 BUY, 263 veto",
-  "21:28:08 ORACLE   360 raccolti, 257 analizzati, 3 BUY, 254 veto",
-  "21:27:45 ORACLE   360 raccolti, 241 analizzati, 2 BUY, 238 veto",
-  "21:27:23 ORACLE   360 raccolti, 237 analizzati, 2 BUY, 234 veto",
-  "21:27:00 ORACLE   360 raccolti, 255 analizzati, 2 BUY, 252 veto",
-  "21:26:38 ORACLE   360 raccolti, 254 analizzati, 2 BUY, 251 veto",
-  "21:26:16 ORACLE   360 raccolti, 255 analizzati, 2 BUY, 252 veto",
-  "21:26:04 ORACLE   360 raccolti, 248 analizzati, 2 BUY, 245 veto",
-  "21:25:39 ORACLE   360 raccolti, 245 analizzati, 2 BUY, 242 veto",
-  "21:25:17 ORACLE   360 raccolti, 253 analizzati, 2 BUY, 250 veto",
-  "21:24:53 ORACLE   360 raccolti, 248 analizzati, 2 BUY, 245 veto"
+  "21:30:21 ORACLE   360 raccolti, 281 analizzati, 3 BUY, 278 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -22358,7 +22358,7 @@
    ]
   },
   "2026-12-04": {
-   "c": 16,
+   "c": 17,
    "nv": 13,
    "m": [
     "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
@@ -22376,7 +22376,8 @@
     "AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump",
     "EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump",
     "w8ZZv8LQiiGWFNYv2fnbrZDn6iha6DviZbDNGbapump",
-    "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump"
+    "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump",
+    "M2a5wFo8J6GTwdwc5Lk8kFVhZXA8tLapDYSFiQ4pump"
    ],
    "q": [
     "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
