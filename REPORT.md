@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-04 06:46 UTC · in esecuzione da 11.4 giorni · 645 run
+Aggiornato: 2026-12-04 06:51 UTC · in esecuzione da 11.4 giorni · 646 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-04 06:46 UTC · in esecuzione da 11.4 giorni · 645 run
 | Cassa | 5.9317 SOL |
 | Trade chiusi | 19 |
 | Win rate | 32% |
-| P&L realizzato | -0.0683 SOL (~$-4.65) |
+| P&L realizzato | -0.0683 SOL (~$-4.62) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.72 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 3 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 529556 lanci noti, 87462 creatori; 202 Coin in fascia alta viste (158 creatori), 59 raddoppiate (44 creatori). Creatore trovato: tabella 164, richiesta esterna 0, sconosciuto 0.
+Memoria: 528967 lanci noti, 87378 creatori; 202 Coin in fascia alta viste (158 creatori), 59 raddoppiate (44 creatori). Creatore trovato: tabella 30, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -106,6 +106,25 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+06:51:25 ORACLE   343 raccolti, 268 analizzati, 1 BUY, 266 veto
+06:51:02 ORACLE   336 raccolti, 259 analizzati, 2 BUY, 257 veto
+06:50:40 ORACLE   330 raccolti, 254 analizzati, 2 BUY, 252 veto
+06:50:18 ORACLE   320 raccolti, 249 analizzati, 2 BUY, 247 veto
+06:49:55 ORACLE   312 raccolti, 231 analizzati, 2 BUY, 229 veto
+06:49:33 ORACLE   307 raccolti, 231 analizzati, 2 BUY, 229 veto
+06:49:11 ORACLE   284 raccolti, 222 analizzati, 2 BUY, 220 veto
+06:48:49 ORACLE   273 raccolti, 209 analizzati, 2 BUY, 207 veto
+06:48:28 ORACLE   270 raccolti, 207 analizzati, 2 BUY, 205 veto
+06:48:06 ORACLE   260 raccolti, 196 analizzati, 2 BUY, 194 veto
+06:47:44 ORACLE   257 raccolti, 196 analizzati, 2 BUY, 194 veto
+06:47:23 ORACLE   253 raccolti, 189 analizzati, 2 BUY, 187 veto
+06:47:01 ORACLE   220 raccolti, 162 analizzati, 2 BUY, 160 veto
+06:46:40 ORACLE   210 raccolti, 151 analizzati, 2 BUY, 149 veto
+06:46:19 ORACLE   208 raccolti, 151 analizzati, 2 BUY, 149 veto
+06:46:16 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
+06:46:16 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
+06:46:16 KAISER   run #646 · 0 posizioni · equity 5.9317 SOL · GMGN spenta (nessuna chiave) · Grok off
+06:46:16 CREATORI memoria: 528863 lanci, 87368 creatori, 202 Coin in fascia alta
 06:46:00 SCRIBE   fine run · trade 19 · win 32% · P&L -0.0683 SOL · equity 5.9317 SOL
 06:45:52 ORACLE   360 raccolti, 281 analizzati, 2 BUY, 279 veto
 06:45:30 ORACLE   360 raccolti, 279 analizzati, 2 BUY, 277 veto
@@ -127,25 +146,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 06:40:07 ORACLE   360 raccolti, 278 analizzati, 1 BUY, 276 veto
 06:39:45 ORACLE   360 raccolti, 272 analizzati, 1 BUY, 270 veto
 06:39:23 ORACLE   360 raccolti, 274 analizzati, 1 BUY, 272 veto
-06:39:02 ORACLE   360 raccolti, 274 analizzati, 1 BUY, 272 veto
-06:38:39 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 276 veto
-06:38:18 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 274 veto
-06:37:56 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 272 veto
-06:37:35 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 280 veto
-06:37:14 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 268 veto
-06:36:52 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 270 veto
-06:36:31 ORACLE   360 raccolti, 277 analizzati, 1 BUY, 276 veto
-06:36:09 ORACLE   360 raccolti, 278 analizzati, 1 BUY, 277 veto
-06:35:48 ORACLE   360 raccolti, 275 analizzati, 1 BUY, 274 veto
-06:35:27 ORACLE   360 raccolti, 285 analizzati, 1 BUY, 284 veto
-06:35:05 ORACLE   360 raccolti, 284 analizzati, 1 BUY, 283 veto
-06:34:43 ORACLE   360 raccolti, 279 analizzati, 1 BUY, 278 veto
-06:34:22 ORACLE   360 raccolti, 284 analizzati, 1 BUY, 283 veto
-06:34:20 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-06:34:00 ORACLE   360 raccolti, 285 analizzati, 1 BUY, 284 veto
-06:33:39 ORACLE   360 raccolti, 278 analizzati, 1 BUY, 277 veto
-06:33:17 ORACLE   360 raccolti, 290 analizzati, 1 BUY, 289 veto
-06:32:55 ORACLE   360 raccolti, 288 analizzati, 1 BUY, 287 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
