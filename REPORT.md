@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-06 16:01 UTC · in esecuzione da 13.8 giorni · 714 run
+Aggiornato: 2026-12-06 16:06 UTC · in esecuzione da 13.8 giorni · 714 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-06 16:01 UTC · in esecuzione da 13.8 giorni · 714 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.36) |
+| P&L realizzato | -0.0870 SOL (~$-5.38) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -59,11 +59,11 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 | Prendo chiusi | 20 di 50, netto medio -3.6% (intervallo -14.2% / +7.0%), in utile 30% |
 | Scarto simulati chiusi | 0; ancora aperti 0 |
 | Prendo meno Scarto (limite inferiore) | n/d |
-| Avvisi senza risposta | 57 |
+| Avvisi senza risposta | 58 |
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 553139 lanci noti, 89314 creatori; 227 Coin in fascia alta viste (174 creatori), 67 raddoppiate (46 creatori). Creatore trovato: tabella 174, richiesta esterna 0, sconosciuto 0.
+Memoria: 553251 lanci noti, 89327 creatori; 227 Coin in fascia alta viste (174 creatori), 67 raddoppiate (46 creatori). Creatore trovato: tabella 226, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,19 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+16:06:27 ORACLE   360 raccolti, 235 analizzati, 4 BUY, 231 veto
+16:06:04 ORACLE   360 raccolti, 247 analizzati, 4 BUY, 243 veto
+16:05:42 ORACLE   360 raccolti, 247 analizzati, 4 BUY, 243 veto
+16:05:19 ORACLE   360 raccolti, 244 analizzati, 4 BUY, 240 veto
+16:04:56 ORACLE   360 raccolti, 250 analizzati, 4 BUY, 246 veto
+16:04:33 ORACLE   360 raccolti, 245 analizzati, 4 BUY, 241 veto
+16:04:11 ORACLE   360 raccolti, 240 analizzati, 4 BUY, 236 veto
+16:03:49 ORACLE   360 raccolti, 239 analizzati, 4 BUY, 235 veto
+16:03:27 ORACLE   360 raccolti, 240 analizzati, 4 BUY, 236 veto
+16:03:04 ORACLE   360 raccolti, 235 analizzati, 3 BUY, 231 veto
+16:02:41 ORACLE   360 raccolti, 240 analizzati, 3 BUY, 236 veto
+16:02:18 ORACLE   360 raccolti, 241 analizzati, 3 BUY, 237 veto
+16:01:56 ORACLE   360 raccolti, 239 analizzati, 3 BUY, 235 veto
 16:01:32 ORACLE   360 raccolti, 237 analizzati, 3 BUY, 233 veto
 16:01:07 ORACLE   360 raccolti, 241 analizzati, 3 BUY, 237 veto
 16:00:45 ORACLE   360 raccolti, 237 analizzati, 3 BUY, 233 veto
@@ -134,19 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 15:52:53 ORACLE   360 raccolti, 264 analizzati, 4 BUY, 260 veto
 15:52:31 ORACLE   360 raccolti, 276 analizzati, 4 BUY, 271 veto
 15:52:08 ORACLE   349 raccolti, 261 analizzati, 4 BUY, 256 veto
-15:51:45 ORACLE   340 raccolti, 254 analizzati, 4 BUY, 249 veto
-15:51:21 ORACLE   327 raccolti, 237 analizzati, 4 BUY, 232 veto
-15:50:58 ORACLE   317 raccolti, 237 analizzati, 4 BUY, 232 veto
-15:50:36 ORACLE   313 raccolti, 234 analizzati, 4 BUY, 229 veto
-15:50:13 ORACLE   299 raccolti, 228 analizzati, 4 BUY, 223 veto
-15:49:51 QUARTER  SEGNALE $QROLL score 72 (semi-automatico)
-15:49:51 ORACLE   292 raccolti, 221 analizzati, 4 BUY, 216 veto
-15:49:29 ORACLE   290 raccolti, 212 analizzati, 3 BUY, 208 veto
-15:49:06 ORACLE   273 raccolti, 202 analizzati, 3 BUY, 198 veto
-15:48:44 ORACLE   263 raccolti, 187 analizzati, 3 BUY, 183 veto
-15:48:23 ORACLE   256 raccolti, 184 analizzati, 3 BUY, 180 veto
-15:48:00 ORACLE   239 raccolti, 173 analizzati, 3 BUY, 169 veto
-15:47:38 ORACLE   226 raccolti, 162 analizzati, 3 BUY, 158 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
