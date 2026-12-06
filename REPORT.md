@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-06 22:24 UTC · in esecuzione da 14.0 giorni · 721 run
+Aggiornato: 2026-12-06 22:28 UTC · in esecuzione da 14.0 giorni · 721 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-06 22:24 UTC · in esecuzione da 14.0 giorni · 721 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.33) |
+| P&L realizzato | -0.0870 SOL (~$-5.32) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -59,11 +59,11 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 | Prendo chiusi | 20 di 50, netto medio -3.6% (intervallo -14.2% / +7.0%), in utile 30% |
 | Scarto simulati chiusi | 0; ancora aperti 0 |
 | Prendo meno Scarto (limite inferiore) | n/d |
-| Avvisi senza risposta | 58 |
+| Avvisi senza risposta | 57 |
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 556978 lanci noti, 89623 creatori; 229 Coin in fascia alta viste (175 creatori), 68 raddoppiate (47 creatori). Creatore trovato: tabella 190, richiesta esterna 0, sconosciuto 0.
+Memoria: 557112 lanci noti, 89635 creatori; 229 Coin in fascia alta viste (175 creatori), 68 raddoppiate (47 creatori). Creatore trovato: tabella 206, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,19 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+22:28:27 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
+22:28:18 ORACLE   360 raccolti, 270 analizzati, 2 BUY, 268 veto
+22:27:54 ORACLE   360 raccolti, 262 analizzati, 2 BUY, 260 veto
+22:27:30 ORACLE   360 raccolti, 265 analizzati, 2 BUY, 263 veto
+22:27:07 ORACLE   360 raccolti, 255 analizzati, 2 BUY, 253 veto
+22:26:44 QUARTER  SEGNALE $MEMESTONK score 91 (semi-automatico)
+22:26:44 ORACLE   360 raccolti, 244 analizzati, 2 BUY, 242 veto
+22:26:20 ORACLE   360 raccolti, 254 analizzati, 1 BUY, 253 veto
+22:25:57 ORACLE   360 raccolti, 245 analizzati, 1 BUY, 244 veto
+22:25:34 ORACLE   360 raccolti, 243 analizzati, 1 BUY, 242 veto
+22:25:10 ORACLE   360 raccolti, 243 analizzati, 1 BUY, 242 veto
+22:24:46 ORACLE   360 raccolti, 239 analizzati, 1 BUY, 238 veto
+22:24:23 ORACLE   360 raccolti, 243 analizzati, 1 BUY, 242 veto
 22:24:00 ORACLE   360 raccolti, 256 analizzati, 1 BUY, 255 veto
 22:23:37 ORACLE   360 raccolti, 258 analizzati, 1 BUY, 257 veto
 22:23:14 ORACLE   360 raccolti, 247 analizzati, 1 BUY, 246 veto
@@ -134,19 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 22:14:49 ORACLE   360 raccolti, 278 analizzati, 1 BUY, 277 veto
 22:14:26 ORACLE   360 raccolti, 277 analizzati, 1 BUY, 276 veto
 22:14:03 ORACLE   360 raccolti, 273 analizzati, 1 BUY, 272 veto
-22:13:40 ORACLE   360 raccolti, 274 analizzati, 1 BUY, 273 veto
-22:13:18 ORACLE   360 raccolti, 269 analizzati, 1 BUY, 268 veto
-22:12:55 ORACLE   360 raccolti, 266 analizzati, 1 BUY, 265 veto
-22:12:33 ORACLE   360 raccolti, 277 analizzati, 1 BUY, 276 veto
-22:12:10 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 270 veto
-22:11:46 ORACLE   360 raccolti, 266 analizzati, 1 BUY, 265 veto
-22:11:23 ORACLE   360 raccolti, 275 analizzati, 1 BUY, 274 veto
-22:10:59 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 270 veto
-22:10:46 ORACLE   360 raccolti, 265 analizzati, 1 BUY, 264 veto
-22:10:18 ORACLE   360 raccolti, 277 analizzati, 1 BUY, 276 veto
-22:09:53 ORACLE   360 raccolti, 269 analizzati, 1 BUY, 268 veto
-22:09:31 ORACLE   360 raccolti, 266 analizzati, 1 BUY, 265 veto
-22:09:08 ORACLE   360 raccolti, 269 analizzati, 2 BUY, 267 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
