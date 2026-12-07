@@ -9353,9 +9353,10 @@
    "why": [
     "pressione in acquisto"
    ],
-   "last": -3.5,
+   "last": -5.8,
    "min": -7,
-   "p5": 6.4
+   "p5": 6.4,
+   "p15": -5.8
   }
  ],
  "grokLog": [],
@@ -9367,6 +9368,20 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "04:20:36 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL",
+  "04:20:36 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 254 veto",
+  "04:20:14 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 260 veto",
+  "04:19:51 ORACLE   360 raccolti, 252 analizzati, 0 BUY, 250 veto",
+  "04:19:29 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 262 veto",
+  "04:19:07 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 254 veto",
+  "04:18:44 ORACLE   360 raccolti, 254 analizzati, 0 BUY, 252 veto",
+  "04:18:22 ORACLE   360 raccolti, 259 analizzati, 0 BUY, 258 veto",
+  "04:18:00 ORACLE   360 raccolti, 255 analizzati, 0 BUY, 253 veto",
+  "04:17:37 ORACLE   360 raccolti, 260 analizzati, 0 BUY, 258 veto",
+  "04:17:13 ORACLE   360 raccolti, 257 analizzati, 0 BUY, 255 veto",
+  "04:16:50 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 261 veto",
+  "04:16:27 ORACLE   360 raccolti, 257 analizzati, 0 BUY, 256 veto",
+  "04:16:25 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)",
   "04:16:05 ORACLE   360 raccolti, 261 analizzati, 0 BUY, 259 veto",
   "04:15:42 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 263 veto",
   "04:15:18 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 262 veto",
@@ -9652,21 +9667,7 @@
   "02:37:32 ORACLE   360 raccolti, 275 analizzati, 2 BUY, 273 veto",
   "02:37:09 ORACLE   360 raccolti, 276 analizzati, 2 BUY, 274 veto",
   "02:36:47 ORACLE   360 raccolti, 271 analizzati, 2 BUY, 269 veto",
-  "02:36:25 ORACLE   360 raccolti, 268 analizzati, 2 BUY, 266 veto",
-  "02:36:03 ORACLE   360 raccolti, 277 analizzati, 2 BUY, 275 veto",
-  "02:35:41 ORACLE   360 raccolti, 274 analizzati, 2 BUY, 272 veto",
-  "02:35:19 ORACLE   360 raccolti, 268 analizzati, 2 BUY, 266 veto",
-  "02:34:56 ORACLE   360 raccolti, 261 analizzati, 2 BUY, 259 veto",
-  "02:34:33 ORACLE   360 raccolti, 262 analizzati, 2 BUY, 260 veto",
-  "02:34:12 ORACLE   360 raccolti, 254 analizzati, 2 BUY, 252 veto",
-  "02:34:10 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)",
-  "02:33:49 ORACLE   360 raccolti, 258 analizzati, 2 BUY, 256 veto",
-  "02:33:27 ORACLE   360 raccolti, 256 analizzati, 2 BUY, 254 veto",
-  "02:33:05 ORACLE   360 raccolti, 251 analizzati, 2 BUY, 249 veto",
-  "02:32:43 ORACLE   360 raccolti, 256 analizzati, 2 BUY, 254 veto",
-  "02:32:20 ORACLE   360 raccolti, 263 analizzati, 2 BUY, 261 veto",
-  "02:31:58 ORACLE   360 raccolti, 256 analizzati, 2 BUY, 254 veto",
-  "02:31:36 ORACLE   360 raccolti, 265 analizzati, 2 BUY, 263 veto"
+  "02:36:25 ORACLE   360 raccolti, 268 analizzati, 2 BUY, 266 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
