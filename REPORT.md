@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-07 16:26 UTC · in esecuzione da 14.8 giorni · 743 run
+Aggiornato: 2026-12-07 16:31 UTC · in esecuzione da 14.8 giorni · 743 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-07 16:26 UTC · in esecuzione da 14.8 giorni · 743 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.26) |
+| P&L realizzato | -0.0870 SOL (~$-5.25) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 558590 lanci noti, 89951 creatori; 238 Coin in fascia alta viste (177 creatori), 71 raddoppiate (47 creatori). Creatore trovato: tabella 17, richiesta esterna 0, sconosciuto 0.
+Memoria: 558768 lanci noti, 89975 creatori; 238 Coin in fascia alta viste (177 creatori), 71 raddoppiate (47 creatori). Creatore trovato: tabella 17, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+16:31:11 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 275 veto
+16:30:59 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 262 veto
+16:30:32 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 256 veto
+16:30:21 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 280 veto
+16:29:53 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 275 veto
+16:29:42 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 278 veto
+16:29:16 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 268 veto
+16:28:55 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 275 veto
+16:28:31 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 274 veto
+16:28:20 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 273 veto
+16:27:54 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 273 veto
+16:27:31 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 264 veto
+16:27:10 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 270 veto
+16:26:47 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 274 veto
+16:26:26 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 271 veto
 16:26:04 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 273 veto
 16:25:53 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 265 veto
 16:25:37 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 276 veto
@@ -132,21 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 16:18:34 ORACLE   360 raccolti, 255 analizzati, 0 BUY, 255 veto
 16:18:11 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 266 veto
 16:17:58 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 267 veto
-16:17:33 ORACLE   360 raccolti, 249 analizzati, 0 BUY, 249 veto
-16:17:10 ORACLE   360 raccolti, 258 analizzati, 0 BUY, 258 veto
-16:16:47 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 266 veto
-16:16:36 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 262 veto
-16:16:09 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 271 veto
-16:15:46 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 266 veto
-16:15:23 ORACLE   360 raccolti, 260 analizzati, 0 BUY, 260 veto
-16:15:01 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 286 veto
-16:14:40 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 277 veto
-16:14:17 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 267 veto
-16:14:16 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
-16:14:16 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)
-16:13:55 ORACLE   360 raccolti, 284 analizzati, 0 BUY, 284 veto
-16:13:33 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 278 veto
-16:13:11 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 277 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
