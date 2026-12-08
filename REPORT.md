@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-08 21:19 UTC · in esecuzione da 16.0 giorni · 777 run
+Aggiornato: 2026-12-08 21:24 UTC · in esecuzione da 16.0 giorni · 777 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-08 21:19 UTC · in esecuzione da 16.0 giorni · 777 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.21) |
+| P&L realizzato | -0.0870 SOL (~$-5.22) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 564651 lanci noti, 87695 creatori; 248 Coin in fascia alta viste (184 creatori), 71 raddoppiate (47 creatori). Creatore trovato: tabella 0, richiesta esterna 0, sconosciuto 0.
+Memoria: 565117 lanci noti, 87709 creatori; 248 Coin in fascia alta viste (184 creatori), 71 raddoppiate (47 creatori). Creatore trovato: tabella 0, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,22 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+21:24:15 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 295 veto
+21:23:49 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 288 veto
+21:23:25 ORACLE   360 raccolti, 300 analizzati, 0 BUY, 300 veto
+21:23:13 ORACLE   360 raccolti, 297 analizzati, 0 BUY, 297 veto
+21:22:47 ORACLE   360 raccolti, 302 analizzati, 0 BUY, 302 veto
+21:22:34 ORACLE   360 raccolti, 293 analizzati, 0 BUY, 293 veto
+21:22:09 ORACLE   360 raccolti, 299 analizzati, 0 BUY, 299 veto
+21:21:57 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 278 veto
+21:21:36 ORACLE   360 raccolti, 203 analizzati, 0 BUY, 203 veto
+21:21:15 ORACLE   360 raccolti, 227 analizzati, 0 BUY, 227 veto
+21:20:49 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 271 veto
+21:20:35 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 274 veto
+21:20:20 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 277 veto
+21:20:03 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 264 veto
+21:19:46 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 280 veto
+21:19:30 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 272 veto
 21:19:11 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 283 veto
 21:18:55 ORACLE   360 raccolti, 261 analizzati, 0 BUY, 261 veto
 21:18:38 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 269 veto
@@ -131,22 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 21:12:23 SCOUT    DexScreener errore: This operation was aborted
 21:11:59 SCOUT    DexScreener errore: This operation was aborted
 21:11:41 SCOUT    DexScreener errore: This operation was aborted
-21:11:26 SCOUT    DexScreener errore: HTTP 521
-21:11:15 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 279 veto
-21:10:53 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 289 veto
-21:10:32 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 288 veto
-21:10:09 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 272 veto
-21:09:49 ORACLE   360 raccolti, 214 analizzati, 0 BUY, 214 veto
-21:09:38 SCOUT    DexScreener errore: This operation was aborted
-21:09:18 SCOUT    DexScreener errore: This operation was aborted
-21:09:01 SCOUT    DexScreener errore: This operation was aborted
-21:08:46 SCOUT    profili: This operation was aborted
-21:08:20 ORACLE   360 raccolti, 125 analizzati, 0 BUY, 125 veto
-21:08:20 SCOUT    DexScreener errore: This operation was aborted
-21:08:05 SCOUT    DexScreener errore: HTTP 521
-21:08:00 SCOUT    DexScreener errore: This operation was aborted
-21:07:44 SCOUT    DexScreener errore: This operation was aborted
-21:07:27 SCOUT    DexScreener errore: This operation was aborted
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
