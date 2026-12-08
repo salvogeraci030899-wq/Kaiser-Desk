@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-08 04:05 UTC · in esecuzione da 15.3 giorni · 757 run
+Aggiornato: 2026-12-08 04:10 UTC · in esecuzione da 15.3 giorni · 757 run
 
 | | |
 |---|---|
@@ -59,11 +59,11 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 | Prendo chiusi | 20 di 50, netto medio -3.6% (intervallo -14.2% / +7.0%), in utile 30% |
 | Scarto simulati chiusi | 0; ancora aperti 0 |
 | Prendo meno Scarto (limite inferiore) | n/d |
-| Avvisi senza risposta | 56 |
+| Avvisi senza risposta | 58 |
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 558160 lanci noti, 88452 creatori; 244 Coin in fascia alta viste (182 creatori), 71 raddoppiate (47 creatori). Creatore trovato: tabella 53, richiesta esterna 0, sconosciuto 0.
+Memoria: 558294 lanci noti, 88460 creatori; 244 Coin in fascia alta viste (182 creatori), 71 raddoppiate (47 creatori). Creatore trovato: tabella 65, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,22 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+04:10:44 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 266 veto
+04:10:22 ORACLE   360 raccolti, 258 analizzati, 0 BUY, 258 veto
+04:10:14 SCOUT    DexScreener errore: This operation was aborted
+04:09:46 ORACLE   360 raccolti, 281 analizzati, 1 BUY, 280 veto
+04:09:25 ORACLE   360 raccolti, 275 analizzati, 1 BUY, 274 veto
+04:09:04 ORACLE   360 raccolti, 287 analizzati, 1 BUY, 286 veto
+04:08:46 ORACLE   360 raccolti, 259 analizzati, 2 BUY, 257 veto
+04:08:40 SCOUT    DexScreener errore: This operation was aborted
+04:08:14 ORACLE   360 raccolti, 280 analizzati, 2 BUY, 278 veto
+04:07:48 ORACLE   360 raccolti, 287 analizzati, 2 BUY, 285 veto
+04:07:06 ORACLE   360 raccolti, 253 analizzati, 1 BUY, 252 veto
+04:07:02 SCOUT    DexScreener errore: This operation was aborted
+04:06:34 ORACLE   360 raccolti, 284 analizzati, 1 BUY, 283 veto
+04:06:12 ORACLE   360 raccolti, 234 analizzati, 1 BUY, 233 veto
+04:06:08 SCOUT    DexScreener errore: This operation was aborted
+04:05:53 SCOUT    DexScreener errore: This operation was aborted
 04:05:27 ORACLE   360 raccolti, 264 analizzati, 1 BUY, 263 veto
 04:05:27 SCOUT    DexScreener errore: This operation was aborted
 04:04:58 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 268 veto
@@ -131,22 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 03:58:21 ORACLE   360 raccolti, 290 analizzati, 2 BUY, 288 veto
 03:57:58 ORACLE   360 raccolti, 291 analizzati, 2 BUY, 289 veto
 03:57:36 ORACLE   360 raccolti, 283 analizzati, 2 BUY, 281 veto
-03:57:15 ORACLE   360 raccolti, 267 analizzati, 2 BUY, 265 veto
-03:57:12 SCOUT    DexScreener errore: This operation was aborted
-03:56:10 ORACLE   360 raccolti, 287 analizzati, 2 BUY, 285 veto
-03:55:52 ORACLE   360 raccolti, 281 analizzati, 2 BUY, 279 veto
-03:55:29 ORACLE   360 raccolti, 282 analizzati, 2 BUY, 280 veto
-03:55:11 ORACLE   356 raccolti, 285 analizzati, 2 BUY, 283 veto
-03:54:52 ORACLE   348 raccolti, 253 analizzati, 2 BUY, 251 veto
-03:54:46 SCOUT    DexScreener errore: This operation was aborted
-03:54:18 ORACLE   329 raccolti, 268 analizzati, 2 BUY, 266 veto
-03:53:57 QUARTER  SEGNALE $GRINDOOR score 80 (semi-automatico)
-03:53:57 ORACLE   323 raccolti, 261 analizzati, 2 BUY, 259 veto
-03:53:35 ORACLE   314 raccolti, 218 analizzati, 0 BUY, 218 veto
-03:53:35 SCOUT    DexScreener errore: This operation was aborted
-03:53:09 ORACLE   288 raccolti, 229 analizzati, 0 BUY, 229 veto
-03:52:49 ORACLE   276 raccolti, 219 analizzati, 0 BUY, 219 veto
-03:52:18 ORACLE   267 raccolti, 206 analizzati, 0 BUY, 206 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
