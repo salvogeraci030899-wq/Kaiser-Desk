@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-08 20:41 UTC · in esecuzione da 16.0 giorni · 777 run
+Aggiornato: 2026-12-08 20:47 UTC · in esecuzione da 16.0 giorni · 777 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 562811 lanci noti, 87509 creatori; 248 Coin in fascia alta viste (184 creatori), 71 raddoppiate (47 creatori). Creatore trovato: tabella 0, richiesta esterna 0, sconosciuto 0.
+Memoria: 562985 lanci noti, 87533 creatori; 248 Coin in fascia alta viste (184 creatori), 71 raddoppiate (47 creatori). Creatore trovato: tabella 0, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,27 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+20:47:06 ORACLE   360 raccolti, 92 analizzati, 0 BUY, 92 veto
+20:47:06 SCOUT    DexScreener errore: This operation was aborted
+20:46:51 SCOUT    DexScreener errore: This operation was aborted
+20:46:36 SCOUT    DexScreener errore: This operation was aborted
+20:46:21 SCOUT    DexScreener errore: HTTP 500
+20:46:08 SCOUT    DexScreener errore: This operation was aborted
+20:45:53 SCOUT    DexScreener errore: This operation was aborted
+20:45:38 SCOUT    DexScreener errore: This operation was aborted
+20:45:23 SCOUT    DexScreener errore: This operation was aborted
+20:44:23 ORACLE   360 raccolti, 113 analizzati, 0 BUY, 113 veto
+20:44:23 SCOUT    DexScreener errore: This operation was aborted
+20:44:08 SCOUT    DexScreener errore: HTTP 500
+20:43:56 SCOUT    DexScreener errore: HTTP 500
+20:43:46 SCOUT    DexScreener errore: HTTP 500
+20:43:36 SCOUT    DexScreener errore: This operation was aborted
+20:43:21 SCOUT    DexScreener errore: HTTP 500
+20:43:11 SCOUT    DexScreener errore: This operation was aborted
+20:42:42 ORACLE   360 raccolti, 211 analizzati, 0 BUY, 211 veto
+20:42:39 SCOUT    DexScreener errore: HTTP 500
+20:42:19 SCOUT    DexScreener errore: This operation was aborted
+20:41:57 SCOUT    DexScreener errore: HTTP 500
 20:41:35 ORACLE   360 raccolti, 261 analizzati, 0 BUY, 261 veto
 20:41:23 SCOUT    DexScreener errore: HTTP 500
 20:40:31 ORACLE   348 raccolti, 227 analizzati, 0 BUY, 227 veto
@@ -126,27 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 20:36:27 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
 20:36:27 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
 20:36:27 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-20:36:27 KAISER   run #777 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off
-20:36:27 CREATORI memoria: 562626 lanci, 87496 creatori, 248 Coin in fascia alta
-20:36:00 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
-20:35:45 ORACLE   360 raccolti, 252 analizzati, 0 BUY, 252 veto
-20:35:23 ORACLE   360 raccolti, 243 analizzati, 0 BUY, 243 veto
-20:35:00 ORACLE   360 raccolti, 258 analizzati, 0 BUY, 258 veto
-20:34:36 ORACLE   360 raccolti, 260 analizzati, 0 BUY, 260 veto
-20:34:13 ORACLE   360 raccolti, 241 analizzati, 0 BUY, 241 veto
-20:33:50 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 265 veto
-20:33:28 ORACLE   360 raccolti, 244 analizzati, 0 BUY, 244 veto
-20:33:03 ORACLE   360 raccolti, 246 analizzati, 0 BUY, 246 veto
-20:32:40 ORACLE   360 raccolti, 251 analizzati, 0 BUY, 251 veto
-20:32:16 ORACLE   360 raccolti, 252 analizzati, 0 BUY, 252 veto
-20:31:53 ORACLE   360 raccolti, 247 analizzati, 0 BUY, 247 veto
-20:31:31 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 256 veto
-20:31:07 ORACLE   360 raccolti, 247 analizzati, 0 BUY, 247 veto
-20:30:55 ORACLE   360 raccolti, 246 analizzati, 0 BUY, 246 veto
-20:30:37 ORACLE   360 raccolti, 246 analizzati, 0 BUY, 246 veto
-20:30:21 ORACLE   360 raccolti, 236 analizzati, 0 BUY, 236 veto
-20:30:19 SCOUT    DexScreener errore: This operation was aborted
-20:29:44 ORACLE   360 raccolti, 249 analizzati, 0 BUY, 249 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
