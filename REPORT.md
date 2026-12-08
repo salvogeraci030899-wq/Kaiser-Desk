@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-08 20:57 UTC · in esecuzione da 16.0 giorni · 777 run
+Aggiornato: 2026-12-08 21:03 UTC · in esecuzione da 16.0 giorni · 777 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-08 20:57 UTC · in esecuzione da 16.0 giorni · 777 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.22) |
+| P&L realizzato | -0.0870 SOL (~$-5.20) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 563391 lanci noti, 87577 creatori; 248 Coin in fascia alta viste (184 creatori), 71 raddoppiate (47 creatori). Creatore trovato: tabella 0, richiesta esterna 0, sconosciuto 0.
+Memoria: 563591 lanci noti, 87621 creatori; 248 Coin in fascia alta viste (184 creatori), 71 raddoppiate (47 creatori). Creatore trovato: tabella 0, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,27 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+21:03:00 ORACLE   360 raccolti, 203 analizzati, 0 BUY, 203 veto
+21:03:00 SCOUT    DexScreener errore: This operation was aborted
+21:02:45 SCOUT    DexScreener errore: This operation was aborted
+21:02:09 SCOUT    DexScreener errore: This operation was aborted
+21:01:35 ORACLE   360 raccolti, 175 analizzati, 0 BUY, 175 veto
+21:01:35 SCOUT    DexScreener errore: This operation was aborted
+21:01:14 SCOUT    DexScreener errore: This operation was aborted
+21:00:55 SCOUT    DexScreener errore: This operation was aborted
+21:00:38 SCOUT    DexScreener errore: This operation was aborted
+21:00:05 ORACLE   360 raccolti, 201 analizzati, 0 BUY, 201 veto
+21:00:03 SCOUT    DexScreener errore: This operation was aborted
+20:59:48 SCOUT    DexScreener errore: This operation was aborted
+20:59:30 SCOUT    DexScreener errore: This operation was aborted
+20:59:08 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
+20:59:08 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
+20:59:08 SCOUT    gecko top: HTTP 429 (riuso l'ultimo elenco)
+20:59:08 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)
+20:58:58 ORACLE   360 raccolti, 203 analizzati, 0 BUY, 203 veto
+20:58:57 SCOUT    DexScreener errore: This operation was aborted
+20:58:42 SCOUT    DexScreener errore: This operation was aborted
+20:58:24 SCOUT    DexScreener errore: This operation was aborted
 20:57:51 ORACLE   360 raccolti, 206 analizzati, 0 BUY, 206 veto
 20:57:51 SCOUT    DexScreener errore: This operation was aborted
 20:57:30 SCOUT    DexScreener errore: This operation was aborted
@@ -126,27 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 20:53:29 SCOUT    DexScreener errore: This operation was aborted
 20:53:14 SCOUT    DexScreener errore: This operation was aborted
 20:52:39 ORACLE   360 raccolti, 146 analizzati, 0 BUY, 146 veto
-20:52:24 SCOUT    DexScreener errore: This operation was aborted
-20:51:55 SCOUT    DexScreener errore: This operation was aborted
-20:51:40 SCOUT    DexScreener errore: HTTP 500
-20:51:28 SCOUT    DexScreener errore: This operation was aborted
-20:51:10 SCOUT    DexScreener errore: This operation was aborted
-20:50:30 ORACLE   360 raccolti, 105 analizzati, 0 BUY, 105 veto
-20:50:30 SCOUT    DexScreener errore: This operation was aborted
-20:50:15 SCOUT    DexScreener errore: HTTP 500
-20:50:06 SCOUT    DexScreener errore: HTTP 500
-20:49:56 SCOUT    DexScreener errore: This operation was aborted
-20:49:32 SCOUT    DexScreener errore: This operation was aborted
-20:49:17 SCOUT    DexScreener errore: This operation was aborted
-20:49:01 SCOUT    DexScreener errore: This operation was aborted
-20:48:34 ORACLE   360 raccolti, 168 analizzati, 0 BUY, 168 veto
-20:48:34 SCOUT    DexScreener errore: HTTP 500
-20:48:14 SCOUT    DexScreener errore: This operation was aborted
-20:47:56 SCOUT    DexScreener errore: This operation was aborted
-20:47:41 SCOUT    DexScreener errore: HTTP 500
-20:47:32 SCOUT    DexScreener errore: This operation was aborted
-20:47:06 ORACLE   360 raccolti, 92 analizzati, 0 BUY, 92 veto
-20:47:06 SCOUT    DexScreener errore: This operation was aborted
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
