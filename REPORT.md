@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-08 21:08 UTC · in esecuzione da 16.0 giorni · 777 run
+Aggiornato: 2026-12-08 21:14 UTC · in esecuzione da 16.0 giorni · 777 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 563906 lanci noti, 87646 creatori; 248 Coin in fascia alta viste (184 creatori), 71 raddoppiate (47 creatori). Creatore trovato: tabella 0, richiesta esterna 0, sconosciuto 0.
+Memoria: 564154 lanci noti, 87680 creatori; 248 Coin in fascia alta viste (184 creatori), 71 raddoppiate (47 creatori). Creatore trovato: tabella 0, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,25 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+21:14:10 ORACLE   360 raccolti, 257 analizzati, 0 BUY, 257 veto
+21:13:53 SCOUT    DexScreener errore: This operation was aborted
+21:13:38 SCOUT    DexScreener errore: This operation was aborted
+21:13:13 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 282 veto
+21:12:52 ORACLE   360 raccolti, 284 analizzati, 0 BUY, 284 veto
+21:12:23 ORACLE   360 raccolti, 196 analizzati, 0 BUY, 196 veto
+21:12:23 SCOUT    DexScreener errore: This operation was aborted
+21:11:59 SCOUT    DexScreener errore: This operation was aborted
+21:11:41 SCOUT    DexScreener errore: This operation was aborted
+21:11:26 SCOUT    DexScreener errore: HTTP 521
+21:11:15 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 279 veto
+21:10:53 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 289 veto
+21:10:32 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 288 veto
+21:10:09 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 272 veto
+21:09:49 ORACLE   360 raccolti, 214 analizzati, 0 BUY, 214 veto
+21:09:38 SCOUT    DexScreener errore: This operation was aborted
+21:09:18 SCOUT    DexScreener errore: This operation was aborted
+21:09:01 SCOUT    DexScreener errore: This operation was aborted
+21:08:46 SCOUT    profili: This operation was aborted
 21:08:20 ORACLE   360 raccolti, 125 analizzati, 0 BUY, 125 veto
 21:08:20 SCOUT    DexScreener errore: This operation was aborted
 21:08:05 SCOUT    DexScreener errore: HTTP 521
@@ -128,25 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 21:03:00 ORACLE   360 raccolti, 203 analizzati, 0 BUY, 203 veto
 21:03:00 SCOUT    DexScreener errore: This operation was aborted
 21:02:45 SCOUT    DexScreener errore: This operation was aborted
-21:02:09 SCOUT    DexScreener errore: This operation was aborted
-21:01:35 ORACLE   360 raccolti, 175 analizzati, 0 BUY, 175 veto
-21:01:35 SCOUT    DexScreener errore: This operation was aborted
-21:01:14 SCOUT    DexScreener errore: This operation was aborted
-21:00:55 SCOUT    DexScreener errore: This operation was aborted
-21:00:38 SCOUT    DexScreener errore: This operation was aborted
-21:00:05 ORACLE   360 raccolti, 201 analizzati, 0 BUY, 201 veto
-21:00:03 SCOUT    DexScreener errore: This operation was aborted
-20:59:48 SCOUT    DexScreener errore: This operation was aborted
-20:59:30 SCOUT    DexScreener errore: This operation was aborted
-20:59:08 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
-20:59:08 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
-20:59:08 SCOUT    gecko top: HTTP 429 (riuso l'ultimo elenco)
-20:59:08 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)
-20:58:58 ORACLE   360 raccolti, 203 analizzati, 0 BUY, 203 veto
-20:58:57 SCOUT    DexScreener errore: This operation was aborted
-20:58:42 SCOUT    DexScreener errore: This operation was aborted
-20:58:24 SCOUT    DexScreener errore: This operation was aborted
-20:57:51 ORACLE   360 raccolti, 206 analizzati, 0 BUY, 206 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
