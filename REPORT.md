@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-09 16:28 UTC · in esecuzione da 16.8 giorni · 800 run
+Aggiornato: 2026-12-09 16:34 UTC · in esecuzione da 16.8 giorni · 800 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-09 16:28 UTC · in esecuzione da 16.8 giorni · 800 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.41) |
+| P&L realizzato | -0.0870 SOL (~$-5.43) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,8 +63,8 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 569717 lanci noti, 87053 creatori; 257 Coin in fascia alta viste (188 creatori), 73 raddoppiate (48 creatori). Creatore trovato: tabella 99, richiesta esterna 0, sconosciuto 0.
-Richieste esterne per il creatore: nessuna ancora.
+Memoria: 569892 lanci noti, 87078 creatori; 258 Coin in fascia alta viste (189 creatori), 73 raddoppiate (48 creatori). Creatore trovato: tabella 113, richiesta esterna 1, sconosciuto 0.
+Richieste esterne per il creatore: pump v3: 0 riuscite, 1 fallite (ultimo errore: HTTP 404); pump v1: 0 riuscite, 1 fallite (ultimo errore: HTTP 530); jupiter: 1 riuscite, 0 fallite.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
 |---|---|---|---|---|
@@ -72,7 +72,7 @@ Richieste esterne per il creatore: nessuna ancora.
 | 1M-2M | 4 | 0 / 0 | 1 | -19.6% |
 | 2M+ | 0 | 0 / 0 | 0 | n/d |
 
-Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 12-06: 13 / 11; 12-07: 14 / 13; 12-08: 14 / 12; 12-09: 7 / 6.
+Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 12-06: 13 / 11; 12-07: 14 / 13; 12-08: 14 / 12; 12-09: 8 / 6.
 
 ## Uscite per motivo
 | Motivo | Trade | P&L SOL |
@@ -107,6 +107,20 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+16:34:04 ORACLE   360 raccolti, 280 analizzati, 1 BUY, 279 veto
+16:33:42 ORACLE   360 raccolti, 260 analizzati, 1 BUY, 259 veto
+16:33:20 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 270 veto
+16:32:58 ORACLE   360 raccolti, 266 analizzati, 1 BUY, 265 veto
+16:32:36 ORACLE   360 raccolti, 265 analizzati, 1 BUY, 264 veto
+16:32:14 ORACLE   360 raccolti, 261 analizzati, 1 BUY, 260 veto
+16:31:51 ORACLE   360 raccolti, 267 analizzati, 1 BUY, 266 veto
+16:31:30 ORACLE   360 raccolti, 260 analizzati, 1 BUY, 259 veto
+16:31:07 ORACLE   360 raccolti, 280 analizzati, 1 BUY, 279 veto
+16:30:46 ORACLE   360 raccolti, 267 analizzati, 1 BUY, 266 veto
+16:30:24 ORACLE   360 raccolti, 269 analizzati, 1 BUY, 267 veto
+16:30:01 ORACLE   360 raccolti, 276 analizzati, 1 BUY, 275 veto
+16:29:39 ORACLE   360 raccolti, 280 analizzati, 1 BUY, 279 veto
+16:29:17 ORACLE   360 raccolti, 262 analizzati, 1 BUY, 261 veto
 16:28:55 ORACLE   360 raccolti, 275 analizzati, 1 BUY, 274 veto
 16:28:33 ORACLE   360 raccolti, 277 analizzati, 1 BUY, 276 veto
 16:28:12 ORACLE   360 raccolti, 269 analizzati, 1 BUY, 268 veto
@@ -133,20 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 16:21:15 SCOUT    prezzo SOL non disponibile: HTTP 500
 16:20:55 ORACLE   360 raccolti, 273 analizzati, 1 BUY, 272 veto
 16:20:53 SCOUT    prezzo SOL non disponibile: HTTP 500
-16:20:33 ORACLE   360 raccolti, 266 analizzati, 1 BUY, 265 veto
-16:20:31 SCOUT    prezzo SOL non disponibile: HTTP 500
-16:20:10 ORACLE   360 raccolti, 273 analizzati, 1 BUY, 272 veto
-16:20:09 SCOUT    prezzo SOL non disponibile: HTTP 500
-16:19:49 ORACLE   360 raccolti, 282 analizzati, 1 BUY, 281 veto
-16:19:47 SCOUT    prezzo SOL non disponibile: HTTP 500
-16:19:27 ORACLE   360 raccolti, 272 analizzati, 1 BUY, 271 veto
-16:19:25 SCOUT    jup organic: HTTP 500 (riuso l'ultimo elenco)
-16:19:25 SCOUT    jup nuovi: HTTP 500 (riuso l'ultimo elenco)
-16:19:25 SCOUT    jup trend: HTTP 500 (riuso l'ultimo elenco)
-16:19:25 SCOUT    prezzo SOL non disponibile: HTTP 500
-16:19:05 ORACLE   360 raccolti, 277 analizzati, 1 BUY, 276 veto
-16:19:03 SCOUT    prezzo SOL non disponibile: HTTP 500
-16:18:43 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 270 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
