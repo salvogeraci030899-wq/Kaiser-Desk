@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-09 20:22 UTC · in esecuzione da 16.9 giorni · 805 run
+Aggiornato: 2026-12-09 20:28 UTC · in esecuzione da 16.9 giorni · 805 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 568107 lanci noti, 86583 creatori; 259 Coin in fascia alta viste (190 creatori), 73 raddoppiate (48 creatori). Creatore trovato: tabella 64, richiesta esterna 0, sconosciuto 0.
+Memoria: 568282 lanci noti, 86600 creatori; 259 Coin in fascia alta viste (190 creatori), 73 raddoppiate (48 creatori). Creatore trovato: tabella 64, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,32 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+20:28:35 ORACLE   360 raccolti, 0 analizzati, 0 BUY, 0 veto
+20:28:35 SCOUT    DexScreener errore: HTTP 500
+20:28:23 SCOUT    DexScreener errore: HTTP 500
+20:28:14 SCOUT    DexScreener errore: HTTP 500
+20:28:04 SCOUT    DexScreener errore: HTTP 525
+20:27:50 SCOUT    DexScreener errore: HTTP 500
+20:27:40 SCOUT    DexScreener errore: HTTP 500
+20:27:29 SCOUT    DexScreener errore: HTTP 500
+20:27:20 SCOUT    DexScreener errore: This operation was aborted
+20:27:05 SCOUT    DexScreener errore: This operation was aborted
+20:26:50 SCOUT    DexScreener errore: HTTP 500
+20:26:35 SCOUT    DexScreener errore: HTTP 500
+20:26:24 SCOUT    DexScreener errore: HTTP 500
+20:25:49 ORACLE   360 raccolti, 0 analizzati, 0 BUY, 0 veto
+20:25:49 SCOUT    DexScreener errore: This operation was aborted
+20:25:34 SCOUT    DexScreener errore: HTTP 500
+20:25:25 SCOUT    DexScreener errore: HTTP 500
+20:25:12 SCOUT    DexScreener errore: HTTP 500
+20:25:01 SCOUT    DexScreener errore: HTTP 500
+20:24:51 SCOUT    DexScreener errore: HTTP 500
+20:24:41 SCOUT    DexScreener errore: HTTP 500
+20:24:30 SCOUT    DexScreener errore: This operation was aborted
+20:24:15 SCOUT    DexScreener errore: HTTP 500
+20:24:04 SCOUT    DexScreener errore: This operation was aborted
+20:23:49 SCOUT    DexScreener errore: This operation was aborted
+20:23:34 SCOUT    DexScreener errore: HTTP 500
 20:22:58 ORACLE   360 raccolti, 0 analizzati, 0 BUY, 0 veto
 20:22:58 SCOUT    DexScreener errore: This operation was aborted
 20:22:43 SCOUT    DexScreener errore: HTTP 500
@@ -121,32 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 20:20:53 SCOUT    DexScreener errore: HTTP 500
 20:20:44 SCOUT    DexScreener errore: This operation was aborted
 20:20:03 ORACLE   360 raccolti, 49 analizzati, 0 BUY, 49 veto
-20:19:46 SCOUT    DexScreener errore: HTTP 500
-20:19:32 SCOUT    DexScreener errore: HTTP 500
-20:19:23 SCOUT    DexScreener errore: HTTP 500
-20:19:12 SCOUT    DexScreener errore: HTTP 500
-20:19:03 SCOUT    DexScreener errore: HTTP 500
-20:18:54 SCOUT    DexScreener errore: HTTP 500
-20:18:44 SCOUT    DexScreener errore: HTTP 500
-20:18:35 SCOUT    DexScreener errore: HTTP 500
-20:18:26 SCOUT    DexScreener errore: HTTP 500
-20:18:16 SCOUT    DexScreener errore: HTTP 500
-20:17:41 ORACLE   360 raccolti, 137 analizzati, 1 BUY, 135 veto
-20:17:41 SCOUT    DexScreener errore: HTTP 500
-20:17:31 SCOUT    DexScreener errore: HTTP 500
-20:17:22 SCOUT    DexScreener errore: HTTP 500
-20:17:13 SCOUT    DexScreener errore: HTTP 500
-20:17:03 SCOUT    DexScreener errore: HTTP 500
-20:16:54 SCOUT    DexScreener errore: HTTP 500
-20:15:53 ORACLE   360 raccolti, 295 analizzati, 1 BUY, 293 veto
-20:15:18 ORACLE   360 raccolti, 275 analizzati, 1 BUY, 273 veto
-20:14:50 ORACLE   360 raccolti, 287 analizzati, 1 BUY, 285 veto
-20:14:25 ORACLE   360 raccolti, 280 analizzati, 1 BUY, 278 veto
-20:14:03 ORACLE   360 raccolti, 278 analizzati, 1 BUY, 276 veto
-20:13:38 ORACLE   360 raccolti, 272 analizzati, 1 BUY, 270 veto
-20:13:18 ORACLE   360 raccolti, 281 analizzati, 1 BUY, 279 veto
-20:12:52 ORACLE   360 raccolti, 277 analizzati, 1 BUY, 275 veto
-20:12:26 ORACLE   360 raccolti, 287 analizzati, 1 BUY, 285 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
