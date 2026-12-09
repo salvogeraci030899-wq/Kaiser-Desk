@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-09 21:25 UTC · in esecuzione da 17.0 giorni · 806 run
+Aggiornato: 2026-12-09 21:30 UTC · in esecuzione da 17.0 giorni · 806 run
 
 | | |
 |---|---|
@@ -59,11 +59,11 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 | Prendo chiusi | 20 di 50, netto medio -3.6% (intervallo -14.2% / +7.0%), in utile 30% |
 | Scarto simulati chiusi | 0; ancora aperti 0 |
 | Prendo meno Scarto (limite inferiore) | n/d |
-| Avvisi senza risposta | 59 |
+| Avvisi senza risposta | 58 |
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 570233 lanci noti, 86893 creatori; 259 Coin in fascia alta viste (190 creatori), 73 raddoppiate (48 creatori). Creatore trovato: tabella 29, richiesta esterna 0, sconosciuto 0.
+Memoria: 570372 lanci noti, 86916 creatori; 261 Coin in fascia alta viste (191 creatori), 73 raddoppiate (48 creatori). Creatore trovato: tabella 52, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -72,7 +72,7 @@ Richieste esterne per il creatore: nessuna ancora.
 | 1M-2M | 4 | 0 / 0 | 1 | -19.6% |
 | 2M+ | 0 | 0 / 0 | 0 | n/d |
 
-Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 12-06: 13 / 11; 12-07: 14 / 13; 12-08: 14 / 12; 12-09: 9 / 7.
+Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 12-06: 13 / 11; 12-07: 14 / 13; 12-08: 14 / 12; 12-09: 11 / 8.
 
 ## Uscite per motivo
 | Motivo | Trade | P&L SOL |
@@ -107,6 +107,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+21:30:01 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 270 veto
+21:29:39 ORACLE   360 raccolti, 270 analizzati, 1 BUY, 267 veto
+21:29:17 QUARTER  SEGNALE $REVBTC score 66 (semi-automatico)
+21:29:17 ORACLE   360 raccolti, 272 analizzati, 1 BUY, 269 veto
+21:28:55 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 278 veto
+21:28:33 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 264 veto
+21:28:12 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 276 veto
+21:27:50 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 266 veto
+21:27:28 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 268 veto
+21:27:07 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 266 veto
+21:26:46 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 268 veto
+21:26:24 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 270 veto
+21:26:03 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 263 veto
+21:25:42 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 263 veto
+21:25:20 ORACLE   360 raccolti, 258 analizzati, 0 BUY, 257 veto
 21:24:59 ORACLE   360 raccolti, 258 analizzati, 0 BUY, 257 veto
 21:24:38 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 264 veto
 21:24:16 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 265 veto
@@ -132,21 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 21:17:20 ORACLE   360 raccolti, 284 analizzati, 0 BUY, 283 veto
 21:16:58 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 274 veto
 21:16:37 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 278 veto
-21:16:15 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 277 veto
-21:15:53 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 286 veto
-21:15:42 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 278 veto
-21:15:27 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 287 veto
-21:15:05 ORACLE   360 raccolti, 237 analizzati, 0 BUY, 237 veto
-21:15:03 SCOUT    DexScreener errore: This operation was aborted
-21:14:34 SCOUT    DexScreener errore: This operation was aborted
-21:14:08 ORACLE   360 raccolti, 95 analizzati, 0 BUY, 94 veto
-21:13:51 SCOUT    DexScreener errore: This operation was aborted
-21:13:36 SCOUT    DexScreener errore: HTTP 500
-21:13:26 SCOUT    DexScreener errore: This operation was aborted
-21:13:11 SCOUT    DexScreener errore: HTTP 500
-21:13:02 SCOUT    DexScreener errore: HTTP 500
-21:12:43 SCOUT    DexScreener errore: HTTP 500
-21:12:33 SCOUT    DexScreener errore: HTTP 500
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
