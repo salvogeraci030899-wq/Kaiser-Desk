@@ -952,34 +952,6 @@
  ],
  "signals": [
   {
-   "t": 1796914232799,
-   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-   "sym": "TWO",
-   "score": 64,
-   "priceNative": 0.00003245
-  },
-  {
-   "t": 1796914254884,
-   "mint": "12hGLWRaBgUNCXwLH76Ky6TMieatjvLSayLduoAopump",
-   "sym": "VCITY",
-   "score": 76,
-   "priceNative": 0.00001159
-  },
-  {
-   "t": 1796914254884,
-   "mint": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
-   "sym": "HOLD",
-   "score": 73,
-   "priceNative": 0.00001633
-  },
-  {
-   "t": 1796914254884,
-   "mint": "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump",
-   "sym": "Cupsey",
-   "score": 67,
-   "priceNative": 0.00002682
-  },
-  {
    "t": 1796914276969,
    "mint": "12hGLWRaBgUNCXwLH76Ky6TMieatjvLSayLduoAopump",
    "sym": "VCITY",
@@ -7950,6 +7922,34 @@
    "sym": "QLAUDIA",
    "score": 75,
    "priceNative": 0.000009873
+  },
+  {
+   "t": 1796934099557,
+   "mint": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump",
+   "sym": "QLAUDIA",
+   "score": 75,
+   "priceNative": 0.000009831
+  },
+  {
+   "t": 1796934121071,
+   "mint": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump",
+   "sym": "QLAUDIA",
+   "score": 75,
+   "priceNative": 0.000009831
+  },
+  {
+   "t": 1796934250679,
+   "mint": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump",
+   "sym": "QLAUDIA",
+   "score": 76,
+   "priceNative": 0.000009976
+  },
+  {
+   "t": 1796934272131,
+   "mint": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump",
+   "sym": "QLAUDIA",
+   "score": 76,
+   "priceNative": 0.000009976
   }
  ],
  "alerts": [
@@ -9355,6 +9355,18 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "20:25:18 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL",
+  "20:25:15 ORACLE   360 raccolti, 257 analizzati, 0 BUY, 256 veto",
+  "20:24:54 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 264 veto",
+  "20:24:32 ORACLE   360 raccolti, 273 analizzati, 1 BUY, 271 veto",
+  "20:24:10 ORACLE   360 raccolti, 265 analizzati, 1 BUY, 263 veto",
+  "20:23:48 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 276 veto",
+  "20:23:27 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 265 veto",
+  "20:23:05 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 271 veto",
+  "20:22:44 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 271 veto",
+  "20:22:22 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 273 veto",
+  "20:22:01 ORACLE   360 raccolti, 274 analizzati, 1 BUY, 272 veto",
+  "20:21:39 ORACLE   360 raccolti, 276 analizzati, 1 BUY, 274 veto",
   "20:21:18 ORACLE   360 raccolti, 259 analizzati, 1 BUY, 257 veto",
   "20:20:56 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 269 veto",
   "20:20:34 ORACLE   360 raccolti, 279 analizzati, 1 BUY, 277 veto",
@@ -9642,19 +9654,7 @@
   "18:41:51 ORACLE   360 raccolti, 223 analizzati, 0 BUY, 221 veto",
   "18:41:29 ORACLE   360 raccolti, 228 analizzati, 0 BUY, 226 veto",
   "18:41:08 ORACLE   360 raccolti, 220 analizzati, 0 BUY, 218 veto",
-  "18:40:46 ORACLE   360 raccolti, 223 analizzati, 0 BUY, 221 veto",
-  "18:40:24 ORACLE   360 raccolti, 236 analizzati, 0 BUY, 234 veto",
-  "18:40:02 ORACLE   360 raccolti, 237 analizzati, 0 BUY, 235 veto",
-  "18:39:41 ORACLE   360 raccolti, 232 analizzati, 0 BUY, 230 veto",
-  "18:39:19 ORACLE   360 raccolti, 237 analizzati, 0 BUY, 235 veto",
-  "18:38:58 ORACLE   360 raccolti, 236 analizzati, 0 BUY, 234 veto",
-  "18:38:36 ORACLE   360 raccolti, 238 analizzati, 0 BUY, 236 veto",
-  "18:38:14 ORACLE   360 raccolti, 240 analizzati, 0 BUY, 238 veto",
-  "18:37:53 ORACLE   360 raccolti, 241 analizzati, 0 BUY, 239 veto",
-  "18:37:31 ORACLE   360 raccolti, 240 analizzati, 0 BUY, 238 veto",
-  "18:37:09 ORACLE   360 raccolti, 250 analizzati, 0 BUY, 248 veto",
-  "18:36:48 ORACLE   360 raccolti, 250 analizzati, 1 BUY, 247 veto",
-  "18:36:26 ORACLE   360 raccolti, 237 analizzati, 1 BUY, 234 veto"
+  "18:40:46 ORACLE   360 raccolti, 223 analizzati, 0 BUY, 221 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -21465,7 +21465,7 @@
    }
   ]
  },
- "lastDaily": "2026-12-09",
+ "lastDaily": "2026-12-10",
  "cal": [
   {
    "t": 1795258670670,
