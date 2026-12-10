@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-10 04:45 UTC · in esecuzione da 17.3 giorni · 815 run
+Aggiornato: 2026-12-10 04:50 UTC · in esecuzione da 17.3 giorni · 815 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-10 04:45 UTC · in esecuzione da 17.3 giorni · 815 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.32) |
+| P&L realizzato | -0.0870 SOL (~$-5.31) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 570035 lanci noti, 86373 creatori; 265 Coin in fascia alta viste (191 creatori), 76 raddoppiate (49 creatori). Creatore trovato: tabella 170, richiesta esterna 0, sconosciuto 0.
+Memoria: 570179 lanci noti, 86391 creatori; 265 Coin in fascia alta viste (191 creatori), 76 raddoppiate (49 creatori). Creatore trovato: tabella 238, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,20 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+04:50:10 ORACLE   360 raccolti, 285 analizzati, 3 BUY, 280 veto
+04:49:47 ORACLE   360 raccolti, 282 analizzati, 3 BUY, 277 veto
+04:49:25 ORACLE   360 raccolti, 274 analizzati, 3 BUY, 269 veto
+04:49:03 ORACLE   360 raccolti, 268 analizzati, 3 BUY, 263 veto
+04:48:41 ORACLE   360 raccolti, 273 analizzati, 3 BUY, 268 veto
+04:48:19 ORACLE   360 raccolti, 247 analizzati, 3 BUY, 242 veto
+04:47:57 ORACLE   360 raccolti, 266 analizzati, 3 BUY, 261 veto
+04:47:35 ORACLE   360 raccolti, 271 analizzati, 3 BUY, 266 veto
+04:47:13 ORACLE   360 raccolti, 268 analizzati, 3 BUY, 263 veto
+04:46:51 ORACLE   360 raccolti, 273 analizzati, 3 BUY, 268 veto
+04:46:29 ORACLE   360 raccolti, 273 analizzati, 3 BUY, 268 veto
+04:46:06 ORACLE   360 raccolti, 269 analizzati, 3 BUY, 264 veto
+04:45:44 ORACLE   360 raccolti, 274 analizzati, 3 BUY, 270 veto
+04:45:22 ORACLE   360 raccolti, 270 analizzati, 3 BUY, 266 veto
 04:45:00 ORACLE   360 raccolti, 272 analizzati, 3 BUY, 268 veto
 04:44:37 ORACLE   360 raccolti, 278 analizzati, 3 BUY, 274 veto
 04:44:15 ORACLE   360 raccolti, 264 analizzati, 3 BUY, 260 veto
@@ -133,20 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 04:36:55 ORACLE   360 raccolti, 277 analizzati, 3 BUY, 273 veto
 04:36:33 ORACLE   360 raccolti, 278 analizzati, 3 BUY, 274 veto
 04:36:11 ORACLE   360 raccolti, 273 analizzati, 3 BUY, 269 veto
-04:35:49 ORACLE   360 raccolti, 277 analizzati, 3 BUY, 273 veto
-04:35:27 ORACLE   360 raccolti, 280 analizzati, 3 BUY, 276 veto
-04:35:05 ORACLE   360 raccolti, 273 analizzati, 3 BUY, 269 veto
-04:34:43 ORACLE   360 raccolti, 280 analizzati, 3 BUY, 276 veto
-04:34:20 ORACLE   360 raccolti, 280 analizzati, 3 BUY, 276 veto
-04:33:59 ORACLE   360 raccolti, 273 analizzati, 3 BUY, 269 veto
-04:33:37 ORACLE   355 raccolti, 268 analizzati, 3 BUY, 264 veto
-04:33:15 ORACLE   341 raccolti, 248 analizzati, 3 BUY, 244 veto
-04:32:53 ORACLE   336 raccolti, 248 analizzati, 3 BUY, 244 veto
-04:32:31 ORACLE   319 raccolti, 239 analizzati, 3 BUY, 235 veto
-04:32:09 ORACLE   307 raccolti, 226 analizzati, 3 BUY, 222 veto
-04:31:47 ORACLE   304 raccolti, 220 analizzati, 3 BUY, 216 veto
-04:31:25 ORACLE   276 raccolti, 184 analizzati, 3 BUY, 180 veto
-04:31:04 ORACLE   262 raccolti, 174 analizzati, 3 BUY, 170 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
