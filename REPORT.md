@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-12 09:24 UTC · in esecuzione da 19.5 giorni · 878 run
+Aggiornato: 2026-12-12 09:29 UTC · in esecuzione da 19.5 giorni · 878 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-12 09:24 UTC · in esecuzione da 19.5 giorni · 878 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.01) |
+| P&L realizzato | -0.0870 SOL (~$-5.02) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 581617 lanci noti, 85198 creatori; 286 Coin in fascia alta viste (202 creatori), 80 raddoppiate (52 creatori). Creatore trovato: tabella 30, richiesta esterna 0, sconosciuto 0.
+Memoria: 581753 lanci noti, 85213 creatori; 286 Coin in fascia alta viste (202 creatori), 80 raddoppiate (52 creatori). Creatore trovato: tabella 60, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+09:29:39 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 268 veto
+09:29:17 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 270 veto
+09:28:56 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 269 veto
+09:28:35 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 268 veto
+09:28:13 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 274 veto
+09:27:52 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 267 veto
+09:27:31 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 273 veto
+09:27:09 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 270 veto
+09:26:48 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 264 veto
+09:26:27 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 271 veto
+09:26:05 ORACLE   360 raccolti, 258 analizzati, 0 BUY, 256 veto
+09:25:44 ORACLE   360 raccolti, 254 analizzati, 0 BUY, 252 veto
+09:25:23 ORACLE   359 raccolti, 273 analizzati, 0 BUY, 271 veto
+09:25:01 ORACLE   354 raccolti, 273 analizzati, 0 BUY, 271 veto
+09:24:40 ORACLE   354 raccolti, 260 analizzati, 0 BUY, 258 veto
 09:24:18 ORACLE   332 raccolti, 246 analizzati, 0 BUY, 244 veto
 09:23:57 ORACLE   322 raccolti, 238 analizzati, 0 BUY, 236 veto
 09:23:36 ORACLE   314 raccolti, 229 analizzati, 0 BUY, 227 veto
@@ -132,21 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 09:19:21 CREATORI memoria: 581458 lanci, 85183 creatori, 286 Coin in fascia alta
 09:18:58 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
 09:18:42 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 264 veto
-09:18:21 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 254 veto
-09:17:59 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 264 veto
-09:17:38 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 263 veto
-09:17:16 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 263 veto
-09:16:55 ORACLE   360 raccolti, 259 analizzati, 0 BUY, 257 veto
-09:16:34 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 264 veto
-09:16:12 ORACLE   360 raccolti, 257 analizzati, 0 BUY, 255 veto
-09:15:51 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 265 veto
-09:15:29 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 260 veto
-09:15:08 ORACLE   360 raccolti, 258 analizzati, 0 BUY, 256 veto
-09:14:46 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 266 veto
-09:14:24 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 266 veto
-09:14:03 ORACLE   360 raccolti, 263 analizzati, 0 BUY, 261 veto
-09:13:42 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 269 veto
-09:13:20 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 265 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
