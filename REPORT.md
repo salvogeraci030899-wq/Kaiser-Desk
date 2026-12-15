@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-15 10:24 UTC · in esecuzione da 22.5 giorni · 965 run
+Aggiornato: 2026-12-15 10:29 UTC · in esecuzione da 22.5 giorni · 965 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 612428 lanci noti, 86782 creatori; 309 Coin in fascia alta viste (213 creatori), 91 raddoppiate (58 creatori). Creatore trovato: tabella 17, richiesta esterna 0, sconosciuto 0.
+Memoria: 612528 lanci noti, 86796 creatori; 309 Coin in fascia alta viste (213 creatori), 91 raddoppiate (58 creatori). Creatore trovato: tabella 21, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,20 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+10:29:31 ORACLE   360 raccolti, 297 analizzati, 0 BUY, 297 veto
+10:29:09 ORACLE   360 raccolti, 303 analizzati, 0 BUY, 303 veto
+10:28:48 ORACLE   360 raccolti, 302 analizzati, 0 BUY, 302 veto
+10:28:26 ORACLE   360 raccolti, 300 analizzati, 0 BUY, 300 veto
+10:28:05 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 292 veto
+10:27:43 ORACLE   360 raccolti, 297 analizzati, 0 BUY, 297 veto
+10:27:22 ORACLE   360 raccolti, 284 analizzati, 0 BUY, 284 veto
+10:27:00 ORACLE   360 raccolti, 287 analizzati, 1 BUY, 286 veto
+10:26:38 ORACLE   360 raccolti, 297 analizzati, 1 BUY, 296 veto
+10:26:17 ORACLE   360 raccolti, 286 analizzati, 1 BUY, 285 veto
+10:25:55 ORACLE   360 raccolti, 293 analizzati, 1 BUY, 292 veto
+10:25:33 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 288 veto
+10:25:11 ORACLE   360 raccolti, 298 analizzati, 0 BUY, 298 veto
+10:24:49 ORACLE   360 raccolti, 297 analizzati, 0 BUY, 297 veto
 10:24:28 ORACLE   360 raccolti, 299 analizzati, 0 BUY, 299 veto
 10:24:06 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 292 veto
 10:24:05 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
@@ -133,20 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 10:16:34 ORACLE   260 raccolti, 186 analizzati, 1 BUY, 185 veto
 10:16:13 ORACLE   230 raccolti, 177 analizzati, 1 BUY, 176 veto
 10:15:51 ORACLE   227 raccolti, 160 analizzati, 1 BUY, 159 veto
-10:15:40 ORACLE   226 raccolti, 160 analizzati, 1 BUY, 159 veto
-10:15:05 ORACLE   201 raccolti, 150 analizzati, 1 BUY, 149 veto
-10:14:44 ORACLE   196 raccolti, 123 analizzati, 1 BUY, 122 veto
-10:14:23 ORACLE   194 raccolti, 123 analizzati, 1 BUY, 122 veto
-10:14:21 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
-10:14:21 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-10:14:21 KAISER   run #965 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off
-10:14:21 CREATORI memoria: 612197 lanci, 86768 creatori, 309 Coin in fascia alta
-10:14:05 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
-10:14:05 ORACLE   360 raccolti, 279 analizzati, 1 BUY, 278 veto
-10:14:04 SCOUT    gecko top: HTTP 429 (riuso l'ultimo elenco)
-10:13:44 ORACLE   360 raccolti, 291 analizzati, 1 BUY, 290 veto
-10:13:22 ORACLE   360 raccolti, 300 analizzati, 1 BUY, 299 veto
-10:13:01 ORACLE   360 raccolti, 288 analizzati, 1 BUY, 287 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
