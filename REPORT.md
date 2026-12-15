@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-15 01:26 UTC · in esecuzione da 22.2 giorni · 954 run
+Aggiornato: 2026-12-15 01:31 UTC · in esecuzione da 22.2 giorni · 954 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-15 01:26 UTC · in esecuzione da 22.2 giorni · 954 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-4.84) |
+| P&L realizzato | -0.0870 SOL (~$-4.83) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 607369 lanci noti, 86605 creatori; 305 Coin in fascia alta viste (212 creatori), 89 raddoppiate (57 creatori). Creatore trovato: tabella 72, richiesta esterna 0, sconosciuto 0.
+Memoria: 607550 lanci noti, 86654 creatori; 305 Coin in fascia alta viste (212 creatori), 89 raddoppiate (57 creatori). Creatore trovato: tabella 86, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+01:31:33 ORACLE   360 raccolti, 260 analizzati, 1 BUY, 259 veto
+01:31:12 ORACLE   360 raccolti, 260 analizzati, 1 BUY, 259 veto
+01:31:11 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
+01:30:50 ORACLE   360 raccolti, 268 analizzati, 1 BUY, 267 veto
+01:30:29 ORACLE   360 raccolti, 263 analizzati, 1 BUY, 262 veto
+01:30:07 ORACLE   360 raccolti, 263 analizzati, 1 BUY, 262 veto
+01:29:46 ORACLE   360 raccolti, 268 analizzati, 1 BUY, 267 veto
+01:29:25 ORACLE   360 raccolti, 268 analizzati, 1 BUY, 267 veto
+01:29:03 ORACLE   360 raccolti, 272 analizzati, 1 BUY, 271 veto
+01:28:41 ORACLE   360 raccolti, 252 analizzati, 1 BUY, 251 veto
+01:28:20 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 270 veto
+01:27:59 ORACLE   360 raccolti, 250 analizzati, 1 BUY, 249 veto
+01:27:37 ORACLE   360 raccolti, 278 analizzati, 1 BUY, 277 veto
+01:27:15 ORACLE   360 raccolti, 281 analizzati, 1 BUY, 280 veto
+01:26:54 ORACLE   360 raccolti, 255 analizzati, 1 BUY, 254 veto
 01:26:33 ORACLE   360 raccolti, 283 analizzati, 1 BUY, 282 veto
 01:26:11 ORACLE   360 raccolti, 260 analizzati, 1 BUY, 259 veto
 01:25:50 ORACLE   360 raccolti, 267 analizzati, 1 BUY, 266 veto
@@ -132,21 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 01:19:04 ORACLE   360 raccolti, 275 analizzati, 1 BUY, 274 veto
 01:18:43 ORACLE   360 raccolti, 274 analizzati, 1 BUY, 273 veto
 01:18:21 ORACLE   360 raccolti, 273 analizzati, 1 BUY, 272 veto
-01:18:00 ORACLE   360 raccolti, 275 analizzati, 1 BUY, 274 veto
-01:17:39 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 270 veto
-01:17:18 ORACLE   360 raccolti, 272 analizzati, 1 BUY, 271 veto
-01:16:56 ORACLE   360 raccolti, 276 analizzati, 1 BUY, 275 veto
-01:16:34 ORACLE   360 raccolti, 221 analizzati, 1 BUY, 220 veto
-01:16:13 ORACLE   360 raccolti, 212 analizzati, 1 BUY, 211 veto
-01:16:12 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
-01:15:51 ORACLE   360 raccolti, 194 analizzati, 1 BUY, 193 veto
-01:15:30 ORACLE   360 raccolti, 266 analizzati, 1 BUY, 265 veto
-01:15:08 ORACLE   360 raccolti, 264 analizzati, 1 BUY, 263 veto
-01:15:07 SCOUT    gecko top: HTTP 429 (riuso l'ultimo elenco)
-01:14:46 ORACLE   360 raccolti, 264 analizzati, 1 BUY, 263 veto
-01:14:25 ORACLE   360 raccolti, 248 analizzati, 1 BUY, 247 veto
-01:14:04 ORACLE   360 raccolti, 259 analizzati, 1 BUY, 258 veto
-01:13:42 ORACLE   360 raccolti, 267 analizzati, 1 BUY, 266 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
