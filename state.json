@@ -952,27 +952,6 @@
  ],
  "signals": [
   {
-   "t": 1797349332072,
-   "mint": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
-   "sym": "UEI",
-   "score": 87,
-   "priceNative": 0.00001193
-  },
-  {
-   "t": 1797349353702,
-   "mint": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
-   "sym": "UEI",
-   "score": 87,
-   "priceNative": 0.00001193
-  },
-  {
-   "t": 1797349375144,
-   "mint": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
-   "sym": "UEI",
-   "score": 80,
-   "priceNative": 0.00001188
-  },
-  {
    "t": 1797349396365,
    "mint": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
    "sym": "UEI",
@@ -7950,6 +7929,27 @@
    "sym": "JARED",
    "score": 64,
    "priceNative": 0.00001571
+  },
+  {
+   "t": 1797445784161,
+   "mint": "482yDSYQ6TqDL45J5ut94CZRe2LGh688qvKKjGWNpump",
+   "sym": "rock",
+   "score": 70,
+   "priceNative": 0.00003724
+  },
+  {
+   "t": 1797445806967,
+   "mint": "482yDSYQ6TqDL45J5ut94CZRe2LGh688qvKKjGWNpump",
+   "sym": "rock",
+   "score": 70,
+   "priceNative": 0.00003727
+  },
+  {
+   "t": 1797445829366,
+   "mint": "482yDSYQ6TqDL45J5ut94CZRe2LGh688qvKKjGWNpump",
+   "sym": "rock",
+   "score": 70,
+   "priceNative": 0.00003727
   }
  ],
  "alerts": [
@@ -9330,9 +9330,10 @@
    "why": [
     "pressione in acquisto"
    ],
-   "last": 1,
+   "last": 1.5,
    "min": 0,
-   "p5": 0.5
+   "p5": 0.5,
+   "p15": 1.5
   }
  ],
  "grokLog": [],
@@ -9344,6 +9345,19 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "18:30:29 ORACLE   360 raccolti, 276 analizzati, 1 BUY, 271 veto",
+  "18:30:06 ORACLE   360 raccolti, 261 analizzati, 1 BUY, 256 veto",
+  "18:29:44 ORACLE   360 raccolti, 289 analizzati, 1 BUY, 284 veto",
+  "18:29:20 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 285 veto",
+  "18:28:58 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 273 veto",
+  "18:28:35 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 274 veto",
+  "18:28:12 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 282 veto",
+  "18:27:50 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 279 veto",
+  "18:27:27 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 279 veto",
+  "18:27:05 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 284 veto",
+  "18:26:42 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 266 veto",
+  "18:26:20 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 267 veto",
+  "18:25:56 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 271 veto",
   "18:25:33 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 275 veto",
   "18:25:11 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 276 veto",
   "18:24:48 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 269 veto",
@@ -9630,20 +9644,7 @@
   "16:46:20 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 264 veto",
   "16:45:59 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 264 veto",
   "16:45:38 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 278 veto",
-  "16:45:16 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 276 veto",
-  "16:44:54 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 272 veto",
-  "16:44:33 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 280 veto",
-  "16:44:11 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 277 veto",
-  "16:43:50 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 270 veto",
-  "16:43:28 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 272 veto",
-  "16:43:06 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 274 veto",
-  "16:42:45 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 274 veto",
-  "16:42:21 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 279 veto",
-  "16:42:00 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 285 veto",
-  "16:41:38 ORACLE   360 raccolti, 276 analizzati, 1 BUY, 274 veto",
-  "16:41:16 ORACLE   360 raccolti, 287 analizzati, 1 BUY, 285 veto",
-  "16:40:55 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 272 veto",
-  "16:40:33 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 276 veto"
+  "16:45:16 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 276 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
