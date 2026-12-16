@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-16 23:17 UTC · in esecuzione da 24.1 giorni · 1009 run
+Aggiornato: 2026-12-16 23:22 UTC · in esecuzione da 24.1 giorni · 1009 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 638765 lanci noti, 88162 creatori; 326 Coin in fascia alta viste (226 creatori), 95 raddoppiate (60 creatori). Creatore trovato: tabella 58, richiesta esterna 0, sconosciuto 0.
+Memoria: 638928 lanci noti, 88187 creatori; 326 Coin in fascia alta viste (226 creatori), 95 raddoppiate (60 creatori). Creatore trovato: tabella 78, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,20 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+23:22:48 ORACLE   360 raccolti, 274 analizzati, 1 BUY, 273 veto
+23:22:25 ORACLE   360 raccolti, 264 analizzati, 1 BUY, 263 veto
+23:22:04 ORACLE   360 raccolti, 276 analizzati, 1 BUY, 275 veto
+23:21:42 ORACLE   360 raccolti, 277 analizzati, 1 BUY, 276 veto
+23:21:20 ORACLE   360 raccolti, 273 analizzati, 1 BUY, 272 veto
+23:20:58 ORACLE   360 raccolti, 275 analizzati, 1 BUY, 274 veto
+23:20:36 ORACLE   360 raccolti, 254 analizzati, 1 BUY, 253 veto
+23:20:15 ORACLE   360 raccolti, 266 analizzati, 1 BUY, 265 veto
+23:19:53 ORACLE   360 raccolti, 260 analizzati, 1 BUY, 258 veto
+23:19:31 ORACLE   360 raccolti, 257 analizzati, 1 BUY, 255 veto
+23:19:08 ORACLE   360 raccolti, 270 analizzati, 1 BUY, 268 veto
+23:18:46 ORACLE   360 raccolti, 270 analizzati, 1 BUY, 268 veto
+23:18:25 ORACLE   360 raccolti, 272 analizzati, 1 BUY, 270 veto
+23:18:03 ORACLE   360 raccolti, 285 analizzati, 1 BUY, 283 veto
 23:17:42 ORACLE   360 raccolti, 272 analizzati, 1 BUY, 270 veto
 23:17:19 ORACLE   360 raccolti, 282 analizzati, 1 BUY, 280 veto
 23:16:58 ORACLE   360 raccolti, 274 analizzati, 1 BUY, 272 veto
@@ -133,20 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 23:09:22 ORACLE   259 raccolti, 199 analizzati, 1 BUY, 197 veto
 23:09:00 ORACLE   254 raccolti, 184 analizzati, 1 BUY, 182 veto
 23:08:39 ORACLE   243 raccolti, 183 analizzati, 1 BUY, 181 veto
-23:08:17 ORACLE   229 raccolti, 168 analizzati, 1 BUY, 166 veto
-23:07:56 ORACLE   220 raccolti, 150 analizzati, 1 BUY, 148 veto
-23:07:35 ORACLE   216 raccolti, 149 analizzati, 1 BUY, 147 veto
-23:07:32 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
-23:07:32 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-23:07:32 KAISER   run #1009 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off
-23:07:32 CREATORI memoria: 638437 lanci, 88097 creatori, 326 Coin in fascia alta
-23:07:04 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
-23:06:46 ORACLE   360 raccolti, 281 analizzati, 1 BUY, 279 veto
-23:06:23 ORACLE   360 raccolti, 282 analizzati, 1 BUY, 280 veto
-23:06:01 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 269 veto
-23:05:38 ORACLE   360 raccolti, 286 analizzati, 1 BUY, 284 veto
-23:05:15 ORACLE   360 raccolti, 276 analizzati, 1 BUY, 274 veto
-23:04:53 ORACLE   360 raccolti, 283 analizzati, 1 BUY, 281 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
