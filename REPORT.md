@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-16 20:46 UTC · in esecuzione da 24.0 giorni · 1006 run
+Aggiornato: 2026-12-16 20:51 UTC · in esecuzione da 24.0 giorni · 1006 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-16 20:46 UTC · in esecuzione da 24.0 giorni · 1006 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-4.69) |
+| P&L realizzato | -0.0870 SOL (~$-4.70) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -107,6 +107,22 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+20:51:43 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 266 veto
+20:51:21 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 287 veto
+20:50:59 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 269 veto
+20:50:38 ORACLE   360 raccolti, 247 analizzati, 0 BUY, 247 veto
+20:50:16 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 266 veto
+20:49:54 ORACLE   360 raccolti, 205 analizzati, 0 BUY, 205 veto
+20:49:32 ORACLE   360 raccolti, 170 analizzati, 0 BUY, 170 veto
+20:49:11 ORACLE   360 raccolti, 188 analizzati, 0 BUY, 188 veto
+20:48:49 ORACLE   360 raccolti, 189 analizzati, 0 BUY, 189 veto
+20:48:45 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
+20:48:28 ORACLE   360 raccolti, 191 analizzati, 0 BUY, 191 veto
+20:48:06 ORACLE   360 raccolti, 206 analizzati, 0 BUY, 206 veto
+20:47:44 ORACLE   360 raccolti, 210 analizzati, 0 BUY, 210 veto
+20:47:23 ORACLE   360 raccolti, 209 analizzati, 0 BUY, 209 veto
+20:47:15 SCOUT    RPC collegato ma senza creazioni da 90 s: uso PumpPortal come riserva
+20:47:01 ORACLE   360 raccolti, 244 analizzati, 0 BUY, 244 veto
 20:46:39 ORACLE   360 raccolti, 249 analizzati, 0 BUY, 249 veto
 20:46:17 ORACLE   360 raccolti, 249 analizzati, 0 BUY, 249 veto
 20:46:15 SCOUT    token giovani: collegato a PumpPortal
@@ -131,22 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 20:40:08 ORACLE   360 raccolti, 280 analizzati, 1 BUY, 279 veto
 20:39:46 ORACLE   360 raccolti, 278 analizzati, 1 BUY, 277 veto
 20:39:24 ORACLE   339 raccolti, 262 analizzati, 1 BUY, 261 veto
-20:39:02 ORACLE   328 raccolti, 258 analizzati, 1 BUY, 257 veto
-20:38:41 ORACLE   324 raccolti, 238 analizzati, 1 BUY, 237 veto
-20:38:19 ORACLE   292 raccolti, 218 analizzati, 1 BUY, 217 veto
-20:37:57 ORACLE   275 raccolti, 177 analizzati, 1 BUY, 176 veto
-20:37:36 ORACLE   264 raccolti, 176 analizzati, 1 BUY, 175 veto
-20:37:15 ORACLE   221 raccolti, 148 analizzati, 1 BUY, 147 veto
-20:36:53 ORACLE   199 raccolti, 133 analizzati, 1 BUY, 132 veto
-20:36:32 ORACLE   195 raccolti, 127 analizzati, 1 BUY, 126 veto
-20:36:30 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
-20:36:30 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-20:36:30 KAISER   run #1006 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off
-20:36:30 CREATORI memoria: 639191 lanci, 88166 creatori, 325 Coin in fascia alta
-20:36:09 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
-20:36:07 ORACLE   360 raccolti, 284 analizzati, 1 BUY, 283 veto
-20:35:46 ORACLE   360 raccolti, 284 analizzati, 1 BUY, 283 veto
-20:35:25 ORACLE   360 raccolti, 269 analizzati, 1 BUY, 268 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
