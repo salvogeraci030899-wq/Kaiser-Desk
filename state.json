@@ -952,27 +952,6 @@
  ],
  "signals": [
   {
-   "t": 1797378117514,
-   "mint": "EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump",
-   "sym": "Anthropig",
-   "score": 86,
-   "priceNative": 0.0000127
-  },
-  {
-   "t": 1797378271651,
-   "mint": "EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump",
-   "sym": "Anthropig",
-   "score": 98,
-   "priceNative": 0.00001164
-  },
-  {
-   "t": 1797378293066,
-   "mint": "EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump",
-   "sym": "Anthropig",
-   "score": 98,
-   "priceNative": 0.00001164
-  },
-  {
    "t": 1797378315337,
    "mint": "EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump",
    "sym": "Anthropig",
@@ -7950,32 +7929,30 @@
    "sym": "NOAH",
    "score": 68,
    "priceNative": 0.00003502
+  },
+  {
+   "t": 1797458633012,
+   "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+   "sym": "BROKBTC",
+   "score": 86,
+   "priceNative": 0.0000118
+  },
+  {
+   "t": 1797458655134,
+   "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+   "sym": "BROKBTC",
+   "score": 86,
+   "priceNative": 0.00001229
+  },
+  {
+   "t": 1797458676414,
+   "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+   "sym": "BROKBTC",
+   "score": 86,
+   "priceNative": 0.00001213
   }
  ],
  "alerts": [
-  {
-   "id": "atpssig",
-   "band": "500K-1M",
-   "cr": "Fyod7DTnRkNALxUDJAdMpKDxHs2CU32bRqv2GRNnRUWE",
-   "cline": "creatore: 4 Coin in fascia alta, 0 raddoppiate; 15 token lanciati, 0 arrivati in alto",
-   "t": 1796852824227,
-   "mint": "BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump",
-   "sym": "HOLD",
-   "name": "HOLD Act",
-   "score": 75,
-   "pair": "9cf4GpfHnb7WQ5EHHAPdCV6qknoJUFDPLUtA6cypVUks",
-   "priceNative": 0.000009371,
-   "mc": 581321,
-   "liq": 84359.33,
-   "ageMin": 6.3,
-   "why": [
-    "turnover 6.4x/h"
-   ],
-   "last": -99.8,
-   "min": -99.8,
-   "p5": -99.4,
-   "p15": -99.8
-  },
   {
    "id": "atpst8p",
    "band": "500K-1M",
@@ -9335,6 +9312,28 @@
    "min": -16.3,
    "p5": -8.4,
    "p15": 6.4
+  },
+  {
+   "id": "atq5ryh",
+   "band": "500K-1M",
+   "cr": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
+   "cline": "creatore: 18 Coin in fascia alta, 7 raddoppiate; 65 token lanciati, 0 arrivati in alto",
+   "t": 1797458633012,
+   "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+   "sym": "BROKBTC",
+   "name": "Brok on Bitcoin",
+   "score": 86,
+   "pair": "85eEPG4CQ2oCpYZo1YkwgxFUYPnyADMvrwgEQmzbi5NC",
+   "priceNative": 0.0000118,
+   "mc": 638150,
+   "liq": 50252.76,
+   "ageMin": 19.7,
+   "why": [
+    "turnover 12.0x/h",
+    "pressione in acquisto"
+   ],
+   "last": -15.9,
+   "min": -19.5
   }
  ],
  "grokLog": [],
@@ -9346,6 +9345,22 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "22:07:46 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 272 veto",
+  "22:07:25 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 270 veto",
+  "22:07:04 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 264 veto",
+  "22:06:42 ORACLE   360 raccolti, 257 analizzati, 0 BUY, 257 veto",
+  "22:06:21 ORACLE   360 raccolti, 260 analizzati, 0 BUY, 260 veto",
+  "22:06:00 ORACLE   360 raccolti, 263 analizzati, 0 BUY, 263 veto",
+  "22:05:39 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 265 veto",
+  "22:05:18 ORACLE   360 raccolti, 245 analizzati, 0 BUY, 245 veto",
+  "22:04:57 ORACLE   360 raccolti, 249 analizzati, 0 BUY, 249 veto",
+  "22:04:36 ORACLE   360 raccolti, 252 analizzati, 1 BUY, 251 veto",
+  "22:04:15 ORACLE   360 raccolti, 261 analizzati, 1 BUY, 260 veto",
+  "22:03:53 QUARTER  SEGNALE $BROKBTC score 86 (semi-automatico)",
+  "22:03:53 ORACLE   360 raccolti, 258 analizzati, 1 BUY, 257 veto",
+  "22:03:31 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 271 veto",
+  "22:03:09 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 267 veto",
+  "22:02:48 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 262 veto",
   "22:02:27 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 277 veto",
   "22:02:06 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 269 veto",
   "22:01:45 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 275 veto",
@@ -9629,23 +9644,7 @@
   "20:28:42 ORACLE   360 raccolti, 283 analizzati, 1 BUY, 281 veto",
   "20:28:21 ORACLE   360 raccolti, 281 analizzati, 1 BUY, 280 veto",
   "20:28:00 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 270 veto",
-  "20:27:39 ORACLE   360 raccolti, 284 analizzati, 1 BUY, 282 veto",
-  "20:27:17 ORACLE   360 raccolti, 285 analizzati, 1 BUY, 283 veto",
-  "20:26:56 ORACLE   360 raccolti, 275 analizzati, 1 BUY, 273 veto",
-  "20:26:55 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)",
-  "20:26:35 ORACLE   360 raccolti, 288 analizzati, 1 BUY, 286 veto",
-  "20:26:13 ORACLE   360 raccolti, 280 analizzati, 1 BUY, 278 veto",
-  "20:25:52 ORACLE   360 raccolti, 280 analizzati, 1 BUY, 278 veto",
-  "20:25:30 ORACLE   360 raccolti, 287 analizzati, 1 BUY, 285 veto",
-  "20:25:09 ORACLE   360 raccolti, 274 analizzati, 1 BUY, 272 veto",
-  "20:24:48 ORACLE   360 raccolti, 262 analizzati, 1 BUY, 260 veto",
-  "20:24:27 ORACLE   360 raccolti, 291 analizzati, 1 BUY, 289 veto",
-  "20:24:05 ORACLE   360 raccolti, 291 analizzati, 1 BUY, 289 veto",
-  "20:23:44 ORACLE   360 raccolti, 288 analizzati, 1 BUY, 286 veto",
-  "20:23:23 ORACLE   360 raccolti, 263 analizzati, 1 BUY, 261 veto",
-  "20:23:01 ORACLE   360 raccolti, 273 analizzati, 1 BUY, 271 veto",
-  "20:22:40 ORACLE   360 raccolti, 242 analizzati, 1 BUY, 240 veto",
-  "20:22:18 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 269 veto"
+  "20:27:39 ORACLE   360 raccolti, 284 analizzati, 1 BUY, 282 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -22180,8 +22179,8 @@
    ]
   },
   "2026-12-16": {
-   "c": 11,
-   "nv": 10,
+   "c": 12,
+   "nv": 11,
    "m": [
     "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
     "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
@@ -22193,7 +22192,8 @@
     "482yDSYQ6TqDL45J5ut94CZRe2LGh688qvKKjGWNpump",
     "FyfKA8VyzVWCn9cvqBwkcds8Zg4AdYGtkV3X2qrfpump",
     "kyoxpGUZEDMRryxZDPqh5ZKBe8jNegyvGFpncsjpump",
-    "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt"
+    "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+    "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump"
    ],
    "q": [
     "EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump",
@@ -22205,7 +22205,8 @@
     "482yDSYQ6TqDL45J5ut94CZRe2LGh688qvKKjGWNpump",
     "FyfKA8VyzVWCn9cvqBwkcds8Zg4AdYGtkV3X2qrfpump",
     "kyoxpGUZEDMRryxZDPqh5ZKBe8jNegyvGFpncsjpump",
-    "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt"
+    "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+    "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump"
    ]
   }
  },
