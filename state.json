@@ -952,27 +952,6 @@
  ],
  "signals": [
   {
-   "t": 1797346718399,
-   "mint": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
-   "sym": "UEI",
-   "score": 76,
-   "priceNative": 0.0000131
-  },
-  {
-   "t": 1797346740261,
-   "mint": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
-   "sym": "UEI",
-   "score": 77,
-   "priceNative": 0.0000128
-  },
-  {
-   "t": 1797346762458,
-   "mint": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
-   "sym": "UEI",
-   "score": 77,
-   "priceNative": 0.0000128
-  },
-  {
    "t": 1797346784708,
    "mint": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
    "sym": "UEI",
@@ -7950,30 +7929,30 @@
    "sym": "DMR",
    "score": 66,
    "priceNative": 0.0000112
+  },
+  {
+   "t": 1797441955088,
+   "mint": "482yDSYQ6TqDL45J5ut94CZRe2LGh688qvKKjGWNpump",
+   "sym": "rock",
+   "score": 75,
+   "priceNative": 0.00001405
+  },
+  {
+   "t": 1797442000514,
+   "mint": "482yDSYQ6TqDL45J5ut94CZRe2LGh688qvKKjGWNpump",
+   "sym": "rock",
+   "score": 75,
+   "priceNative": 0.00001211
+  },
+  {
+   "t": 1797442111879,
+   "mint": "482yDSYQ6TqDL45J5ut94CZRe2LGh688qvKKjGWNpump",
+   "sym": "rock",
+   "score": 70,
+   "priceNative": 0.00001236
   }
  ],
  "alerts": [
-  {
-   "id": "atprznl",
-   "band": "500K-1M",
-   "cr": "HjTsAaNjCZvdvjhe1n6bYkPdaJvAvy8wLSJPg2skxTie",
-   "cline": "creatore: 1 Coin in fascia alta, 0 raddoppiate; 1 token lanciati, 0 arrivati in alto",
-   "t": 1796815425070,
-   "mint": "12hGLWRaBgUNCXwLH76Ky6TMieatjvLSayLduoAopump",
-   "sym": "VCITY",
-   "name": "Vice City Estates",
-   "score": 76,
-   "pair": "7FDFdhXUh9rsT3ef3iW4yBDcaWaxSnGcqCsdGFSCUqoL",
-   "priceNative": 0.000008385,
-   "mc": 506395,
-   "liq": 63106.96,
-   "ageMin": 2588.5,
-   "why": [],
-   "last": 15.8,
-   "min": -3.8,
-   "p5": 10.1,
-   "p15": 15.8
-  },
   {
    "id": "atpskcc",
    "band": "500K-1M",
@@ -9332,6 +9311,28 @@
    "min": 0,
    "p5": 12.6,
    "p15": 40.7
+  },
+  {
+   "id": "atq5f37",
+   "band": "500K-1M",
+   "cr": "4DRNCXXKmAiiCWJBUMGtP52bUfMJe1eiL2emm8JMwvgZ",
+   "cline": "creatore: 1 Coin in fascia alta, 0 raddoppiate; 1 token lanciati, 0 arrivati in alto",
+   "t": 1797441955088,
+   "mint": "482yDSYQ6TqDL45J5ut94CZRe2LGh688qvKKjGWNpump",
+   "sym": "rock",
+   "name": "just a rock",
+   "score": 75,
+   "pair": "9R77WhuhNiZNw5stvNUnKj1DDCwsXqSien51Jw5afd2W",
+   "priceNative": 0.00001405,
+   "mc": 752951,
+   "liq": 54082.71,
+   "ageMin": 83.3,
+   "why": [
+    "turnover 5.4x/h",
+    "pressione in acquisto"
+   ],
+   "last": -24.2,
+   "min": -34.2
   }
  ],
  "grokLog": [],
@@ -9343,6 +9344,21 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "17:30:00 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 277 veto",
+  "17:29:38 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 264 veto",
+  "17:29:16 ORACLE   360 raccolti, 263 analizzati, 0 BUY, 262 veto",
+  "17:28:53 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 265 veto",
+  "17:28:31 ORACLE   360 raccolti, 263 analizzati, 1 BUY, 261 veto",
+  "17:28:09 ORACLE   360 raccolti, 260 analizzati, 0 BUY, 259 veto",
+  "17:27:47 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 272 veto",
+  "17:27:24 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 270 veto",
+  "17:27:03 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 273 veto",
+  "17:26:40 ORACLE   360 raccolti, 273 analizzati, 1 BUY, 271 veto",
+  "17:26:18 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 270 veto",
+  "17:25:55 QUARTER  SEGNALE $rock score 75 (semi-automatico)",
+  "17:25:55 ORACLE   360 raccolti, 268 analizzati, 1 BUY, 266 veto",
+  "17:25:32 ORACLE   360 raccolti, 257 analizzati, 0 BUY, 256 veto",
+  "17:25:09 ORACLE   360 raccolti, 253 analizzati, 0 BUY, 252 veto",
   "17:24:47 ORACLE   360 raccolti, 243 analizzati, 0 BUY, 242 veto",
   "17:24:24 ORACLE   360 raccolti, 252 analizzati, 0 BUY, 251 veto",
   "17:24:02 ORACLE   360 raccolti, 254 analizzati, 0 BUY, 253 veto",
@@ -9627,22 +9643,7 @@
   "15:48:11 ORACLE   360 raccolti, 261 analizzati, 0 BUY, 261 veto",
   "15:47:50 ORACLE   360 raccolti, 260 analizzati, 0 BUY, 260 veto",
   "15:47:29 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 267 veto",
-  "15:47:07 ORACLE   360 raccolti, 261 analizzati, 0 BUY, 261 veto",
-  "15:46:46 ORACLE   360 raccolti, 255 analizzati, 0 BUY, 255 veto",
-  "15:46:25 ORACLE   360 raccolti, 253 analizzati, 0 BUY, 253 veto",
-  "15:46:04 ORACLE   360 raccolti, 249 analizzati, 0 BUY, 248 veto",
-  "15:45:42 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 265 veto",
-  "15:45:21 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 266 veto",
-  "15:44:59 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 265 veto",
-  "15:44:37 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 272 veto",
-  "15:44:16 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 271 veto",
-  "15:43:55 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 266 veto",
-  "15:43:33 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 267 veto",
-  "15:43:12 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 275 veto",
-  "15:42:51 ORACLE   360 raccolti, 259 analizzati, 0 BUY, 259 veto",
-  "15:42:30 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 271 veto",
-  "15:42:08 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 271 veto",
-  "15:41:46 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 266 veto"
+  "15:47:07 ORACLE   360 raccolti, 261 analizzati, 0 BUY, 261 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -22177,8 +22178,8 @@
    ]
   },
   "2026-12-16": {
-   "c": 7,
-   "nv": 6,
+   "c": 8,
+   "nv": 7,
    "m": [
     "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
     "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
@@ -22186,7 +22187,8 @@
     "754uBMH5ev16Bt2n6UWrUkvUsbirXYPAfm5xGfVWpump",
     "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
     "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-    "dYDrBTkDjZAACKwJxsa2KAXUwhdhqfAwtgejqu4pump"
+    "dYDrBTkDjZAACKwJxsa2KAXUwhdhqfAwtgejqu4pump",
+    "482yDSYQ6TqDL45J5ut94CZRe2LGh688qvKKjGWNpump"
    ],
    "q": [
     "EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump",
@@ -22194,7 +22196,8 @@
     "754uBMH5ev16Bt2n6UWrUkvUsbirXYPAfm5xGfVWpump",
     "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
     "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-    "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR"
+    "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
+    "482yDSYQ6TqDL45J5ut94CZRe2LGh688qvKKjGWNpump"
    ]
   }
  },
