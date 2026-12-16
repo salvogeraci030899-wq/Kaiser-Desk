@@ -952,34 +952,6 @@
  ],
  "signals": [
   {
-   "t": 1797346453336,
-   "mint": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
-   "sym": "UEI",
-   "score": 82,
-   "priceNative": 0.00001352
-  },
-  {
-   "t": 1797346475155,
-   "mint": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
-   "sym": "UEI",
-   "score": 81,
-   "priceNative": 0.00001302
-  },
-  {
-   "t": 1797346497024,
-   "mint": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
-   "sym": "UEI",
-   "score": 81,
-   "priceNative": 0.00001302
-  },
-  {
-   "t": 1797346519511,
-   "mint": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
-   "sym": "UEI",
-   "score": 77,
-   "priceNative": 0.00001288
-  },
-  {
    "t": 1797346541211,
    "mint": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
    "sym": "UEI",
@@ -7950,32 +7922,37 @@
    "sym": "Achi",
    "score": 63,
    "priceNative": 0.000009467
+  },
+  {
+   "t": 1797422958898,
+   "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
+   "sym": "DMR",
+   "score": 64,
+   "priceNative": 0.00001449
+  },
+  {
+   "t": 1797422980065,
+   "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
+   "sym": "DMR",
+   "score": 64,
+   "priceNative": 0.00001449
+  },
+  {
+   "t": 1797423001461,
+   "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
+   "sym": "DMR",
+   "score": 63,
+   "priceNative": 0.00001508
+  },
+  {
+   "t": 1797423022755,
+   "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
+   "sym": "DMR",
+   "score": 63,
+   "priceNative": 0.00001508
   }
  ],
  "alerts": [
-  {
-   "id": "atprhmy",
-   "band": "500K-1M",
-   "cr": "3utYZ7Aqqqe5S2ohuGZsWefQKdPqqkHHzZnqJkPJUgvK",
-   "cline": "creatore: 1 Coin in fascia alta, 0 raddoppiate; 3 token lanciati, 0 arrivati in alto",
-   "t": 1796792074787,
-   "mint": "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump",
-   "sym": "BITCAT",
-   "name": "Bitcoin Cat",
-   "score": 91,
-   "pair": "SwXRqtT7AwkwfVJSrHKcXXbeHY8GX9J89Ciqyb2aSp8",
-   "priceNative": 0.000009172,
-   "mc": 546422,
-   "liq": 50012.58,
-   "ageMin": 383.1,
-   "why": [
-    "pressione in acquisto"
-   ],
-   "last": -1.7,
-   "min": -22,
-   "p5": -16,
-   "p15": -1.7
-  },
   {
    "id": "atprznl",
    "band": "500K-1M",
@@ -9334,6 +9311,25 @@
    "min": -0.8,
    "p5": 4.5,
    "p15": 7.5
+  },
+  {
+   "id": "atq50kx",
+   "band": "500K-1M",
+   "cr": "7GRvUqftG9ScccKJ1niZtxBvc8AqFyKNbzb4YtZa6ZSJ",
+   "cline": "creatore: 1 Coin in fascia alta, 0 raddoppiate",
+   "t": 1797423153461,
+   "mint": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
+   "sym": "ODALL",
+   "name": "Odall markets",
+   "score": 56,
+   "pair": "8MDKZJHMRtPwA5u1WfSkKpfquw7gVoZW4CWYECdZQeNb",
+   "priceNative": 0.00001246,
+   "mc": 688141,
+   "liq": 53550.41,
+   "ageMin": 906.4,
+   "why": [],
+   "last": 0,
+   "min": 0
   }
  ],
  "grokLog": [],
@@ -9345,6 +9341,21 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "12:12:50 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL",
+  "12:12:33 QUARTER  SEGNALE $ODALL score 56 (semi-automatico)",
+  "12:12:33 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 269 veto",
+  "12:12:10 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 279 veto",
+  "12:11:48 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 274 veto",
+  "12:11:27 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 274 veto",
+  "12:11:05 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 279 veto",
+  "12:10:44 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 286 veto",
+  "12:10:22 ORACLE   360 raccolti, 285 analizzati, 1 BUY, 284 veto",
+  "12:10:21 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)",
+  "12:10:01 ORACLE   360 raccolti, 289 analizzati, 1 BUY, 288 veto",
+  "12:09:40 ORACLE   360 raccolti, 282 analizzati, 1 BUY, 281 veto",
+  "12:09:18 ORACLE   360 raccolti, 286 analizzati, 1 BUY, 285 veto",
+  "12:08:57 ORACLE   360 raccolti, 291 analizzati, 0 BUY, 290 veto",
+  "12:08:36 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 281 veto",
   "12:08:14 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 286 veto",
   "12:07:53 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 276 veto",
   "12:07:31 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 275 veto",
@@ -9629,22 +9640,7 @@
   "10:31:29 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 274 veto",
   "10:31:07 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 284 veto",
   "10:30:45 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 273 veto",
-  "10:30:23 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 287 veto",
-  "10:30:01 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 286 veto",
-  "10:29:39 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 278 veto",
-  "10:29:17 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 276 veto",
-  "10:28:54 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 281 veto",
-  "10:28:32 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 275 veto",
-  "10:28:09 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 275 veto",
-  "10:27:48 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 280 veto",
-  "10:27:26 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 275 veto",
-  "10:27:04 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 276 veto",
-  "10:26:41 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 277 veto",
-  "10:26:19 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 281 veto",
-  "10:25:57 ORACLE   360 raccolti, 284 analizzati, 0 BUY, 282 veto",
-  "10:25:35 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 273 veto",
-  "10:25:13 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 270 veto",
-  "10:24:51 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 286 veto"
+  "10:30:23 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 287 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -22180,7 +22176,7 @@
   },
   "2026-12-16": {
    "c": 6,
-   "nv": 5,
+   "nv": 6,
    "m": [
     "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
     "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
@@ -22194,7 +22190,8 @@
     "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
     "754uBMH5ev16Bt2n6UWrUkvUsbirXYPAfm5xGfVWpump",
     "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
-    "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump"
+    "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+    "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR"
    ]
   }
  },
