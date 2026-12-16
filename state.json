@@ -9331,8 +9331,8 @@
     "turnover 4.5x/h",
     "pressione in acquisto"
    ],
-   "last": 0,
-   "min": 0
+   "last": 0.2,
+   "min": -1
   }
  ],
  "grokLog": [],
@@ -9344,6 +9344,17 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "00:28:39 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL",
+  "00:28:39 ORACLE   360 raccolti, 239 analizzati, 0 BUY, 238 veto",
+  "00:28:17 ORACLE   360 raccolti, 231 analizzati, 0 BUY, 230 veto",
+  "00:27:55 ORACLE   360 raccolti, 236 analizzati, 0 BUY, 235 veto",
+  "00:27:33 ORACLE   360 raccolti, 242 analizzati, 0 BUY, 241 veto",
+  "00:27:12 ORACLE   360 raccolti, 234 analizzati, 0 BUY, 233 veto",
+  "00:26:49 ORACLE   360 raccolti, 233 analizzati, 0 BUY, 232 veto",
+  "00:26:28 ORACLE   360 raccolti, 239 analizzati, 0 BUY, 238 veto",
+  "00:26:06 ORACLE   360 raccolti, 235 analizzati, 0 BUY, 234 veto",
+  "00:25:43 ORACLE   360 raccolti, 255 analizzati, 0 BUY, 254 veto",
+  "00:25:21 ORACLE   360 raccolti, 254 analizzati, 0 BUY, 253 veto",
   "00:25:00 ORACLE   360 raccolti, 236 analizzati, 0 BUY, 235 veto",
   "00:24:37 QUARTER  SEGNALE $DMR score 58 (semi-automatico)",
   "00:24:37 ORACLE   360 raccolti, 249 analizzati, 0 BUY, 248 veto",
@@ -9632,18 +9643,7 @@
   "22:45:37 ORACLE   360 raccolti, 279 analizzati, 1 BUY, 276 veto",
   "22:45:15 ORACLE   360 raccolti, 283 analizzati, 1 BUY, 280 veto",
   "22:44:53 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 269 veto",
-  "22:44:31 ORACLE   360 raccolti, 284 analizzati, 1 BUY, 281 veto",
-  "22:44:10 ORACLE   360 raccolti, 292 analizzati, 1 BUY, 289 veto",
-  "22:43:47 ORACLE   360 raccolti, 283 analizzati, 1 BUY, 280 veto",
-  "22:43:25 ORACLE   360 raccolti, 293 analizzati, 1 BUY, 290 veto",
-  "22:43:04 ORACLE   360 raccolti, 292 analizzati, 1 BUY, 289 veto",
-  "22:42:42 ORACLE   360 raccolti, 278 analizzati, 1 BUY, 275 veto",
-  "22:42:20 ORACLE   360 raccolti, 284 analizzati, 1 BUY, 281 veto",
-  "22:41:58 ORACLE   360 raccolti, 259 analizzati, 1 BUY, 256 veto",
-  "22:41:37 ORACLE   360 raccolti, 267 analizzati, 1 BUY, 264 veto",
-  "22:41:15 ORACLE   360 raccolti, 273 analizzati, 1 BUY, 270 veto",
-  "22:40:53 ORACLE   360 raccolti, 277 analizzati, 1 BUY, 274 veto",
-  "22:40:31 ORACLE   360 raccolti, 267 analizzati, 1 BUY, 264 veto"
+  "22:44:31 ORACLE   360 raccolti, 284 analizzati, 1 BUY, 281 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
