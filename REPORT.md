@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-17 13:34 UTC · in esecuzione da 24.7 giorni · 1026 run
+Aggiornato: 2026-12-17 13:39 UTC · in esecuzione da 24.7 giorni · 1026 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 642883 lanci noti, 89513 creatori; 328 Coin in fascia alta viste (226 creatori), 96 raddoppiate (60 creatori). Creatore trovato: tabella 0, richiesta esterna 0, sconosciuto 0.
+Memoria: 643060 lanci noti, 89532 creatori; 328 Coin in fascia alta viste (226 creatori), 96 raddoppiate (60 creatori). Creatore trovato: tabella 0, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,20 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+13:39:18 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 283 veto
+13:38:56 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 285 veto
+13:38:34 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 282 veto
+13:38:12 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 268 veto
+13:37:49 ORACLE   360 raccolti, 238 analizzati, 0 BUY, 238 veto
+13:37:27 ORACLE   360 raccolti, 244 analizzati, 0 BUY, 244 veto
+13:37:05 ORACLE   360 raccolti, 255 analizzati, 0 BUY, 255 veto
+13:36:43 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 267 veto
+13:36:22 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 274 veto
+13:36:00 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 272 veto
+13:35:37 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 274 veto
+13:35:15 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 274 veto
+13:34:53 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 269 veto
+13:34:31 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 269 veto
 13:34:09 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 279 veto
 13:33:47 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 264 veto
 13:33:25 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 285 veto
@@ -133,20 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 13:26:08 ORACLE   310 raccolti, 242 analizzati, 0 BUY, 242 veto
 13:25:46 ORACLE   279 raccolti, 214 analizzati, 0 BUY, 214 veto
 13:25:25 ORACLE   272 raccolti, 203 analizzati, 0 BUY, 203 veto
-13:25:04 ORACLE   266 raccolti, 201 analizzati, 0 BUY, 201 veto
-13:24:42 ORACLE   213 raccolti, 156 analizzati, 0 BUY, 156 veto
-13:24:20 ORACLE   202 raccolti, 134 analizzati, 0 BUY, 134 veto
-13:24:00 ORACLE   200 raccolti, 128 analizzati, 0 BUY, 128 veto
-13:23:58 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
-13:23:58 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-13:23:58 KAISER   run #1026 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off
-13:23:58 CREATORI memoria: 642624 lanci, 89462 creatori, 328 Coin in fascia alta
-13:23:37 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
-13:23:26 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 289 veto
-13:23:05 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 278 veto
-13:22:44 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 279 veto
-13:22:23 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 288 veto
-13:22:02 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 283 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
