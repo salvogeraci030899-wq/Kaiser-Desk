@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-17 11:38 UTC · in esecuzione da 24.6 giorni · 1023 run
+Aggiornato: 2026-12-17 11:42 UTC · in esecuzione da 24.6 giorni · 1023 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-17 11:38 UTC · in esecuzione da 24.6 giorni · 1023 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-4.94) |
+| P&L realizzato | -0.0870 SOL (~$-4.95) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 643756 lanci noti, 89546 creatori; 327 Coin in fascia alta viste (226 creatori), 96 raddoppiate (60 creatori). Creatore trovato: tabella 14, richiesta esterna 0, sconosciuto 0.
+Memoria: 643857 lanci noti, 89556 creatori; 327 Coin in fascia alta viste (226 creatori), 96 raddoppiate (60 creatori). Creatore trovato: tabella 14, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+11:42:46 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
+11:42:45 ORACLE   360 raccolti, 291 analizzati, 0 BUY, 291 veto
+11:42:24 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 287 veto
+11:42:02 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 283 veto
+11:41:40 ORACLE   360 raccolti, 294 analizzati, 0 BUY, 294 veto
+11:41:18 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 286 veto
+11:40:56 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 289 veto
+11:40:35 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 292 veto
+11:40:13 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 285 veto
+11:39:51 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 292 veto
+11:39:29 ORACLE   360 raccolti, 291 analizzati, 0 BUY, 291 veto
+11:39:07 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 286 veto
+11:39:06 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)
+11:38:46 ORACLE   360 raccolti, 293 analizzati, 0 BUY, 293 veto
+11:38:24 ORACLE   360 raccolti, 290 analizzati, 0 BUY, 290 veto
 11:38:03 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 280 veto
 11:37:41 ORACLE   360 raccolti, 284 analizzati, 0 BUY, 284 veto
 11:37:20 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 277 veto
@@ -132,21 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 11:30:06 ORACLE   360 raccolti, 300 analizzati, 0 BUY, 300 veto
 11:29:45 ORACLE   360 raccolti, 299 analizzati, 1 BUY, 298 veto
 11:29:23 ORACLE   360 raccolti, 300 analizzati, 1 BUY, 299 veto
-11:29:01 ORACLE   360 raccolti, 302 analizzati, 0 BUY, 302 veto
-11:28:40 ORACLE   360 raccolti, 304 analizzati, 0 BUY, 304 veto
-11:28:19 ORACLE   360 raccolti, 298 analizzati, 0 BUY, 297 veto
-11:27:57 ORACLE   360 raccolti, 299 analizzati, 0 BUY, 298 veto
-11:27:35 ORACLE   360 raccolti, 297 analizzati, 0 BUY, 297 veto
-11:27:14 ORACLE   360 raccolti, 300 analizzati, 0 BUY, 300 veto
-11:27:12 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
-11:26:52 ORACLE   360 raccolti, 305 analizzati, 0 BUY, 304 veto
-11:26:30 ORACLE   360 raccolti, 299 analizzati, 0 BUY, 298 veto
-11:26:08 ORACLE   360 raccolti, 296 analizzati, 0 BUY, 296 veto
-11:25:46 ORACLE   360 raccolti, 299 analizzati, 0 BUY, 299 veto
-11:25:25 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 270 veto
-11:25:03 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 271 veto
-11:24:41 ORACLE   360 raccolti, 297 analizzati, 0 BUY, 297 veto
-11:24:20 ORACLE   360 raccolti, 301 analizzati, 0 BUY, 301 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
