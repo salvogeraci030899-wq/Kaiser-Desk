@@ -953,13 +953,6 @@
  "signals": [
   {
    "t": 1797485395231,
-   "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
-   "sym": "BROKBTC",
-   "score": 81,
-   "priceNative": 0.00001276
-  },
-  {
-   "t": 1797485395231,
    "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
    "sym": "ASSTRA",
    "score": 64,
@@ -7950,30 +7943,16 @@
    "sym": "Claude",
    "score": 63,
    "priceNative": 0.00002129
+  },
+  {
+   "t": 1797552521206,
+   "mint": "64mWsEy5xqPX5Ysvo3624pXsUL1aVn9b9zBm4xxjpump",
+   "sym": "Gem",
+   "score": 63,
+   "priceNative": 0.00002426
   }
  ],
  "alerts": [
-  {
-   "id": "atpu2op",
-   "band": "500K-1M",
-   "cr": "HjTsAaNjCZvdvjhe1n6bYkPdaJvAvy8wLSJPg2skxTie",
-   "cline": "creatore: 1 Coin in fascia alta, 0 raddoppiate; 1 token lanciati, 0 arrivati in alto",
-   "t": 1796912665603,
-   "mint": "12hGLWRaBgUNCXwLH76Ky6TMieatjvLSayLduoAopump",
-   "sym": "VCITY",
-   "name": "Vice City Estates",
-   "score": 58,
-   "pair": "7FDFdhXUh9rsT3ef3iW4yBDcaWaxSnGcqCsdGFSCUqoL",
-   "priceNative": 0.000008762,
-   "mc": 527828,
-   "liq": 61589.34,
-   "ageMin": 4209.1,
-   "why": [],
-   "last": 6.9,
-   "min": -4.4,
-   "p5": 1.4,
-   "p15": 6.9
-  },
   {
    "id": "atpucpk",
    "band": "500K-1M",
@@ -9340,6 +9319,28 @@
    "min": -27.2,
    "p5": -5.4,
    "p15": 47.1
+  },
+  {
+   "id": "atq7seh",
+   "band": "1M-2M",
+   "cr": "CMmXrPCo3WxABtGNrPngMc6NAzBN8bnz9d7VYzFmMqCn",
+   "cline": "creatore: 1 Coin in fascia alta, 0 raddoppiate; 1 token lanciati, 0 arrivati in alto",
+   "t": 1797552521206,
+   "mint": "64mWsEy5xqPX5Ysvo3624pXsUL1aVn9b9zBm4xxjpump",
+   "sym": "Gem",
+   "name": "Gemification",
+   "score": 63,
+   "pair": "8QKrvxp4t9auW3gH6jJBcsajCSsvgcNgeaVNAtEJu3bi",
+   "priceNative": 0.00002426,
+   "mc": 1367044,
+   "liq": 74422.18,
+   "ageMin": 68.9,
+   "why": [
+    "turnover 3.4x/h",
+    "pressione in acquisto"
+   ],
+   "last": 0,
+   "min": 0
   }
  ],
  "grokLog": [],
@@ -9351,6 +9352,21 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "00:08:41 QUARTER  SEGNALE $Gem score 63 (semi-automatico)",
+  "00:08:41 ORACLE   360 raccolti, 287 analizzati, 1 BUY, 285 veto",
+  "00:08:18 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 284 veto",
+  "00:07:57 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 266 veto",
+  "00:07:36 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 265 veto",
+  "00:07:14 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 264 veto",
+  "00:06:52 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 275 veto",
+  "00:06:31 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 269 veto",
+  "00:06:10 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 273 veto",
+  "00:05:48 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 270 veto",
+  "00:05:27 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 268 veto",
+  "00:05:05 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 272 veto",
+  "00:04:44 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 269 veto",
+  "00:04:22 ORACLE   360 raccolti, 245 analizzati, 0 BUY, 244 veto",
+  "00:04:01 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 263 veto",
   "00:03:39 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 294 veto",
   "00:03:18 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 282 veto",
   "00:02:56 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 276 veto",
@@ -9635,22 +9651,7 @@
   "22:27:01 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 275 veto",
   "22:26:39 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 275 veto",
   "22:26:17 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 273 veto",
-  "22:25:54 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 285 veto",
-  "22:25:32 ORACLE   360 raccolti, 254 analizzati, 0 BUY, 252 veto",
-  "22:25:11 ORACLE   360 raccolti, 248 analizzati, 0 BUY, 246 veto",
-  "22:24:48 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 272 veto",
-  "22:24:26 ORACLE   360 raccolti, 257 analizzati, 0 BUY, 255 veto",
-  "22:24:03 ORACLE   360 raccolti, 241 analizzati, 0 BUY, 239 veto",
-  "22:23:41 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 260 veto",
-  "22:23:18 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 264 veto",
-  "22:22:55 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 262 veto",
-  "22:22:33 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 264 veto",
-  "22:22:10 ORACLE   360 raccolti, 246 analizzati, 0 BUY, 244 veto",
-  "22:21:48 ORACLE   360 raccolti, 257 analizzati, 0 BUY, 255 veto",
-  "22:21:26 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 275 veto",
-  "22:21:04 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 271 veto",
-  "22:20:42 ORACLE   360 raccolti, 251 analizzati, 0 BUY, 249 veto",
-  "22:20:20 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 273 veto"
+  "22:25:54 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 285 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -22172,12 +22173,15 @@
    ]
   },
   "2026-12-18": {
-   "c": 1,
-   "nv": 0,
+   "c": 2,
+   "nv": 1,
    "m": [
-    "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR"
+    "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
+    "64mWsEy5xqPX5Ysvo3624pXsUL1aVn9b9zBm4xxjpump"
    ],
-   "q": []
+   "q": [
+    "64mWsEy5xqPX5Ysvo3624pXsUL1aVn9b9zBm4xxjpump"
+   ]
   }
  },
  "humanSince": 1795383607135,
