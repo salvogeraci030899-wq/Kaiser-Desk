@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-18 15:20 UTC · in esecuzione da 25.7 giorni · 1056 run
+Aggiornato: 2026-12-18 15:24 UTC · in esecuzione da 25.7 giorni · 1056 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-18 15:20 UTC · in esecuzione da 25.7 giorni · 1056 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-4.83) |
+| P&L realizzato | -0.0870 SOL (~$-4.86) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -59,11 +59,11 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 | Prendo chiusi | 20 di 50, netto medio -3.6% (intervallo -14.2% / +7.0%), in utile 30% |
 | Scarto simulati chiusi | 0; ancora aperti 0 |
 | Prendo meno Scarto (limite inferiore) | n/d |
-| Avvisi senza risposta | 59 |
+| Avvisi senza risposta | 60 |
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 667660 lanci noti, 98023 creatori; 336 Coin in fascia alta viste (232 creatori), 98 raddoppiate (61 creatori). Creatore trovato: tabella 393, richiesta esterna 0, sconosciuto 0.
+Memoria: 668360 lanci noti, 98585 creatori; 336 Coin in fascia alta viste (232 creatori), 98 raddoppiate (61 creatori). Creatore trovato: tabella 429, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,19 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+15:24:38 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
+15:24:30 ORACLE   360 raccolti, 150 analizzati, 2 BUY, 147 veto
+15:24:08 ORACLE   360 raccolti, 173 analizzati, 2 BUY, 170 veto
+15:23:46 ORACLE   360 raccolti, 166 analizzati, 2 BUY, 163 veto
+15:23:23 ORACLE   360 raccolti, 155 analizzati, 2 BUY, 152 veto
+15:23:01 ORACLE   360 raccolti, 186 analizzati, 2 BUY, 183 veto
+15:22:38 ORACLE   360 raccolti, 185 analizzati, 2 BUY, 182 veto
+15:22:16 ORACLE   360 raccolti, 172 analizzati, 2 BUY, 169 veto
+15:21:54 ORACLE   360 raccolti, 168 analizzati, 2 BUY, 165 veto
+15:21:32 ORACLE   360 raccolti, 159 analizzati, 2 BUY, 156 veto
+15:21:09 ORACLE   360 raccolti, 145 analizzati, 2 BUY, 142 veto
+15:20:46 ORACLE   360 raccolti, 156 analizzati, 2 BUY, 153 veto
+15:20:24 ORACLE   360 raccolti, 162 analizzati, 2 BUY, 159 veto
 15:20:02 ORACLE   360 raccolti, 157 analizzati, 2 BUY, 154 veto
 15:19:39 ORACLE   360 raccolti, 169 analizzati, 2 BUY, 166 veto
 15:19:17 ORACLE   360 raccolti, 162 analizzati, 2 BUY, 159 veto
@@ -134,19 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 15:11:05 ORACLE   360 raccolti, 132 analizzati, 2 BUY, 128 veto
 15:10:41 ORACLE   360 raccolti, 155 analizzati, 2 BUY, 151 veto
 15:10:19 ORACLE   360 raccolti, 151 analizzati, 2 BUY, 147 veto
-15:09:56 ORACLE   360 raccolti, 141 analizzati, 2 BUY, 137 veto
-15:09:34 ORACLE   360 raccolti, 143 analizzati, 2 BUY, 139 veto
-15:09:12 ORACLE   360 raccolti, 134 analizzati, 2 BUY, 130 veto
-15:08:50 ORACLE   360 raccolti, 134 analizzati, 2 BUY, 130 veto
-15:08:27 ORACLE   360 raccolti, 150 analizzati, 2 BUY, 146 veto
-15:08:05 ORACLE   360 raccolti, 136 analizzati, 2 BUY, 132 veto
-15:07:42 QUARTER  SEGNALE $ABTC score 74 (semi-automatico)
-15:07:42 ORACLE   360 raccolti, 127 analizzati, 2 BUY, 123 veto
-15:07:19 ORACLE   360 raccolti, 138 analizzati, 1 BUY, 135 veto
-15:06:57 ORACLE   360 raccolti, 152 analizzati, 1 BUY, 149 veto
-15:06:35 ORACLE   360 raccolti, 146 analizzati, 1 BUY, 143 veto
-15:06:12 ORACLE   360 raccolti, 163 analizzati, 1 BUY, 160 veto
-15:05:51 ORACLE   360 raccolti, 148 analizzati, 1 BUY, 145 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
