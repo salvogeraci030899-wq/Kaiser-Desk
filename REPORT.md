@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-18 00:28 UTC · in esecuzione da 25.1 giorni · 1039 run
+Aggiornato: 2026-12-18 00:33 UTC · in esecuzione da 25.1 giorni · 1039 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 650588 lanci noti, 90010 creatori; 332 Coin in fascia alta viste (230 creatori), 97 raddoppiate (61 creatori). Creatore trovato: tabella 14, richiesta esterna 0, sconosciuto 0.
+Memoria: 650789 lanci noti, 90033 creatori; 332 Coin in fascia alta viste (230 creatori), 97 raddoppiate (61 creatori). Creatore trovato: tabella 14, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,22 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+00:33:40 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 280 veto
+00:33:20 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 265 veto
+00:32:58 ORACLE   360 raccolti, 260 analizzati, 0 BUY, 260 veto
+00:32:37 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 288 veto
+00:32:16 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 269 veto
+00:31:55 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 277 veto
+00:31:34 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 285 veto
+00:31:13 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 280 veto
+00:31:12 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)
+00:31:12 SCOUT    gecko top: HTTP 429 (riuso l'ultimo elenco)
+00:30:52 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 287 veto
+00:30:31 ORACLE   360 raccolti, 294 analizzati, 0 BUY, 294 veto
+00:30:10 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 287 veto
+00:29:48 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 295 veto
+00:29:27 ORACLE   360 raccolti, 290 analizzati, 0 BUY, 290 veto
+00:29:06 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 279 veto
 00:28:45 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 292 veto
 00:28:24 ORACLE   360 raccolti, 296 analizzati, 0 BUY, 296 veto
 00:28:03 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 289 veto
@@ -131,22 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 00:22:25 ORACLE   336 raccolti, 261 analizzati, 0 BUY, 260 veto
 00:22:04 ORACLE   324 raccolti, 239 analizzati, 0 BUY, 238 veto
 00:21:43 ORACLE   318 raccolti, 235 analizzati, 0 BUY, 234 veto
-00:21:22 ORACLE   268 raccolti, 184 analizzati, 0 BUY, 183 veto
-00:21:01 ORACLE   248 raccolti, 165 analizzati, 0 BUY, 164 veto
-00:20:40 ORACLE   243 raccolti, 162 analizzati, 0 BUY, 161 veto
-00:20:19 ORACLE   211 raccolti, 151 analizzati, 0 BUY, 150 veto
-00:19:58 ORACLE   201 raccolti, 129 analizzati, 0 BUY, 128 veto
-00:19:37 ORACLE   200 raccolti, 129 analizzati, 1 BUY, 127 veto
-00:19:16 ORACLE   168 raccolti, 115 analizzati, 1 BUY, 113 veto
-00:18:54 ORACLE   162 raccolti, 105 analizzati, 0 BUY, 104 veto
-00:18:34 ORACLE   156 raccolti, 105 analizzati, 0 BUY, 104 veto
-00:18:33 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
-00:18:33 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)
-00:18:33 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
-00:18:33 SCOUT    gecko top: HTTP 429 (riuso l'ultimo elenco)
-00:18:32 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
-00:18:32 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-00:18:32 KAISER   run #1039 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
