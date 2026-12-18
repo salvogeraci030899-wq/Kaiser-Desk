@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-18 18:06 UTC · in esecuzione da 25.8 giorni · 1060 run
+Aggiornato: 2026-12-18 18:11 UTC · in esecuzione da 25.9 giorni · 1060 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 672008 lanci noti, 101780 creatori; 336 Coin in fascia alta viste (232 creatori), 98 raddoppiate (61 creatori). Creatore trovato: tabella 49, richiesta esterna 0, sconosciuto 0.
+Memoria: 672263 lanci noti, 101828 creatori; 336 Coin in fascia alta viste (232 creatori), 98 raddoppiate (61 creatori). Creatore trovato: tabella 63, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,20 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+18:11:41 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 266 veto
+18:11:18 ORACLE   360 raccolti, 260 analizzati, 0 BUY, 259 veto
+18:10:57 ORACLE   360 raccolti, 257 analizzati, 0 BUY, 256 veto
+18:10:35 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 269 veto
+18:10:13 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 282 veto
+18:09:51 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 275 veto
+18:09:30 ORACLE   360 raccolti, 259 analizzati, 0 BUY, 258 veto
+18:09:08 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 268 veto
+18:08:45 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 279 veto
+18:08:23 ORACLE   360 raccolti, 258 analizzati, 0 BUY, 257 veto
+18:08:01 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 265 veto
+18:07:39 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 270 veto
+18:07:17 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 261 veto
+18:06:55 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 272 veto
 18:06:33 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 285 veto
 18:06:11 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 276 veto
 18:05:49 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 285 veto
@@ -133,20 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 17:58:26 SCOUT    gecko top: HTTP 429 (riuso l'ultimo elenco)
 17:58:06 ORACLE   289 raccolti, 210 analizzati, 0 BUY, 208 veto
 17:57:43 ORACLE   271 raccolti, 194 analizzati, 0 BUY, 192 veto
-17:57:22 ORACLE   266 raccolti, 194 analizzati, 0 BUY, 192 veto
-17:57:00 ORACLE   236 raccolti, 176 analizzati, 0 BUY, 174 veto
-17:56:39 ORACLE   225 raccolti, 153 analizzati, 0 BUY, 151 veto
-17:56:17 ORACLE   221 raccolti, 153 analizzati, 0 BUY, 151 veto
-17:56:15 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
-17:56:15 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-17:56:15 KAISER   run #1060 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off
-17:56:15 CREATORI memoria: 671641 lanci, 101725 creatori, 336 Coin in fascia alta
-17:55:50 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
-17:55:50 ORACLE   360 raccolti, 259 analizzati, 0 BUY, 257 veto
-17:55:28 ORACLE   360 raccolti, 263 analizzati, 0 BUY, 261 veto
-17:55:05 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 269 veto
-17:54:44 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 270 veto
-17:54:21 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 260 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
