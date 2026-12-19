@@ -1,6 +1,6 @@
 {
  "startedAt": 1795384038486,
- "runs": 1090,
+ "runs": 1091,
  "cash": 5.912984842693462,
  "positions": [],
  "journal": [
@@ -951,27 +951,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1797635941081,
-   "mint": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
-   "sym": "SI",
-   "score": 76,
-   "priceNative": 0.00001501
-  },
-  {
-   "t": 1797635962144,
-   "mint": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
-   "sym": "SI",
-   "score": 76,
-   "priceNative": 0.00001501
-  },
-  {
-   "t": 1797635983928,
-   "mint": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
-   "sym": "SI",
-   "score": 70,
-   "priceNative": 0.0000152
-  },
   {
    "t": 1797636005169,
    "mint": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
@@ -7950,33 +7929,30 @@
    "sym": "PUMPTRACK",
    "score": 75,
    "priceNative": 0.00003307
+  },
+  {
+   "t": 1797710326887,
+   "mint": "6PJLmFrzYhrqeaUr8FeHtrz9rNvDhyFfANCdvpSbpump",
+   "sym": "MISANTHROPIC",
+   "score": 67,
+   "priceNative": 0.000009475
+  },
+  {
+   "t": 1797710348167,
+   "mint": "6PJLmFrzYhrqeaUr8FeHtrz9rNvDhyFfANCdvpSbpump",
+   "sym": "MISANTHROPIC",
+   "score": 67,
+   "priceNative": 0.000009475
+  },
+  {
+   "t": 1797710369264,
+   "mint": "6PJLmFrzYhrqeaUr8FeHtrz9rNvDhyFfANCdvpSbpump",
+   "sym": "MISANTHROPIC",
+   "score": 67,
+   "priceNative": 0.000009967
   }
  ],
  "alerts": [
-  {
-   "id": "atpw5hw",
-   "band": "500K-1M",
-   "cr": "Fyod7DTnRkNALxUDJAdMpKDxHs2CU32bRqv2GRNnRUWE",
-   "cline": "creatore: 9 Coin in fascia alta, 1 raddoppiate; 21 token lanciati, 0 arrivati in alto",
-   "t": 1797009620542,
-   "mint": "F2W7NDb6xRnPf1iyvRosmp3V5kfqnKM3aKJGkiP8pump",
-   "sym": "PUNCH",
-   "name": "Justice for Punch",
-   "score": 69,
-   "pair": "6HAx5oFc2XgF5o5v6QT65AAEZgErftLTdKACaN1q9bzk",
-   "priceNative": 0.00001007,
-   "mc": 572680,
-   "liq": 93469.97,
-   "ageMin": 17.9,
-   "why": [
-    "turnover 7.6x/h",
-    "pressione in acquisto"
-   ],
-   "last": -1.8,
-   "min": -2.3,
-   "p5": 3.4,
-   "p15": -1.8
-  },
   {
    "id": "atpw7dd",
    "band": "500K-1M",
@@ -9336,9 +9312,31 @@
     "turnover 3.7x/h",
     "pressione in acquisto"
    ],
-   "last": 76.6,
+   "last": 69.5,
    "min": 0,
    "p5": 46.7
+  },
+  {
+   "id": "atqb65y",
+   "band": "500K-1M",
+   "cr": "ARLFS4p74bCZpWzjsTed2YtSUUP2byUB3vmtLaHjFFbi",
+   "cline": "creatore: 1 Coin in fascia alta, 0 raddoppiate; 1 token lanciati, 0 arrivati in alto",
+   "t": 1797710326887,
+   "mint": "6PJLmFrzYhrqeaUr8FeHtrz9rNvDhyFfANCdvpSbpump",
+   "sym": "MISANTHROPIC",
+   "name": "MisAnthropic",
+   "score": 67,
+   "pair": "9k8JcxokbFsXBLr4HxWq3KE8u2PsnTAxr2RrLfPzsbT9",
+   "priceNative": 0.000009475,
+   "mc": 565858,
+   "liq": 50079.54,
+   "ageMin": 68.6,
+   "why": [
+    "turnover 8.7x/h",
+    "pressione in acquisto"
+   ],
+   "last": -35.1,
+   "min": -38.7
   }
  ],
  "grokLog": [],
@@ -9350,6 +9348,30 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "20:03:45 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 289 veto",
+  "20:03:23 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 281 veto",
+  "20:03:02 ORACLE   360 raccolti, 252 analizzati, 0 BUY, 252 veto",
+  "20:02:40 ORACLE   352 raccolti, 266 analizzati, 0 BUY, 266 veto",
+  "20:02:19 ORACLE   333 raccolti, 266 analizzati, 0 BUY, 266 veto",
+  "20:01:57 ORACLE   323 raccolti, 244 analizzati, 0 BUY, 244 veto",
+  "20:01:36 ORACLE   295 raccolti, 216 analizzati, 0 BUY, 216 veto",
+  "20:01:14 ORACLE   276 raccolti, 196 analizzati, 0 BUY, 196 veto",
+  "20:00:53 ORACLE   266 raccolti, 181 analizzati, 0 BUY, 181 veto",
+  "20:00:32 ORACLE   228 raccolti, 145 analizzati, 0 BUY, 145 veto",
+  "20:00:11 ORACLE   212 raccolti, 130 analizzati, 0 BUY, 130 veto",
+  "19:59:50 ORACLE   207 raccolti, 130 analizzati, 0 BUY, 130 veto",
+  "19:59:29 ORACLE   174 raccolti, 115 analizzati, 1 BUY, 114 veto",
+  "19:59:08 ORACLE   157 raccolti, 84 analizzati, 1 BUY, 83 veto",
+  "19:58:46 QUARTER  SEGNALE $MISANTHROPIC score 67 (semi-automatico)",
+  "19:58:46 ORACLE   146 raccolti, 84 analizzati, 1 BUY, 83 veto",
+  "19:58:45 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)",
+  "19:58:45 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)",
+  "19:58:45 SCOUT    gecko top: HTTP 429 (riuso l'ultimo elenco)",
+  "19:58:45 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)",
+  "19:58:45 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper",
+  "19:58:45 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com",
+  "19:58:45 KAISER   run #1091 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off",
+  "19:58:45 CREATORI memoria: 681406 lanci, 104875 creatori, 344 Coin in fascia alta",
   "19:58:07 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL",
   "19:57:49 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 277 veto",
   "19:57:28 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 288 veto",
@@ -9625,31 +9647,7 @@
   "18:38:56 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 286 veto",
   "18:38:35 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 271 veto",
   "18:38:14 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 264 veto",
-  "18:37:53 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 275 veto",
-  "18:37:32 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 267 veto",
-  "18:37:11 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 277 veto",
-  "18:36:50 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 275 veto",
-  "18:36:29 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 279 veto",
-  "18:36:08 ORACLE   360 raccolti, 284 analizzati, 0 BUY, 284 veto",
-  "18:35:47 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 280 veto",
-  "18:35:26 ORACLE   360 raccolti, 260 analizzati, 0 BUY, 260 veto",
-  "18:35:05 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 281 veto",
-  "18:34:44 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 295 veto",
-  "18:34:23 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 281 veto",
-  "18:34:02 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 287 veto",
-  "18:33:41 ORACLE   360 raccolti, 297 analizzati, 0 BUY, 297 veto",
-  "18:33:20 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 279 veto",
-  "18:32:59 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 280 veto",
-  "18:32:38 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 282 veto",
-  "18:32:17 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 288 veto",
-  "18:31:55 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 269 veto",
-  "18:31:34 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 280 veto",
-  "18:31:13 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 278 veto",
-  "18:30:52 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 287 veto",
-  "18:30:31 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 285 veto",
-  "18:30:10 ORACLE   360 raccolti, 263 analizzati, 0 BUY, 263 veto",
-  "18:29:49 ORACLE   360 raccolti, 294 analizzati, 0 BUY, 294 veto",
-  "18:29:28 ORACLE   360 raccolti, 291 analizzati, 0 BUY, 291 veto"
+  "18:37:53 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 275 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -22166,8 +22164,8 @@
    ]
   },
   "2026-12-19": {
-   "c": 8,
-   "nv": 4,
+   "c": 9,
+   "nv": 5,
    "m": [
     "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
     "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
@@ -22176,13 +22174,15 @@
     "YYDNBcBqLvUzgg7rSPWqv8r3wVsngCoqmp3jDg8pump",
     "yPti7qq5vXDJBmdgPmpKVjFo2x3i5456F7P4Tespump",
     "E34NBm9enfoht3okUvGvXdasfe9fCZDD4wJcBHLppump",
-    "4nmmAXjMDx3eVZsSAnVpdjeN9U3FFZDG7DhSy6ejpump"
+    "4nmmAXjMDx3eVZsSAnVpdjeN9U3FFZDG7DhSy6ejpump",
+    "6PJLmFrzYhrqeaUr8FeHtrz9rNvDhyFfANCdvpSbpump"
    ],
    "q": [
     "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
     "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
     "nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump",
-    "4nmmAXjMDx3eVZsSAnVpdjeN9U3FFZDG7DhSy6ejpump"
+    "4nmmAXjMDx3eVZsSAnVpdjeN9U3FFZDG7DhSy6ejpump",
+    "6PJLmFrzYhrqeaUr8FeHtrz9rNvDhyFfANCdvpSbpump"
    ]
   }
  },
