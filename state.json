@@ -952,20 +952,6 @@
  ],
  "signals": [
   {
-   "t": 1797635898429,
-   "mint": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
-   "sym": "SI",
-   "score": 76,
-   "priceNative": 0.00001627
-  },
-  {
-   "t": 1797635919806,
-   "mint": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
-   "sym": "SI",
-   "score": 76,
-   "priceNative": 0.00001627
-  },
-  {
    "t": 1797635941081,
    "mint": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
    "sym": "SI",
@@ -7950,32 +7936,23 @@
    "sym": "CLAV",
    "score": 65,
    "priceNative": 0.00001157
+  },
+  {
+   "t": 1797709815378,
+   "mint": "4nmmAXjMDx3eVZsSAnVpdjeN9U3FFZDG7DhSy6ejpump",
+   "sym": "PUMPTRACK",
+   "score": 75,
+   "priceNative": 0.00003113
+  },
+  {
+   "t": 1797709837613,
+   "mint": "4nmmAXjMDx3eVZsSAnVpdjeN9U3FFZDG7DhSy6ejpump",
+   "sym": "PUMPTRACK",
+   "score": 75,
+   "priceNative": 0.00003307
   }
  ],
  "alerts": [
-  {
-   "id": "atpvfew",
-   "band": "500K-1M",
-   "cr": "7ncGa8Y9pBeMzCcMSPdw7KGVTnSb3SCmngArpuPkuf6M",
-   "cline": "creatore: 7 Coin in fascia alta, 2 raddoppiate; 26 token lanciati, 0 arrivati in alto",
-   "t": 1796975816553,
-   "mint": "3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump",
-   "sym": "QWOJAK",
-   "name": "Quantum Wojak",
-   "score": 86,
-   "pair": "Ak4kGMJ9qi8vSU6q19oa9dx4tpuMdsuEjTxKCZ79ixNo",
-   "priceNative": 0.00001055,
-   "mc": 598399,
-   "liq": 50687.82,
-   "ageMin": 362.6,
-   "why": [
-    "pressione in acquisto"
-   ],
-   "last": 71.2,
-   "min": -19.8,
-   "p5": 4,
-   "p15": 71.2
-  },
   {
    "id": "atpw5hw",
    "band": "500K-1M",
@@ -9339,6 +9316,28 @@
    "min": -48.5,
    "p5": -39.3,
    "p15": 49
+  },
+  {
+   "id": "atqb5rr",
+   "band": "1M-2M",
+   "cr": "EM3eYNeJMvbv6qkpMTCmZy3PYyvVFnbooP3EjohfYeBn",
+   "cline": "creatore: 1 Coin in fascia alta, 0 raddoppiate; 1 token lanciati, 0 arrivati in alto",
+   "t": 1797709815378,
+   "mint": "4nmmAXjMDx3eVZsSAnVpdjeN9U3FFZDG7DhSy6ejpump",
+   "sym": "PUMPTRACK",
+   "name": "PUMPTRACK",
+   "score": 75,
+   "pair": "9a64GXCqrE4xrgymABY8UasmoLYzmy1kP67grYTAeoxH",
+   "priceNative": 0.00003113,
+   "mc": 1867294,
+   "liq": 89284.5,
+   "ageMin": 59.3,
+   "why": [
+    "turnover 3.7x/h",
+    "pressione in acquisto"
+   ],
+   "last": 14.5,
+   "min": 0
   }
  ],
  "grokLog": [],
@@ -9350,6 +9349,22 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "19:53:30 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 280 veto",
+  "19:53:09 ORACLE   360 raccolti, 308 analizzati, 0 BUY, 308 veto",
+  "19:52:47 ORACLE   360 raccolti, 302 analizzati, 0 BUY, 302 veto",
+  "19:52:26 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 283 veto",
+  "19:52:04 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 285 veto",
+  "19:51:42 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 295 veto",
+  "19:51:20 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 282 veto",
+  "19:50:59 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 286 veto",
+  "19:50:37 ORACLE   360 raccolti, 256 analizzati, 1 BUY, 255 veto",
+  "19:50:15 QUARTER  SEGNALE $PUMPTRACK score 75 (semi-automatico)",
+  "19:50:15 ORACLE   360 raccolti, 262 analizzati, 1 BUY, 261 veto",
+  "19:50:13 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)",
+  "19:49:52 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 288 veto",
+  "19:49:31 ORACLE   360 raccolti, 284 analizzati, 0 BUY, 284 veto",
+  "19:49:09 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 273 veto",
+  "19:48:48 ORACLE   360 raccolti, 303 analizzati, 0 BUY, 303 veto",
   "19:48:26 ORACLE   360 raccolti, 298 analizzati, 0 BUY, 298 veto",
   "19:48:05 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 281 veto",
   "19:47:43 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 270 veto",
@@ -9633,23 +9648,7 @@
   "18:26:19 ORACLE   360 raccolti, 293 analizzati, 0 BUY, 293 veto",
   "18:25:58 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 274 veto",
   "18:25:37 ORACLE   360 raccolti, 284 analizzati, 0 BUY, 284 veto",
-  "18:25:16 ORACLE   360 raccolti, 301 analizzati, 0 BUY, 301 veto",
-  "18:24:55 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 289 veto",
-  "18:24:34 ORACLE   360 raccolti, 298 analizzati, 0 BUY, 298 veto",
-  "18:24:12 ORACLE   360 raccolti, 290 analizzati, 0 BUY, 290 veto",
-  "18:23:51 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 273 veto",
-  "18:23:30 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 286 veto",
-  "18:23:09 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 285 veto",
-  "18:22:48 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 289 veto",
-  "18:22:27 ORACLE   360 raccolti, 306 analizzati, 0 BUY, 306 veto",
-  "18:22:06 ORACLE   360 raccolti, 310 analizzati, 0 BUY, 310 veto",
-  "18:21:45 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 286 veto",
-  "18:21:24 ORACLE   360 raccolti, 243 analizzati, 0 BUY, 243 veto",
-  "18:21:03 ORACLE   360 raccolti, 260 analizzati, 0 BUY, 260 veto",
-  "18:20:42 ORACLE   360 raccolti, 191 analizzati, 0 BUY, 191 veto",
-  "18:20:21 ORACLE   360 raccolti, 205 analizzati, 0 BUY, 205 veto",
-  "18:20:00 ORACLE   314 raccolti, 215 analizzati, 0 BUY, 215 veto",
-  "18:19:39 ORACLE   288 raccolti, 214 analizzati, 0 BUY, 214 veto"
+  "18:25:16 ORACLE   360 raccolti, 301 analizzati, 0 BUY, 301 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -22166,8 +22165,8 @@
    ]
   },
   "2026-12-19": {
-   "c": 7,
-   "nv": 3,
+   "c": 8,
+   "nv": 4,
    "m": [
     "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
     "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
@@ -22175,12 +22174,14 @@
     "nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump",
     "YYDNBcBqLvUzgg7rSPWqv8r3wVsngCoqmp3jDg8pump",
     "yPti7qq5vXDJBmdgPmpKVjFo2x3i5456F7P4Tespump",
-    "E34NBm9enfoht3okUvGvXdasfe9fCZDD4wJcBHLppump"
+    "E34NBm9enfoht3okUvGvXdasfe9fCZDD4wJcBHLppump",
+    "4nmmAXjMDx3eVZsSAnVpdjeN9U3FFZDG7DhSy6ejpump"
    ],
    "q": [
     "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
     "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
-    "nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump"
+    "nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump",
+    "4nmmAXjMDx3eVZsSAnVpdjeN9U3FFZDG7DhSy6ejpump"
    ]
   }
  },
