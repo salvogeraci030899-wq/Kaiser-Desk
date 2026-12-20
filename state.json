@@ -952,34 +952,6 @@
  ],
  "signals": [
   {
-   "t": 1797636705319,
-   "mint": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
-   "sym": "SI",
-   "score": 84,
-   "priceNative": 0.00001388
-  },
-  {
-   "t": 1797636726594,
-   "mint": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
-   "sym": "SI",
-   "score": 84,
-   "priceNative": 0.00001392
-  },
-  {
-   "t": 1797636747687,
-   "mint": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
-   "sym": "SI",
-   "score": 84,
-   "priceNative": 0.00001392
-  },
-  {
-   "t": 1797636768875,
-   "mint": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
-   "sym": "SI",
-   "score": 84,
-   "priceNative": 0.00001331
-  },
-  {
    "t": 1797636790440,
    "mint": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
    "sym": "SI",
@@ -7950,30 +7922,37 @@
    "sym": "INSTAR",
    "score": 64,
    "priceNative": 0.000009391
+  },
+  {
+   "t": 1797727210765,
+   "mint": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
+   "sym": "WAVE",
+   "score": 81,
+   "priceNative": 0.000008391
+  },
+  {
+   "t": 1797727232973,
+   "mint": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
+   "sym": "WAVE",
+   "score": 81,
+   "priceNative": 0.000008391
+  },
+  {
+   "t": 1797727254995,
+   "mint": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
+   "sym": "WAVE",
+   "score": 78,
+   "priceNative": 0.000008656
+  },
+  {
+   "t": 1797727277648,
+   "mint": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
+   "sym": "WAVE",
+   "score": 77,
+   "priceNative": 0.000008746
   }
  ],
  "alerts": [
-  {
-   "id": "atpwa4n",
-   "band": "500K-1M",
-   "cr": "2ukWGyTkmnE5M1ZBJky4NPc2BH2F4rQ51hy6wgHNbNtV",
-   "cline": "creatore: 1 Coin in fascia alta, 1 raddoppiate; 1 token lanciati, 0 arrivati in alto",
-   "t": 1797015623246,
-   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-   "sym": "TWO",
-   "name": "TwoStrangers",
-   "score": 55,
-   "pair": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
-   "priceNative": 0.000015,
-   "mc": 850731,
-   "liq": 73940.7,
-   "ageMin": 3290.2,
-   "why": [],
-   "last": 28.5,
-   "min": -3.3,
-   "p5": -3.3,
-   "p15": 28.5
-  },
   {
    "id": "atpwi0j",
    "band": "500K-1M",
@@ -9339,6 +9318,28 @@
    "min": -10.6,
    "p5": -10.2,
    "p15": 5.7
+  },
+  {
+   "id": "atqbj6y",
+   "band": "500K-1M",
+   "cr": "C1oADGSwLnKkw3teffAfNPFZo5moNkVLX1NVYHbtzTPW",
+   "cline": "creatore: 1 Coin in fascia alta, 0 raddoppiate; 1 token lanciati, 0 arrivati in alto",
+   "t": 1797727210765,
+   "mint": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
+   "sym": "WAVE",
+   "name": "Tetsuo Wave",
+   "score": 81,
+   "pair": "HPMhFDxQHt8CEJi6RGUmBBzb9W97nDZZusrbijCz6Tn9",
+   "priceNative": 0.000008391,
+   "mc": 504720,
+   "liq": 78658.72,
+   "ageMin": 41,
+   "why": [
+    "turnover 3.4x/h",
+    "pressione in acquisto"
+   ],
+   "last": 4.2,
+   "min": 0
   }
  ],
  "grokLog": [],
@@ -9350,6 +9351,21 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "00:41:17 ORACLE   360 raccolti, 302 analizzati, 1 BUY, 300 veto",
+  "00:40:54 ORACLE   360 raccolti, 301 analizzati, 1 BUY, 299 veto",
+  "00:40:32 ORACLE   360 raccolti, 305 analizzati, 1 BUY, 303 veto",
+  "00:40:10 QUARTER  SEGNALE $WAVE score 81 (semi-automatico)",
+  "00:40:10 ORACLE   360 raccolti, 299 analizzati, 1 BUY, 297 veto",
+  "00:39:48 ORACLE   360 raccolti, 313 analizzati, 0 BUY, 312 veto",
+  "00:39:26 ORACLE   360 raccolti, 314 analizzati, 0 BUY, 313 veto",
+  "00:39:04 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 284 veto",
+  "00:38:42 ORACLE   360 raccolti, 309 analizzati, 0 BUY, 308 veto",
+  "00:38:21 ORACLE   360 raccolti, 311 analizzati, 0 BUY, 310 veto",
+  "00:37:59 ORACLE   360 raccolti, 297 analizzati, 0 BUY, 296 veto",
+  "00:37:37 ORACLE   360 raccolti, 313 analizzati, 0 BUY, 312 veto",
+  "00:37:16 ORACLE   360 raccolti, 306 analizzati, 0 BUY, 305 veto",
+  "00:36:54 ORACLE   360 raccolti, 310 analizzati, 0 BUY, 309 veto",
+  "00:36:32 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 291 veto",
   "00:36:10 ORACLE   360 raccolti, 313 analizzati, 0 BUY, 312 veto",
   "00:35:48 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 294 veto",
   "00:35:26 ORACLE   360 raccolti, 315 analizzati, 0 BUY, 314 veto",
@@ -9634,22 +9650,7 @@
   "23:00:32 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 271 veto",
   "23:00:10 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 287 veto",
   "22:59:48 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 292 veto",
-  "22:59:27 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 268 veto",
-  "22:59:05 ORACLE   360 raccolti, 290 analizzati, 0 BUY, 290 veto",
-  "22:58:43 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 287 veto",
-  "22:58:22 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 286 veto",
-  "22:58:00 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 281 veto",
-  "22:57:38 ORACLE   360 raccolti, 284 analizzati, 0 BUY, 283 veto",
-  "22:57:17 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 279 veto",
-  "22:56:55 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 282 veto",
-  "22:56:33 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 278 veto",
-  "22:56:11 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 282 veto",
-  "22:55:49 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 294 veto",
-  "22:55:27 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 294 veto",
-  "22:55:05 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 291 veto",
-  "22:54:43 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 291 veto",
-  "22:54:21 ORACLE   360 raccolti, 290 analizzati, 0 BUY, 289 veto",
-  "22:54:00 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 281 veto"
+  "22:59:27 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 268 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -22154,13 +22155,15 @@
    ]
   },
   "2026-12-20": {
-   "c": 1,
-   "nv": 1,
+   "c": 2,
+   "nv": 2,
    "m": [
-    "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump"
+    "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+    "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump"
    ],
    "q": [
-    "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump"
+    "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+    "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump"
    ]
   }
  },
