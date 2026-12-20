@@ -952,27 +952,6 @@
  ],
  "signals": [
   {
-   "t": 1797741535985,
-   "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
-   "sym": "INSTAR",
-   "score": 65,
-   "priceNative": 0.00001609
-  },
-  {
-   "t": 1797741557482,
-   "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
-   "sym": "INSTAR",
-   "score": 65,
-   "priceNative": 0.00001609
-  },
-  {
-   "t": 1797741579424,
-   "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
-   "sym": "INSTAR",
-   "score": 64,
-   "priceNative": 0.00001621
-  },
-  {
    "t": 1797741601796,
    "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
    "sym": "INSTAR",
@@ -7950,6 +7929,27 @@
    "sym": "INSTAR",
    "score": 63,
    "priceNative": 0.00001734
+  },
+  {
+   "t": 1797798612276,
+   "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+   "sym": "INSTAR",
+   "score": 64,
+   "priceNative": 0.00001278
+  },
+  {
+   "t": 1797798633719,
+   "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+   "sym": "INSTAR",
+   "score": 64,
+   "priceNative": 0.00001278
+  },
+  {
+   "t": 1797798676990,
+   "mint": "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump",
+   "sym": "PEPEMAS",
+   "score": 64,
+   "priceNative": 0.000009495
   }
  ],
  "alerts": [
@@ -9353,6 +9353,19 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "20:31:21 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL",
+  "20:31:16 ORACLE   360 raccolti, 268 analizzati, 1 BUY, 266 veto",
+  "20:30:55 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 264 veto",
+  "20:30:33 ORACLE   360 raccolti, 270 analizzati, 1 BUY, 268 veto",
+  "20:30:12 ORACLE   360 raccolti, 264 analizzati, 1 BUY, 262 veto",
+  "20:29:50 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 283 veto",
+  "20:29:29 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 271 veto",
+  "20:29:07 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 268 veto",
+  "20:28:46 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 269 veto",
+  "20:28:24 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 286 veto",
+  "20:28:02 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 279 veto",
+  "20:27:41 ORACLE   360 raccolti, 290 analizzati, 0 BUY, 288 veto",
+  "20:27:19 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 277 veto",
   "20:26:58 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 278 veto",
   "20:26:36 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 281 veto",
   "20:26:14 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 290 veto",
@@ -9639,20 +9652,7 @@
   "18:51:04 ORACLE   203 raccolti, 140 analizzati, 0 BUY, 139 veto",
   "18:51:03 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper",
   "18:51:02 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com",
-  "18:51:02 KAISER   run #1118 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off",
-  "18:51:02 CREATORI memoria: 693122 lanci, 106479 creatori, 352 Coin in fascia alta",
-  "18:38:22 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL",
-  "18:38:15 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 277 veto",
-  "18:37:54 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 284 veto",
-  "18:37:33 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 265 veto",
-  "18:37:12 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 284 veto",
-  "18:36:51 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 272 veto",
-  "18:36:30 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 269 veto",
-  "18:36:08 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 274 veto",
-  "18:35:47 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 274 veto",
-  "18:35:25 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 267 veto",
-  "18:35:04 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 278 veto",
-  "18:34:43 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 282 veto"
+  "18:51:02 KAISER   run #1118 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -21463,7 +21463,7 @@
    }
   ]
  },
- "lastDaily": "2026-12-19",
+ "lastDaily": "2026-12-20",
  "cal": [
   {
    "t": 1795258670670,
