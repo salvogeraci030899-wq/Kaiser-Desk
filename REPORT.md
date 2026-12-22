@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-22 18:03 UTC · in esecuzione da 29.8 giorni · 1174 run
+Aggiornato: 2026-12-22 18:08 UTC · in esecuzione da 29.8 giorni · 1174 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 708052 lanci noti, 109784 creatori; 368 Coin in fascia alta viste (249 creatori), 108 raddoppiate (68 creatori). Creatore trovato: tabella 126, richiesta esterna 0, sconosciuto 0.
+Memoria: 708275 lanci noti, 109808 creatori; 368 Coin in fascia alta viste (249 creatori), 108 raddoppiate (68 creatori). Creatore trovato: tabella 179, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,20 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+18:08:15 ORACLE   360 raccolti, 270 analizzati, 2 BUY, 266 veto
+18:07:53 ORACLE   360 raccolti, 276 analizzati, 2 BUY, 272 veto
+18:07:31 ORACLE   360 raccolti, 264 analizzati, 2 BUY, 260 veto
+18:07:08 ORACLE   360 raccolti, 269 analizzati, 2 BUY, 265 veto
+18:06:46 ORACLE   360 raccolti, 280 analizzati, 2 BUY, 276 veto
+18:06:24 ORACLE   360 raccolti, 270 analizzati, 2 BUY, 266 veto
+18:06:02 ORACLE   360 raccolti, 272 analizzati, 1 BUY, 269 veto
+18:05:40 ORACLE   360 raccolti, 257 analizzati, 1 BUY, 254 veto
+18:05:18 ORACLE   360 raccolti, 249 analizzati, 1 BUY, 246 veto
+18:04:56 ORACLE   360 raccolti, 275 analizzati, 2 BUY, 271 veto
+18:04:34 ORACLE   360 raccolti, 273 analizzati, 2 BUY, 269 veto
+18:04:12 ORACLE   360 raccolti, 266 analizzati, 2 BUY, 262 veto
+18:03:50 ORACLE   360 raccolti, 262 analizzati, 2 BUY, 258 veto
+18:03:28 ORACLE   360 raccolti, 256 analizzati, 2 BUY, 252 veto
 18:03:05 ORACLE   360 raccolti, 246 analizzati, 2 BUY, 242 veto
 18:02:43 ORACLE   360 raccolti, 249 analizzati, 2 BUY, 245 veto
 18:02:21 ORACLE   360 raccolti, 246 analizzati, 2 BUY, 242 veto
@@ -133,20 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 17:54:34 ORACLE   271 raccolti, 179 analizzati, 3 BUY, 175 veto
 17:54:12 ORACLE   263 raccolti, 178 analizzati, 4 BUY, 173 veto
 17:54:10 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)
-17:53:50 ORACLE   223 raccolti, 149 analizzati, 3 BUY, 145 veto
-17:53:27 ORACLE   203 raccolti, 120 analizzati, 4 BUY, 115 veto
-17:53:06 ORACLE   201 raccolti, 120 analizzati, 4 BUY, 115 veto
-17:53:03 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
-17:53:02 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-17:53:02 KAISER   run #1174 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off
-17:53:02 CREATORI memoria: 707558 lanci, 109725 creatori, 368 Coin in fascia alta
-17:52:40 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
-17:52:40 ORACLE   360 raccolti, 272 analizzati, 2 BUY, 268 veto
-17:52:35 SCOUT    DexScreener errore: This operation was aborted
-17:51:59 ORACLE   360 raccolti, 276 analizzati, 3 BUY, 271 veto
-17:51:37 ORACLE   360 raccolti, 278 analizzati, 3 BUY, 273 veto
-17:51:22 ORACLE   360 raccolti, 268 analizzati, 3 BUY, 263 veto
-17:50:53 ORACLE   360 raccolti, 269 analizzati, 3 BUY, 264 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
