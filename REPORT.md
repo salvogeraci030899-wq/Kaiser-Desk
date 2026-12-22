@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-22 22:15 UTC · in esecuzione da 30.0 giorni · 1179 run
+Aggiornato: 2026-12-22 22:20 UTC · in esecuzione da 30.0 giorni · 1179 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 706366 lanci noti, 110259 creatori; 370 Coin in fascia alta viste (250 creatori), 109 raddoppiate (68 creatori). Creatore trovato: tabella 58, richiesta esterna 0, sconosciuto 0.
+Memoria: 706499 lanci noti, 110278 creatori; 370 Coin in fascia alta viste (250 creatori), 109 raddoppiate (68 creatori). Creatore trovato: tabella 86, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,20 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+22:20:17 ORACLE   360 raccolti, 225 analizzati, 0 BUY, 223 veto
+22:19:54 ORACLE   360 raccolti, 229 analizzati, 0 BUY, 227 veto
+22:19:33 ORACLE   360 raccolti, 222 analizzati, 0 BUY, 220 veto
+22:19:11 ORACLE   360 raccolti, 220 analizzati, 0 BUY, 218 veto
+22:18:49 ORACLE   360 raccolti, 229 analizzati, 0 BUY, 227 veto
+22:18:26 ORACLE   360 raccolti, 227 analizzati, 0 BUY, 225 veto
+22:18:05 ORACLE   360 raccolti, 221 analizzati, 0 BUY, 219 veto
+22:17:42 ORACLE   360 raccolti, 239 analizzati, 0 BUY, 237 veto
+22:17:20 ORACLE   360 raccolti, 234 analizzati, 0 BUY, 232 veto
+22:16:58 ORACLE   360 raccolti, 236 analizzati, 0 BUY, 234 veto
+22:16:36 ORACLE   360 raccolti, 250 analizzati, 0 BUY, 248 veto
+22:16:14 ORACLE   360 raccolti, 243 analizzati, 0 BUY, 241 veto
+22:15:49 ORACLE   360 raccolti, 232 analizzati, 0 BUY, 230 veto
+22:15:27 ORACLE   360 raccolti, 244 analizzati, 0 BUY, 242 veto
 22:15:05 ORACLE   360 raccolti, 241 analizzati, 0 BUY, 239 veto
 22:14:42 ORACLE   360 raccolti, 229 analizzati, 0 BUY, 227 veto
 22:14:20 ORACLE   360 raccolti, 239 analizzati, 0 BUY, 237 veto
@@ -133,20 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 22:06:36 ORACLE   263 raccolti, 170 analizzati, 0 BUY, 168 veto
 22:06:14 ORACLE   250 raccolti, 160 analizzati, 0 BUY, 158 veto
 22:05:53 ORACLE   247 raccolti, 160 analizzati, 0 BUY, 158 veto
-22:05:31 ORACLE   217 raccolti, 139 analizzati, 0 BUY, 137 veto
-22:05:10 ORACLE   205 raccolti, 122 analizzati, 0 BUY, 120 veto
-22:04:49 ORACLE   203 raccolti, 122 analizzati, 0 BUY, 120 veto
-22:04:47 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
-22:04:46 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-22:04:46 KAISER   run #1179 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off
-22:04:46 CREATORI memoria: 706072 lanci, 110223 creatori, 370 Coin in fascia alta
-22:04:23 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
-22:04:05 ORACLE   360 raccolti, 217 analizzati, 0 BUY, 215 veto
-22:03:44 ORACLE   360 raccolti, 244 analizzati, 0 BUY, 242 veto
-22:03:23 ORACLE   360 raccolti, 236 analizzati, 0 BUY, 234 veto
-22:03:01 ORACLE   360 raccolti, 225 analizzati, 0 BUY, 223 veto
-22:02:40 ORACLE   360 raccolti, 241 analizzati, 0 BUY, 239 veto
-22:02:18 ORACLE   360 raccolti, 234 analizzati, 0 BUY, 232 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
