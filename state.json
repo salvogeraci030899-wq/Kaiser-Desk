@@ -952,41 +952,6 @@
  ],
  "signals": [
   {
-   "t": 1797966564706,
-   "mint": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
-   "sym": "CLANKER",
-   "score": 82,
-   "priceNative": 0.00001533
-  },
-  {
-   "t": 1797966564706,
-   "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-   "sym": "BANTHROPIC",
-   "score": 76,
-   "priceNative": 0.0000155
-  },
-  {
-   "t": 1797966564706,
-   "mint": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
-   "sym": "SWEENY",
-   "score": 72,
-   "priceNative": 0.00001166
-  },
-  {
-   "t": 1797966564706,
-   "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
-   "sym": "Grinch",
-   "score": 63,
-   "priceNative": 0.00001539
-  },
-  {
-   "t": 1797966587839,
-   "mint": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
-   "sym": "CLANKER",
-   "score": 82,
-   "priceNative": 0.00001533
-  },
-  {
    "t": 1797966587839,
    "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
    "sym": "BANTHROPIC",
@@ -7950,6 +7915,41 @@
    "sym": "ADA",
    "score": 83,
    "priceNative": 0.000008819
+  },
+  {
+   "t": 1797991864358,
+   "mint": "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump",
+   "sym": "ADA",
+   "score": 91,
+   "priceNative": 0.00000879
+  },
+  {
+   "t": 1797991886366,
+   "mint": "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump",
+   "sym": "ADA",
+   "score": 91,
+   "priceNative": 0.00000879
+  },
+  {
+   "t": 1797991908387,
+   "mint": "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump",
+   "sym": "ADA",
+   "score": 91,
+   "priceNative": 0.000009017
+  },
+  {
+   "t": 1797991930368,
+   "mint": "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump",
+   "sym": "ADA",
+   "score": 91,
+   "priceNative": 0.000009017
+  },
+  {
+   "t": 1797991953445,
+   "mint": "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump",
+   "sym": "ADA",
+   "score": 91,
+   "priceNative": 0.000009009
   }
  ],
  "alerts": [
@@ -9351,6 +9351,21 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "02:12:33 ORACLE   360 raccolti, 268 analizzati, 1 BUY, 266 veto",
+  "02:12:10 ORACLE   360 raccolti, 279 analizzati, 1 BUY, 277 veto",
+  "02:11:48 ORACLE   360 raccolti, 283 analizzati, 1 BUY, 281 veto",
+  "02:11:26 ORACLE   360 raccolti, 284 analizzati, 1 BUY, 282 veto",
+  "02:11:04 ORACLE   360 raccolti, 294 analizzati, 1 BUY, 292 veto",
+  "02:10:41 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 281 veto",
+  "02:10:20 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 266 veto",
+  "02:09:58 ORACLE   360 raccolti, 291 analizzati, 0 BUY, 290 veto",
+  "02:09:36 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 271 veto",
+  "02:09:14 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 273 veto",
+  "02:08:53 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 281 veto",
+  "02:08:31 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 273 veto",
+  "02:08:10 ORACLE   360 raccolti, 254 analizzati, 0 BUY, 253 veto",
+  "02:08:08 SCOUT    gecko top: HTTP 429 (riuso l'ultimo elenco)",
+  "02:07:48 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 273 veto",
   "02:07:26 ORACLE   360 raccolti, 255 analizzati, 0 BUY, 254 veto",
   "02:07:04 ORACLE   360 raccolti, 258 analizzati, 0 BUY, 257 veto",
   "02:06:42 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 266 veto",
@@ -9635,22 +9650,7 @@
   "00:30:58 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 271 veto",
   "00:30:56 SCOUT    gecko nuovi: fetch failed (riuso l'ultimo elenco)",
   "00:30:36 ORACLE   360 raccolti, 282 analizzati, 1 BUY, 280 veto",
-  "00:30:33 SCOUT    prezzo SOL non disponibile: fetch failed",
-  "00:30:12 ORACLE   360 raccolti, 273 analizzati, 1 BUY, 271 veto",
-  "00:29:50 ORACLE   360 raccolti, 281 analizzati, 1 BUY, 279 veto",
-  "00:29:28 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 284 veto",
-  "00:29:07 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 282 veto",
-  "00:28:45 ORACLE   360 raccolti, 279 analizzati, 1 BUY, 277 veto",
-  "00:28:24 ORACLE   360 raccolti, 295 analizzati, 1 BUY, 293 veto",
-  "00:28:02 ORACLE   360 raccolti, 294 analizzati, 1 BUY, 292 veto",
-  "00:27:41 ORACLE   360 raccolti, 288 analizzati, 1 BUY, 286 veto",
-  "00:27:19 ORACLE   360 raccolti, 294 analizzati, 1 BUY, 292 veto",
-  "00:26:58 ORACLE   360 raccolti, 290 analizzati, 1 BUY, 288 veto",
-  "00:26:36 ORACLE   360 raccolti, 286 analizzati, 1 BUY, 284 veto",
-  "00:26:13 ORACLE   360 raccolti, 290 analizzati, 1 BUY, 288 veto",
-  "00:25:51 ORACLE   360 raccolti, 290 analizzati, 1 BUY, 288 veto",
-  "00:25:30 ORACLE   360 raccolti, 276 analizzati, 1 BUY, 274 veto",
-  "00:25:29 SCOUT    gecko nuovi: fetch failed (riuso l'ultimo elenco)"
+  "00:30:33 SCOUT    prezzo SOL non disponibile: fetch failed"
  ],
  "capital": 6,
  "resetId": "C-0120",
