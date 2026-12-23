@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-23 00:01 UTC · in esecuzione da 30.1 giorni · 1181 run
+Aggiornato: 2026-12-23 00:06 UTC · in esecuzione da 30.1 giorni · 1181 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-23 00:01 UTC · in esecuzione da 30.1 giorni · 1181 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.25) |
+| P&L realizzato | -0.0870 SOL (~$-5.24) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 706028 lanci noti, 110488 creatori; 371 Coin in fascia alta viste (251 creatori), 109 raddoppiate (68 creatori). Creatore trovato: tabella 7, richiesta esterna 0, sconosciuto 0.
+Memoria: 706263 lanci noti, 110533 creatori; 371 Coin in fascia alta viste (251 creatori), 109 raddoppiate (68 creatori). Creatore trovato: tabella 24, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -72,7 +72,7 @@ Richieste esterne per il creatore: nessuna ancora.
 | 1M-2M | 10 | 0 / 0 | 1 | -19.6% |
 | 2M+ | 0 | 0 / 0 | 0 | n/d |
 
-Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 12-20: 9 / 8; 12-21: 13 / 12; 12-22: 12 / 11; 12-23: 1 / 1.
+Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 12-20: 9 / 8; 12-21: 13 / 12; 12-22: 12 / 11; 12-23: 2 / 2.
 
 ## Uscite per motivo
 | Motivo | Trade | P&L SOL |
@@ -107,6 +107,26 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+00:05:59 ORACLE   360 raccolti, 263 analizzati, 1 BUY, 261 veto
+00:05:57 SCOUT    gecko nuovi: fetch failed (riuso l'ultimo elenco)
+00:05:37 ORACLE   360 raccolti, 259 analizzati, 1 BUY, 257 veto
+00:05:15 ORACLE   360 raccolti, 265 analizzati, 1 BUY, 263 veto
+00:04:54 ORACLE   360 raccolti, 256 analizzati, 1 BUY, 254 veto
+00:04:53 SCOUT    gecko trend: fetch failed (riuso l'ultimo elenco)
+00:04:53 SCOUT    prezzo SOL non disponibile: fetch failed
+00:04:32 ORACLE   360 raccolti, 262 analizzati, 1 BUY, 260 veto
+00:04:10 ORACLE   360 raccolti, 261 analizzati, 1 BUY, 260 veto
+00:04:09 SCOUT    prezzo SOL non disponibile: fetch failed
+00:03:49 ORACLE   360 raccolti, 266 analizzati, 1 BUY, 265 veto
+00:03:27 ORACLE   360 raccolti, 272 analizzati, 1 BUY, 271 veto
+00:03:05 ORACLE   360 raccolti, 258 analizzati, 1 BUY, 257 veto
+00:02:44 ORACLE   360 raccolti, 262 analizzati, 1 BUY, 261 veto
+00:02:43 SCOUT    gecko trend: fetch failed (riuso l'ultimo elenco)
+00:02:43 SCOUT    gecko nuovi: fetch failed (riuso l'ultimo elenco)
+00:02:22 ORACLE   360 raccolti, 261 analizzati, 1 BUY, 260 veto
+00:02:01 ORACLE   360 raccolti, 254 analizzati, 1 BUY, 253 veto
+00:01:39 ORACLE   360 raccolti, 249 analizzati, 0 BUY, 249 veto
+00:01:18 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 272 veto
 00:00:57 ORACLE   360 raccolti, 258 analizzati, 1 BUY, 257 veto
 00:00:35 ORACLE   360 raccolti, 254 analizzati, 1 BUY, 253 veto
 00:00:14 ORACLE   360 raccolti, 277 analizzati, 1 BUY, 276 veto
@@ -127,26 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 23:55:58 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 266 veto
 23:55:36 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 267 veto
 23:55:15 ORACLE   360 raccolti, 261 analizzati, 0 BUY, 261 veto
-23:54:54 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 266 veto
-23:54:53 SCOUT    profili: fetch failed
-23:54:33 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 271 veto
-23:54:32 SCOUT    profili: fetch failed
-23:54:11 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 265 veto
-23:54:10 SCOUT    gecko top: fetch failed (riuso l'ultimo elenco)
-23:53:50 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 268 veto
-23:53:49 SCOUT    profili: fetch failed
-23:53:29 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 268 veto
-23:53:28 SCOUT    profili: fetch failed
-23:53:07 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 265 veto
-23:53:06 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
-23:52:46 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 288 veto
-23:52:25 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 281 veto
-23:52:03 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 272 veto
-23:52:03 SCOUT    jup organic: fetch failed (riuso l'ultimo elenco)
-23:51:42 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 266 veto
-23:51:21 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 256 veto
-23:51:00 ORACLE   360 raccolti, 253 analizzati, 0 BUY, 253 veto
-23:50:38 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 262 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
