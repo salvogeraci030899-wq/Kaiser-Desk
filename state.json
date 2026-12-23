@@ -952,62 +952,6 @@
  ],
  "signals": [
   {
-   "t": 1797971353402,
-   "mint": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
-   "sym": "SWEENY",
-   "score": 86,
-   "priceNative": 0.000009914
-  },
-  {
-   "t": 1797971353402,
-   "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-   "sym": "BANTHROPIC",
-   "score": 76,
-   "priceNative": 0.00001192
-  },
-  {
-   "t": 1797971353402,
-   "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-   "sym": "SOLC",
-   "score": 64,
-   "priceNative": 0.00003137
-  },
-  {
-   "t": 1797971375503,
-   "mint": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
-   "sym": "SWEENY",
-   "score": 86,
-   "priceNative": 0.000009849
-  },
-  {
-   "t": 1797971375503,
-   "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-   "sym": "BANTHROPIC",
-   "score": 76,
-   "priceNative": 0.00001119
-  },
-  {
-   "t": 1797971397610,
-   "mint": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
-   "sym": "SWEENY",
-   "score": 86,
-   "priceNative": 0.00001003
-  },
-  {
-   "t": 1797971397610,
-   "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-   "sym": "BANTHROPIC",
-   "score": 76,
-   "priceNative": 0.00001141
-  },
-  {
-   "t": 1797971419728,
-   "mint": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
-   "sym": "SWEENY",
-   "score": 86,
-   "priceNative": 0.00001003
-  },
-  {
    "t": 1797971419728,
    "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
    "sym": "BANTHROPIC",
@@ -7950,6 +7894,62 @@
    "sym": "Qavvi",
    "score": 65,
    "priceNative": 0.00001024
+  },
+  {
+   "t": 1798031327677,
+   "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+   "sym": "Qavvi",
+   "score": 65,
+   "priceNative": 0.0000101
+  },
+  {
+   "t": 1798031349250,
+   "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+   "sym": "Qavvi",
+   "score": 65,
+   "priceNative": 0.0000101
+  },
+  {
+   "t": 1798031371447,
+   "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+   "sym": "Qavvi",
+   "score": 64,
+   "priceNative": 0.00001022
+  },
+  {
+   "t": 1798031393021,
+   "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+   "sym": "Qavvi",
+   "score": 64,
+   "priceNative": 0.00001022
+  },
+  {
+   "t": 1798031414548,
+   "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+   "sym": "Qavvi",
+   "score": 64,
+   "priceNative": 0.00001044
+  },
+  {
+   "t": 1798031436146,
+   "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+   "sym": "Qavvi",
+   "score": 64,
+   "priceNative": 0.00001044
+  },
+  {
+   "t": 1798031457672,
+   "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+   "sym": "Qavvi",
+   "score": 64,
+   "priceNative": 0.00001058
+  },
+  {
+   "t": 1798031479185,
+   "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+   "sym": "Qavvi",
+   "score": 64,
+   "priceNative": 0.00001058
   }
  ],
  "alerts": [
@@ -9339,7 +9339,8 @@
    "why": [],
    "last": -1.3,
    "min": -5.4,
-   "p5": 6.9
+   "p5": 6.9,
+   "p15": -1.3
   }
  ],
  "grokLog": [],
@@ -9351,6 +9352,18 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "13:11:30 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL",
+  "13:11:19 ORACLE   360 raccolti, 279 analizzati, 1 BUY, 277 veto",
+  "13:10:57 ORACLE   360 raccolti, 277 analizzati, 1 BUY, 275 veto",
+  "13:10:36 ORACLE   360 raccolti, 267 analizzati, 1 BUY, 265 veto",
+  "13:10:14 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 269 veto",
+  "13:09:53 ORACLE   360 raccolti, 274 analizzati, 1 BUY, 272 veto",
+  "13:09:31 ORACLE   360 raccolti, 270 analizzati, 1 BUY, 268 veto",
+  "13:09:09 ORACLE   360 raccolti, 276 analizzati, 1 BUY, 274 veto",
+  "13:08:47 ORACLE   360 raccolti, 276 analizzati, 1 BUY, 274 veto",
+  "13:08:25 ORACLE   360 raccolti, 259 analizzati, 0 BUY, 257 veto",
+  "13:08:04 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 260 veto",
+  "13:07:42 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 262 veto",
   "13:07:21 ORACLE   360 raccolti, 260 analizzati, 0 BUY, 258 veto",
   "13:06:58 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 267 veto",
   "13:06:37 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 270 veto",
@@ -9638,19 +9651,7 @@
   "11:31:07 ORACLE   204 raccolti, 154 analizzati, 0 BUY, 154 veto",
   "11:31:06 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper",
   "11:31:06 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com",
-  "11:31:06 KAISER   run #1195 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off",
-  "11:31:06 CREATORI memoria: 708229 lanci, 110893 creatori, 373 Coin in fascia alta",
-  "11:30:42 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL",
-  "11:30:42 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 295 veto",
-  "11:30:20 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 282 veto",
-  "11:29:59 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 282 veto",
-  "11:29:36 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 295 veto",
-  "11:29:15 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 286 veto",
-  "11:28:53 ORACLE   360 raccolti, 299 analizzati, 0 BUY, 299 veto",
-  "11:28:32 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 295 veto",
-  "11:28:10 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 281 veto",
-  "11:27:49 ORACLE   360 raccolti, 298 analizzati, 0 BUY, 298 veto",
-  "11:27:27 ORACLE   360 raccolti, 293 analizzati, 0 BUY, 293 veto"
+  "11:31:06 KAISER   run #1195 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off"
  ],
  "capital": 6,
  "resetId": "C-0120",
