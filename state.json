@@ -7954,27 +7954,6 @@
  ],
  "alerts": [
   {
-   "id": "atq31ie",
-   "band": "500K-1M",
-   "cr": "H2ZjeK4s2F2nsNLzHrMSQqD8CLbXNV4JBzdkp8WEim5T",
-   "cline": "creatore: 1 Coin in fascia alta, 0 raddoppiate",
-   "t": 1797331046254,
-   "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
-   "sym": "CLANKER",
-   "name": "Clanker Terminal",
-   "score": 72,
-   "pair": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
-   "priceNative": 0.000009621,
-   "mc": 534104,
-   "liq": 51118.28,
-   "ageMin": 1070.8,
-   "why": [],
-   "last": -5.9,
-   "min": -10.3,
-   "p5": 0.7,
-   "p15": -5.9
-  },
-  {
    "id": "atq3cjn",
    "band": "500K-1M",
    "cr": "6LRQMYoFXfqvS2Cg9dzNJSjSMduqtJQhAEF7uZgPyApZ",
@@ -9336,9 +9315,30 @@
    "why": [
     "pressione in acquisto"
    ],
-   "last": -1.7,
-   "min": -3.9,
+   "last": -3.9,
+   "min": -6.5,
    "p5": -3.3
+  },
+  {
+   "id": "atqhe2l",
+   "band": "500K-1M",
+   "cr": "A61FtcJzxPDx1RFrDuZkAFVKQvz75r9NdUHVQ9gfz1Cp",
+   "cline": "creatore: 1 Coin in fascia alta, 0 raddoppiate; 3 token lanciati, 0 arrivati in alto",
+   "t": 1798000509228,
+   "mint": "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
+   "sym": "SOLG",
+   "name": "Solana Genesis",
+   "score": 57,
+   "pair": "4PCQ1ohpdBUzkzeKK1DbcbgFoo2nbVRpG5QpCrd3LEa2",
+   "priceNative": 0.000009065,
+   "mc": 531674,
+   "liq": 51256.28,
+   "ageMin": 155.6,
+   "why": [
+    "turnover 7.1x/h"
+   ],
+   "last": -0.2,
+   "min": -3
   }
  ],
  "grokLog": [],
@@ -9350,6 +9350,20 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "04:37:47 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 277 veto",
+  "04:37:24 ORACLE   360 raccolti, 297 analizzati, 0 BUY, 295 veto",
+  "04:37:02 ORACLE   360 raccolti, 304 analizzati, 0 BUY, 302 veto",
+  "04:36:40 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 293 veto",
+  "04:36:17 ORACLE   360 raccolti, 305 analizzati, 0 BUY, 303 veto",
+  "04:35:54 ORACLE   360 raccolti, 299 analizzati, 0 BUY, 297 veto",
+  "04:35:31 ORACLE   360 raccolti, 300 analizzati, 0 BUY, 298 veto",
+  "04:35:09 QUARTER  SEGNALE $SOLG score 57 (semi-automatico)",
+  "04:35:09 ORACLE   360 raccolti, 307 analizzati, 0 BUY, 305 veto",
+  "04:34:46 ORACLE   360 raccolti, 304 analizzati, 0 BUY, 303 veto",
+  "04:34:24 ORACLE   360 raccolti, 293 analizzati, 0 BUY, 292 veto",
+  "04:34:01 ORACLE   360 raccolti, 302 analizzati, 0 BUY, 301 veto",
+  "04:33:39 ORACLE   360 raccolti, 300 analizzati, 0 BUY, 299 veto",
+  "04:33:17 ORACLE   360 raccolti, 300 analizzati, 0 BUY, 299 veto",
   "04:32:55 ORACLE   360 raccolti, 302 analizzati, 0 BUY, 301 veto",
   "04:32:32 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 291 veto",
   "04:32:10 ORACLE   360 raccolti, 297 analizzati, 0 BUY, 296 veto",
@@ -9635,21 +9649,7 @@
   "02:53:59 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 284 veto",
   "02:53:37 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 276 veto",
   "02:53:16 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 284 veto",
-  "02:52:54 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 283 veto",
-  "02:52:33 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 269 veto",
-  "02:52:10 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 274 veto",
-  "02:51:49 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 278 veto",
-  "02:51:27 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 281 veto",
-  "02:51:06 ORACLE   360 raccolti, 293 analizzati, 1 BUY, 291 veto",
-  "02:50:44 ORACLE   360 raccolti, 288 analizzati, 1 BUY, 286 veto",
-  "02:50:22 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 277 veto",
-  "02:50:01 ORACLE   360 raccolti, 291 analizzati, 0 BUY, 289 veto",
-  "02:49:39 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 280 veto",
-  "02:49:17 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 275 veto",
-  "02:48:56 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 286 veto",
-  "02:48:34 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 286 veto",
-  "02:48:13 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 271 veto",
-  "02:47:51 ORACLE   360 raccolti, 291 analizzati, 0 BUY, 289 veto"
+  "02:52:54 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 283 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -22148,17 +22148,19 @@
    ]
   },
   "2026-12-23": {
-   "c": 3,
-   "nv": 3,
+   "c": 4,
+   "nv": 4,
    "m": [
     "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump",
     "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-    "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler"
+    "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
+    "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump"
    ],
    "q": [
     "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump",
     "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-    "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler"
+    "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
+    "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump"
    ]
   }
  },
