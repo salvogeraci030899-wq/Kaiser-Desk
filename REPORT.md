@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-24 02:13 UTC · in esecuzione da 31.2 giorni · 1212 run
+Aggiornato: 2026-12-24 02:18 UTC · in esecuzione da 31.2 giorni · 1212 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-24 02:13 UTC · in esecuzione da 31.2 giorni · 1212 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.15) |
+| P&L realizzato | -0.0870 SOL (~$-5.14) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 721544 lanci noti, 112494 creatori; 375 Coin in fascia alta viste (255 creatori), 109 raddoppiate (68 creatori). Creatore trovato: tabella 44, richiesta esterna 0, sconosciuto 0.
+Memoria: 721783 lanci noti, 112511 creatori; 375 Coin in fascia alta viste (255 creatori), 109 raddoppiate (68 creatori). Creatore trovato: tabella 59, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+02:18:22 ORACLE   360 raccolti, 237 analizzati, 0 BUY, 236 veto
+02:18:01 ORACLE   360 raccolti, 239 analizzati, 0 BUY, 238 veto
+02:17:40 ORACLE   360 raccolti, 250 analizzati, 0 BUY, 249 veto
+02:17:19 ORACLE   360 raccolti, 245 analizzati, 0 BUY, 244 veto
+02:16:58 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 272 veto
+02:16:37 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 273 veto
+02:16:16 ORACLE   360 raccolti, 258 analizzati, 0 BUY, 257 veto
+02:15:54 ORACLE   360 raccolti, 253 analizzati, 0 BUY, 252 veto
+02:15:33 ORACLE   360 raccolti, 248 analizzati, 0 BUY, 247 veto
+02:15:12 ORACLE   360 raccolti, 245 analizzati, 0 BUY, 244 veto
+02:14:51 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 255 veto
+02:14:30 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 266 veto
+02:14:09 ORACLE   360 raccolti, 249 analizzati, 0 BUY, 248 veto
+02:13:48 ORACLE   360 raccolti, 263 analizzati, 0 BUY, 262 veto
+02:13:27 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 255 veto
 02:13:06 ORACLE   360 raccolti, 260 analizzati, 0 BUY, 259 veto
 02:12:45 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 271 veto
 02:12:24 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 264 veto
@@ -132,21 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 02:05:22 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 270 veto
 02:05:01 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 255 veto
 02:04:40 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 271 veto
-02:04:19 ORACLE   360 raccolti, 263 analizzati, 0 BUY, 262 veto
-02:03:58 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 263 veto
-02:03:36 ORACLE   360 raccolti, 260 analizzati, 0 BUY, 259 veto
-02:03:15 ORACLE   360 raccolti, 258 analizzati, 0 BUY, 257 veto
-02:02:54 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 268 veto
-02:02:33 ORACLE   360 raccolti, 242 analizzati, 0 BUY, 241 veto
-02:02:12 ORACLE   360 raccolti, 238 analizzati, 0 BUY, 237 veto
-02:01:51 ORACLE   360 raccolti, 243 analizzati, 0 BUY, 242 veto
-02:01:30 ORACLE   360 raccolti, 253 analizzati, 0 BUY, 252 veto
-02:01:08 ORACLE   360 raccolti, 250 analizzati, 0 BUY, 249 veto
-02:00:47 ORACLE   360 raccolti, 248 analizzati, 0 BUY, 247 veto
-02:00:26 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 255 veto
-02:00:04 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 271 veto
-01:59:43 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 270 veto
-01:59:23 ORACLE   360 raccolti, 263 analizzati, 0 BUY, 263 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
