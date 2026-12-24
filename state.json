@@ -952,20 +952,6 @@
  ],
  "signals": [
   {
-   "t": 1798130893417,
-   "mint": "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump",
-   "sym": "KEKIUS",
-   "score": 71,
-   "priceNative": 0.00001802
-  },
-  {
-   "t": 1798130915089,
-   "mint": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
-   "sym": "QSOLC",
-   "score": 86,
-   "priceNative": 0.00001173
-  },
-  {
    "t": 1798130915089,
    "mint": "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump",
    "sym": "KEKIUS",
@@ -7950,30 +7936,23 @@
    "sym": "QSOLC",
    "score": 79,
    "priceNative": 0.000008322
+  },
+  {
+   "t": 1798148113699,
+   "mint": "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump",
+   "sym": "SI",
+   "score": 81,
+   "priceNative": 0.000009684
+  },
+  {
+   "t": 1798148136275,
+   "mint": "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump",
+   "sym": "SI",
+   "score": 81,
+   "priceNative": 0.000009684
   }
  ],
  "alerts": [
-  {
-   "id": "atq50kx",
-   "band": "500K-1M",
-   "cr": "7GRvUqftG9ScccKJ1niZtxBvc8AqFyKNbzb4YtZa6ZSJ",
-   "cline": "creatore: 1 Coin in fascia alta, 0 raddoppiate",
-   "t": 1797423153461,
-   "mint": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
-   "sym": "ODALL",
-   "name": "Odall markets",
-   "score": 56,
-   "pair": "8MDKZJHMRtPwA5u1WfSkKpfquw7gVoZW4CWYECdZQeNb",
-   "priceNative": 0.00001246,
-   "mc": 688141,
-   "liq": 53550.41,
-   "ageMin": 906.4,
-   "why": [],
-   "last": 40.7,
-   "min": 0,
-   "p5": 12.6,
-   "p15": 40.7
-  },
   {
    "id": "atq5f37",
    "band": "500K-1M",
@@ -9342,6 +9321,28 @@
    "min": -1,
    "p5": 9.9,
    "p15": 11.5
+  },
+  {
+   "id": "atqkjyp",
+   "band": "500K-1M",
+   "cr": "CznPgJz4AzXm64D3seXvHUHymkFZzK4HkDhNivfbUMRV",
+   "cline": "creatore: 7 Coin in fascia alta, 4 raddoppiate; 48 token lanciati, 0 arrivati in alto",
+   "t": 1798148113699,
+   "mint": "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump",
+   "sym": "SI",
+   "name": "Santa Inu",
+   "score": 81,
+   "pair": "7AV1VaBuvP2p6KK9xgb2Me9NMcoveP9ZUPMUNaNmaZ5q",
+   "priceNative": 0.000009684,
+   "mc": 583304,
+   "liq": 50293,
+   "ageMin": 26.4,
+   "why": [
+    "turnover 9.4x/h",
+    "pressione in acquisto"
+   ],
+   "last": -11.3,
+   "min": -11.3
   }
  ],
  "grokLog": [],
@@ -9353,6 +9354,21 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "21:37:47 ORACLE   360 raccolti, 246 analizzati, 0 BUY, 246 veto",
+  "21:37:25 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 273 veto",
+  "21:37:03 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 273 veto",
+  "21:36:42 ORACLE   360 raccolti, 248 analizzati, 0 BUY, 248 veto",
+  "21:36:19 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 272 veto",
+  "21:35:58 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 270 veto",
+  "21:35:36 ORACLE   360 raccolti, 230 analizzati, 1 BUY, 229 veto",
+  "21:35:13 QUARTER  SEGNALE $SI score 81 (semi-automatico)",
+  "21:35:13 ORACLE   360 raccolti, 261 analizzati, 1 BUY, 260 veto",
+  "21:34:51 ORACLE   360 raccolti, 297 analizzati, 0 BUY, 297 veto",
+  "21:34:29 ORACLE   360 raccolti, 254 analizzati, 0 BUY, 254 veto",
+  "21:34:06 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 275 veto",
+  "21:33:45 ORACLE   360 raccolti, 261 analizzati, 0 BUY, 261 veto",
+  "21:33:23 ORACLE   360 raccolti, 238 analizzati, 0 BUY, 238 veto",
+  "21:33:01 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 265 veto",
   "21:32:39 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 281 veto",
   "21:32:17 ORACLE   360 raccolti, 253 analizzati, 0 BUY, 253 veto",
   "21:32:15 SCOUT    gecko top: HTTP 429 (riuso l'ultimo elenco)",
@@ -9637,22 +9653,7 @@
   "19:58:08 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)",
   "19:57:48 ORACLE   360 raccolti, 254 analizzati, 1 BUY, 253 veto",
   "19:57:26 ORACLE   360 raccolti, 265 analizzati, 1 BUY, 264 veto",
-  "19:57:05 ORACLE   360 raccolti, 268 analizzati, 1 BUY, 267 veto",
-  "19:56:44 ORACLE   360 raccolti, 265 analizzati, 1 BUY, 264 veto",
-  "19:56:22 ORACLE   360 raccolti, 276 analizzati, 0 BUY, 276 veto",
-  "19:56:01 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 270 veto",
-  "19:55:40 ORACLE   360 raccolti, 243 analizzati, 1 BUY, 242 veto",
-  "19:55:19 ORACLE   360 raccolti, 261 analizzati, 1 BUY, 260 veto",
-  "19:54:58 ORACLE   360 raccolti, 250 analizzati, 1 BUY, 249 veto",
-  "19:54:37 ORACLE   360 raccolti, 279 analizzati, 1 BUY, 278 veto",
-  "19:54:16 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 270 veto",
-  "19:53:55 ORACLE   360 raccolti, 263 analizzati, 1 BUY, 262 veto",
-  "19:53:33 ORACLE   360 raccolti, 271 analizzati, 1 BUY, 270 veto",
-  "19:53:12 ORACLE   360 raccolti, 260 analizzati, 1 BUY, 259 veto",
-  "19:52:51 ORACLE   360 raccolti, 228 analizzati, 1 BUY, 227 veto",
-  "19:52:29 ORACLE   360 raccolti, 226 analizzati, 1 BUY, 225 veto",
-  "19:52:08 ORACLE   360 raccolti, 262 analizzati, 1 BUY, 261 veto",
-  "19:51:47 ORACLE   360 raccolti, 235 analizzati, 1 BUY, 234 veto"
+  "19:57:05 ORACLE   360 raccolti, 268 analizzati, 1 BUY, 267 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -22150,8 +22151,8 @@
    ]
   },
   "2026-12-24": {
-   "c": 8,
-   "nv": 7,
+   "c": 9,
+   "nv": 8,
    "m": [
     "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
     "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump",
@@ -22160,7 +22161,8 @@
     "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
     "HTSiPA9cN8WfSPeugwfR5fBnV1ZYZGk7ZgntSuphPLrH",
     "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump",
-    "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump"
+    "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump",
+    "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump"
    ],
    "q": [
     "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
@@ -22169,7 +22171,8 @@
     "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump",
     "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
     "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump",
-    "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump"
+    "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump",
+    "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump"
    ]
   }
  },
