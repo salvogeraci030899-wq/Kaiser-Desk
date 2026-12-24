@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-24 12:02 UTC · in esecuzione da 31.6 giorni · 1224 run
+Aggiornato: 2026-12-24 12:08 UTC · in esecuzione da 31.6 giorni · 1224 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 739044 lanci noti, 112801 creatori; 380 Coin in fascia alta viste (256 creatori), 111 raddoppiate (68 creatori). Creatore trovato: tabella 58, richiesta esterna 0, sconosciuto 0.
+Memoria: 739506 lanci noti, 112821 creatori; 380 Coin in fascia alta viste (256 creatori), 111 raddoppiate (68 creatori). Creatore trovato: tabella 86, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,24 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+12:08:07 ORACLE   360 raccolti, 197 analizzati, 1 BUY, 195 veto
+12:07:44 ORACLE   360 raccolti, 201 analizzati, 1 BUY, 199 veto
+12:07:21 ORACLE   360 raccolti, 194 analizzati, 1 BUY, 192 veto
+12:07:00 ORACLE   360 raccolti, 182 analizzati, 1 BUY, 180 veto
+12:06:38 ORACLE   360 raccolti, 184 analizzati, 1 BUY, 182 veto
+12:06:15 ORACLE   360 raccolti, 174 analizzati, 1 BUY, 172 veto
+12:05:54 ORACLE   360 raccolti, 182 analizzati, 1 BUY, 180 veto
+12:05:32 ORACLE   360 raccolti, 185 analizzati, 2 BUY, 183 veto
+12:05:10 ORACLE   360 raccolti, 170 analizzati, 2 BUY, 168 veto
+12:04:48 ORACLE   360 raccolti, 168 analizzati, 2 BUY, 166 veto
+12:04:46 SCOUT    gecko top: HTTP 429 (riuso l'ultimo elenco)
+12:04:46 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
+12:04:46 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)
+12:04:46 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
+12:04:26 ORACLE   360 raccolti, 184 analizzati, 2 BUY, 182 veto
+12:04:04 ORACLE   360 raccolti, 177 analizzati, 2 BUY, 175 veto
+12:03:42 ORACLE   360 raccolti, 162 analizzati, 2 BUY, 160 veto
+12:03:20 ORACLE   360 raccolti, 190 analizzati, 2 BUY, 188 veto
 12:02:58 ORACLE   360 raccolti, 190 analizzati, 2 BUY, 188 veto
 12:02:36 ORACLE   360 raccolti, 171 analizzati, 2 BUY, 169 veto
 12:02:14 ORACLE   360 raccolti, 157 analizzati, 2 BUY, 155 veto
@@ -129,24 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 11:55:59 ORACLE   360 raccolti, 158 analizzati, 1 BUY, 156 veto
 11:55:38 ORACLE   360 raccolti, 163 analizzati, 1 BUY, 161 veto
 11:55:16 ORACLE   360 raccolti, 181 analizzati, 1 BUY, 179 veto
-11:54:54 ORACLE   360 raccolti, 169 analizzati, 1 BUY, 167 veto
-11:54:32 ORACLE   360 raccolti, 183 analizzati, 2 BUY, 181 veto
-11:54:10 ORACLE   345 raccolti, 187 analizzati, 2 BUY, 185 veto
-11:53:48 ORACLE   329 raccolti, 174 analizzati, 2 BUY, 172 veto
-11:53:26 ORACLE   244 raccolti, 128 analizzati, 2 BUY, 126 veto
-11:53:04 ORACLE   208 raccolti, 121 analizzati, 2 BUY, 119 veto
-11:52:43 ORACLE   197 raccolti, 121 analizzati, 2 BUY, 119 veto
-11:52:41 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
-11:52:41 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-11:52:41 KAISER   run #1224 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off
-11:52:41 CREATORI memoria: 738110 lanci, 112769 creatori, 380 Coin in fascia alta
-11:51:59 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
-11:51:51 ORACLE   360 raccolti, 180 analizzati, 2 BUY, 178 veto
-11:51:28 ORACLE   360 raccolti, 181 analizzati, 2 BUY, 179 veto
-11:51:06 ORACLE   360 raccolti, 180 analizzati, 2 BUY, 178 veto
-11:50:44 ORACLE   360 raccolti, 184 analizzati, 1 BUY, 182 veto
-11:50:21 ORACLE   360 raccolti, 187 analizzati, 1 BUY, 185 veto
-11:49:59 ORACLE   360 raccolti, 182 analizzati, 1 BUY, 180 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
