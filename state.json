@@ -952,27 +952,6 @@
  ],
  "signals": [
   {
-   "t": 1798171230350,
-   "mint": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
-   "sym": "SANTAKEK",
-   "score": 70,
-   "priceNative": 0.000008935
-  },
-  {
-   "t": 1798171252015,
-   "mint": "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump",
-   "sym": "JESUS",
-   "score": 90,
-   "priceNative": 0.000009762
-  },
-  {
-   "t": 1798171252015,
-   "mint": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
-   "sym": "SANTAKEK",
-   "score": 70,
-   "priceNative": 0.000009081
-  },
-  {
    "t": 1798171273406,
    "mint": "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump",
    "sym": "JESUS",
@@ -7950,6 +7929,27 @@
    "sym": "wobbles",
    "score": 83,
    "priceNative": 0.000009802
+  },
+  {
+   "t": 1798231608757,
+   "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
+   "sym": "SANT",
+   "score": 73,
+   "priceNative": 0.000008436
+  },
+  {
+   "t": 1798231631137,
+   "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
+   "sym": "SANT",
+   "score": 73,
+   "priceNative": 0.000008436
+  },
+  {
+   "t": 1798231653498,
+   "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
+   "sym": "SANT",
+   "score": 76,
+   "priceNative": 0.000008443
   }
  ],
  "alerts": [
@@ -9338,8 +9338,9 @@
     "turnover 4.4x/h",
     "pressione in acquisto"
    ],
-   "last": -45.3,
-   "min": -58.8
+   "last": -49.9,
+   "min": -58.8,
+   "p5": -45.5
   }
  ],
  "grokLog": [],
@@ -9351,6 +9352,20 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "20:47:33 ORACLE   360 raccolti, 282 analizzati, 1 BUY, 280 veto",
+  "20:47:11 ORACLE   360 raccolti, 287 analizzati, 1 BUY, 285 veto",
+  "20:46:48 ORACLE   360 raccolti, 277 analizzati, 1 BUY, 275 veto",
+  "20:46:26 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 282 veto",
+  "20:46:04 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 281 veto",
+  "20:45:42 ORACLE   360 raccolti, 285 analizzati, 0 BUY, 284 veto",
+  "20:45:20 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 281 veto",
+  "20:44:59 ORACLE   360 raccolti, 242 analizzati, 0 BUY, 241 veto",
+  "20:44:37 ORACLE   360 raccolti, 247 analizzati, 0 BUY, 246 veto",
+  "20:44:15 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 278 veto",
+  "20:43:53 ORACLE   360 raccolti, 275 analizzati, 0 BUY, 274 veto",
+  "20:43:31 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 276 veto",
+  "20:43:10 ORACLE   360 raccolti, 261 analizzati, 0 BUY, 260 veto",
+  "20:42:48 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 267 veto",
   "20:42:26 ORACLE   360 raccolti, 287 analizzati, 0 BUY, 286 veto",
   "20:42:03 ORACLE   360 raccolti, 235 analizzati, 0 BUY, 234 veto",
   "20:41:42 ORACLE   360 raccolti, 226 analizzati, 0 BUY, 225 veto",
@@ -9636,21 +9651,7 @@
   "19:05:48 ORACLE   360 raccolti, 295 analizzati, 0 BUY, 293 veto",
   "19:05:27 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 276 veto",
   "19:05:04 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 268 veto",
-  "19:04:42 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 268 veto",
-  "19:04:21 ORACLE   360 raccolti, 241 analizzati, 0 BUY, 239 veto",
-  "19:03:59 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 270 veto",
-  "19:03:37 ORACLE   360 raccolti, 293 analizzati, 0 BUY, 291 veto",
-  "19:03:15 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 276 veto",
-  "19:02:53 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 277 veto",
-  "19:02:31 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 269 veto",
-  "19:02:09 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 278 veto",
-  "19:02:07 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)",
-  "19:02:07 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)",
-  "19:02:07 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)",
-  "19:01:47 ORACLE   360 raccolti, 290 analizzati, 0 BUY, 288 veto",
-  "19:01:24 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 272 veto",
-  "19:01:03 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 260 veto",
-  "19:00:40 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 286 veto"
+  "19:04:42 ORACLE   360 raccolti, 270 analizzati, 0 BUY, 268 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
