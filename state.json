@@ -1,6 +1,6 @@
 {
  "startedAt": 1795384038486,
- "runs": 1261,
+ "runs": 1262,
  "cash": 5.912984842693462,
  "positions": [],
  "journal": [
@@ -951,34 +951,6 @@
   }
  ],
  "signals": [
-  {
-   "t": 1798171186891,
-   "mint": "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump",
-   "sym": "JESUS",
-   "score": 95,
-   "priceNative": 0.00001048
-  },
-  {
-   "t": 1798171186891,
-   "mint": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
-   "sym": "SANTAKEK",
-   "score": 67,
-   "priceNative": 0.0000087
-  },
-  {
-   "t": 1798171208391,
-   "mint": "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump",
-   "sym": "JESUS",
-   "score": 83,
-   "priceNative": 0.00001072
-  },
-  {
-   "t": 1798171208391,
-   "mint": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
-   "sym": "SANTAKEK",
-   "score": 70,
-   "priceNative": 0.000008935
-  },
   {
    "t": 1798171230350,
    "mint": "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump",
@@ -7950,6 +7922,34 @@
    "sym": "DSI",
    "score": 72,
    "priceNative": 0.000008635
+  },
+  {
+   "t": 1798228017674,
+   "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
+   "sym": "SANT",
+   "score": 63,
+   "priceNative": 0.00001176
+  },
+  {
+   "t": 1798228038652,
+   "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
+   "sym": "SANT",
+   "score": 63,
+   "priceNative": 0.00001176
+  },
+  {
+   "t": 1798228059887,
+   "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
+   "sym": "SANT",
+   "score": 66,
+   "priceNative": 0.00001122
+  },
+  {
+   "t": 1798228081296,
+   "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
+   "sym": "SANT",
+   "score": 66,
+   "priceNative": 0.00001122
   }
  ],
  "alerts": [
@@ -9350,6 +9350,26 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "19:51:56 ORACLE   360 raccolti, 294 analizzati, 0 BUY, 293 veto",
+  "19:51:35 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 276 veto",
+  "19:51:13 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 275 veto",
+  "19:50:52 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 267 veto",
+  "19:50:30 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 270 veto",
+  "19:50:09 ORACLE   360 raccolti, 240 analizzati, 0 BUY, 238 veto",
+  "19:49:47 ORACLE   360 raccolti, 253 analizzati, 0 BUY, 252 veto",
+  "19:49:26 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 280 veto",
+  "19:49:05 ORACLE   360 raccolti, 246 analizzati, 0 BUY, 245 veto",
+  "19:49:04 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)",
+  "19:48:43 ORACLE   349 raccolti, 274 analizzati, 0 BUY, 273 veto",
+  "19:48:22 ORACLE   332 raccolti, 231 analizzati, 0 BUY, 230 veto",
+  "19:48:01 ORACLE   300 raccolti, 199 analizzati, 1 BUY, 197 veto",
+  "19:47:39 ORACLE   240 raccolti, 168 analizzati, 1 BUY, 166 veto",
+  "19:47:18 ORACLE   220 raccolti, 153 analizzati, 1 BUY, 151 veto",
+  "19:46:57 ORACLE   215 raccolti, 146 analizzati, 1 BUY, 144 veto",
+  "19:46:55 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper",
+  "19:46:55 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com",
+  "19:46:55 KAISER   run #1262 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off",
+  "19:46:55 CREATORI memoria: 770342 lanci, 114119 creatori, 395 Coin in fascia alta",
   "19:46:39 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL",
   "19:46:30 ORACLE   360 raccolti, 258 analizzati, 0 BUY, 256 veto",
   "19:46:08 ORACLE   360 raccolti, 291 analizzati, 0 BUY, 289 veto",
@@ -9629,27 +9649,7 @@
   "18:09:40 ORACLE   358 raccolti, 268 analizzati, 0 BUY, 265 veto",
   "18:09:18 ORACLE   324 raccolti, 236 analizzati, 0 BUY, 233 veto",
   "18:08:56 ORACLE   316 raccolti, 216 analizzati, 0 BUY, 213 veto",
-  "18:08:35 ORACLE   310 raccolti, 215 analizzati, 0 BUY, 212 veto",
-  "18:08:12 ORACLE   277 raccolti, 191 analizzati, 1 BUY, 187 veto",
-  "18:07:50 ORACLE   261 raccolti, 169 analizzati, 1 BUY, 165 veto",
-  "18:07:28 ORACLE   255 raccolti, 164 analizzati, 0 BUY, 161 veto",
-  "18:07:06 ORACLE   227 raccolti, 140 analizzati, 0 BUY, 137 veto",
-  "18:06:44 ORACLE   214 raccolti, 138 analizzati, 0 BUY, 136 veto",
-  "18:06:23 ORACLE   209 raccolti, 138 analizzati, 0 BUY, 136 veto",
-  "18:06:20 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper",
-  "18:06:20 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com",
-  "18:06:20 KAISER   run #1260 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off",
-  "18:06:20 CREATORI memoria: 769603 lanci, 113879 creatori, 395 Coin in fascia alta",
-  "18:05:41 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL",
-  "18:05:28 ORACLE   360 raccolti, 297 analizzati, 0 BUY, 295 veto",
-  "18:05:07 ORACLE   360 raccolti, 246 analizzati, 0 BUY, 244 veto",
-  "18:04:44 ORACLE   360 raccolti, 261 analizzati, 0 BUY, 259 veto",
-  "18:04:23 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 278 veto",
-  "18:04:01 ORACLE   360 raccolti, 278 analizzati, 0 BUY, 275 veto",
-  "18:03:39 ORACLE   360 raccolti, 290 analizzati, 0 BUY, 287 veto",
-  "18:03:18 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 278 veto",
-  "18:02:56 ORACLE   360 raccolti, 267 analizzati, 0 BUY, 264 veto",
-  "18:02:34 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 280 veto"
+  "18:08:35 ORACLE   310 raccolti, 215 analizzati, 0 BUY, 212 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
