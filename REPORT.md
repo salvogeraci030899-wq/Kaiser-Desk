@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-26 17:26 UTC · in esecuzione da 33.8 giorni · 1287 run
+Aggiornato: 2026-12-26 17:31 UTC · in esecuzione da 33.8 giorni · 1287 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 790865 lanci noti, 115121 creatori; 403 Coin in fascia alta viste (268 creatori), 118 raddoppiate (70 creatori). Creatore trovato: tabella 331, richiesta esterna 0, sconosciuto 0.
+Memoria: 791137 lanci noti, 115154 creatori; 403 Coin in fascia alta viste (268 creatori), 118 raddoppiate (70 creatori). Creatore trovato: tabella 364, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,46 +107,46 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
-17:26:48 ORACLE   360 raccolti, 250 analizzati, 1 BUY, 247 veto
-17:26:26 ORACLE   360 raccolti, 236 analizzati, 1 BUY, 233 veto
-17:26:05 ORACLE   360 raccolti, 263 analizzati, 1 BUY, 260 veto
-17:25:43 ORACLE   360 raccolti, 234 analizzati, 1 BUY, 231 veto
-17:25:22 ORACLE   360 raccolti, 238 analizzati, 1 BUY, 235 veto
-17:25:00 ORACLE   360 raccolti, 227 analizzati, 1 BUY, 224 veto
-17:24:39 ORACLE   360 raccolti, 239 analizzati, 1 BUY, 236 veto
-17:24:17 ORACLE   360 raccolti, 211 analizzati, 1 BUY, 208 veto
-17:23:56 ORACLE   360 raccolti, 211 analizzati, 1 BUY, 208 veto
-17:23:34 ORACLE   360 raccolti, 218 analizzati, 1 BUY, 215 veto
-17:23:13 ORACLE   360 raccolti, 222 analizzati, 1 BUY, 219 veto
-17:22:51 ORACLE   360 raccolti, 245 analizzati, 1 BUY, 242 veto
-17:22:30 ORACLE   360 raccolti, 203 analizzati, 1 BUY, 200 veto
-17:22:08 ORACLE   360 raccolti, 207 analizzati, 1 BUY, 204 veto
-17:21:46 ORACLE   360 raccolti, 228 analizzati, 1 BUY, 225 veto
-17:21:24 ORACLE   360 raccolti, 238 analizzati, 1 BUY, 235 veto
-17:21:03 ORACLE   360 raccolti, 219 analizzati, 1 BUY, 216 veto
-17:20:41 ORACLE   360 raccolti, 252 analizzati, 1 BUY, 249 veto
-17:20:20 ORACLE   360 raccolti, 230 analizzati, 1 BUY, 227 veto
-17:19:58 ORACLE   360 raccolti, 234 analizzati, 1 BUY, 231 veto
-17:19:36 ORACLE   360 raccolti, 227 analizzati, 1 BUY, 224 veto
-17:19:15 ORACLE   360 raccolti, 244 analizzati, 1 BUY, 241 veto
-17:18:54 ORACLE   360 raccolti, 249 analizzati, 1 BUY, 246 veto
-17:18:32 ORACLE   360 raccolti, 236 analizzati, 1 BUY, 233 veto
-17:18:11 ORACLE   360 raccolti, 244 analizzati, 1 BUY, 241 veto
-17:17:49 ORACLE   360 raccolti, 227 analizzati, 1 BUY, 224 veto
-17:17:27 ORACLE   360 raccolti, 251 analizzati, 1 BUY, 248 veto
-17:17:06 ORACLE   360 raccolti, 227 analizzati, 1 BUY, 224 veto
-17:16:44 ORACLE   360 raccolti, 231 analizzati, 1 BUY, 228 veto
-17:16:23 ORACLE   360 raccolti, 228 analizzati, 1 BUY, 225 veto
-17:16:01 ORACLE   360 raccolti, 263 analizzati, 1 BUY, 260 veto
-17:15:40 ORACLE   360 raccolti, 255 analizzati, 1 BUY, 252 veto
-17:15:19 ORACLE   360 raccolti, 267 analizzati, 1 BUY, 264 veto
-17:14:57 ORACLE   360 raccolti, 275 analizzati, 1 BUY, 272 veto
-17:14:35 ORACLE   360 raccolti, 248 analizzati, 1 BUY, 245 veto
-17:14:14 ORACLE   360 raccolti, 251 analizzati, 1 BUY, 248 veto
-17:13:53 ORACLE   360 raccolti, 270 analizzati, 1 BUY, 267 veto
-17:13:31 ORACLE   360 raccolti, 228 analizzati, 1 BUY, 225 veto
-17:13:09 ORACLE   360 raccolti, 255 analizzati, 1 BUY, 252 veto
-17:12:48 ORACLE   360 raccolti, 262 analizzati, 2 BUY, 259 veto
+17:31:47 ORACLE   360 raccolti, 231 analizzati, 1 BUY, 228 veto
+17:31:26 ORACLE   360 raccolti, 237 analizzati, 1 BUY, 234 veto
+17:31:04 ORACLE   360 raccolti, 255 analizzati, 1 BUY, 252 veto
+17:30:43 ORACLE   360 raccolti, 0 analizzati, 0 BUY, 0 veto
+17:30:43 SCOUT    DexScreener errore: HTTP 429
+17:30:43 SCOUT    DexScreener errore: HTTP 429
+17:30:43 SCOUT    DexScreener errore: HTTP 429
+17:30:43 SCOUT    DexScreener errore: HTTP 429
+17:30:43 SCOUT    DexScreener errore: HTTP 429
+17:30:43 SCOUT    DexScreener errore: HTTP 429
+17:30:43 SCOUT    DexScreener errore: HTTP 429
+17:30:43 SCOUT    DexScreener errore: HTTP 429
+17:30:43 SCOUT    DexScreener errore: HTTP 429
+17:30:43 SCOUT    DexScreener errore: HTTP 429
+17:30:43 SCOUT    DexScreener errore: HTTP 429
+17:30:43 SCOUT    DexScreener errore: HTTP 429
+17:30:43 SCOUT    profili: HTTP 429
+17:30:23 ORACLE   360 raccolti, 0 analizzati, 0 BUY, 0 veto
+17:30:23 SCOUT    DexScreener errore: HTTP 429
+17:30:23 SCOUT    DexScreener errore: HTTP 429
+17:30:23 SCOUT    DexScreener errore: HTTP 429
+17:30:23 SCOUT    DexScreener errore: HTTP 429
+17:30:23 SCOUT    DexScreener errore: HTTP 429
+17:30:23 SCOUT    DexScreener errore: HTTP 429
+17:30:22 SCOUT    DexScreener errore: HTTP 429
+17:30:22 SCOUT    DexScreener errore: HTTP 429
+17:30:22 SCOUT    DexScreener errore: HTTP 429
+17:30:22 SCOUT    DexScreener errore: HTTP 429
+17:30:22 SCOUT    DexScreener errore: HTTP 429
+17:30:22 SCOUT    DexScreener errore: HTTP 429
+17:30:22 SCOUT    profili: HTTP 429
+17:30:02 ORACLE   360 raccolti, 0 analizzati, 0 BUY, 0 veto
+17:30:02 SCOUT    DexScreener errore: HTTP 429
+17:30:02 SCOUT    DexScreener errore: HTTP 429
+17:30:02 SCOUT    DexScreener errore: HTTP 429
+17:30:02 SCOUT    DexScreener errore: HTTP 429
+17:30:02 SCOUT    DexScreener errore: HTTP 429
+17:30:02 SCOUT    DexScreener errore: HTTP 429
+17:30:02 SCOUT    DexScreener errore: HTTP 429
+17:30:02 SCOUT    DexScreener errore: HTTP 429
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
