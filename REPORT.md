@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-26 17:31 UTC · in esecuzione da 33.8 giorni · 1287 run
+Aggiornato: 2026-12-26 17:36 UTC · in esecuzione da 33.8 giorni · 1287 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-26 17:31 UTC · in esecuzione da 33.8 giorni · 1287 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.23) |
+| P&L realizzato | -0.0870 SOL (~$-5.22) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 791137 lanci noti, 115154 creatori; 403 Coin in fascia alta viste (268 creatori), 118 raddoppiate (70 creatori). Creatore trovato: tabella 364, richiesta esterna 0, sconosciuto 0.
+Memoria: 791331 lanci noti, 115180 creatori; 403 Coin in fascia alta viste (268 creatori), 118 raddoppiate (70 creatori). Creatore trovato: tabella 397, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,46 +107,46 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
-17:31:47 ORACLE   360 raccolti, 231 analizzati, 1 BUY, 228 veto
-17:31:26 ORACLE   360 raccolti, 237 analizzati, 1 BUY, 234 veto
-17:31:04 ORACLE   360 raccolti, 255 analizzati, 1 BUY, 252 veto
-17:30:43 ORACLE   360 raccolti, 0 analizzati, 0 BUY, 0 veto
-17:30:43 SCOUT    DexScreener errore: HTTP 429
-17:30:43 SCOUT    DexScreener errore: HTTP 429
-17:30:43 SCOUT    DexScreener errore: HTTP 429
-17:30:43 SCOUT    DexScreener errore: HTTP 429
-17:30:43 SCOUT    DexScreener errore: HTTP 429
-17:30:43 SCOUT    DexScreener errore: HTTP 429
-17:30:43 SCOUT    DexScreener errore: HTTP 429
-17:30:43 SCOUT    DexScreener errore: HTTP 429
-17:30:43 SCOUT    DexScreener errore: HTTP 429
-17:30:43 SCOUT    DexScreener errore: HTTP 429
-17:30:43 SCOUT    DexScreener errore: HTTP 429
-17:30:43 SCOUT    DexScreener errore: HTTP 429
-17:30:43 SCOUT    profili: HTTP 429
-17:30:23 ORACLE   360 raccolti, 0 analizzati, 0 BUY, 0 veto
-17:30:23 SCOUT    DexScreener errore: HTTP 429
-17:30:23 SCOUT    DexScreener errore: HTTP 429
-17:30:23 SCOUT    DexScreener errore: HTTP 429
-17:30:23 SCOUT    DexScreener errore: HTTP 429
-17:30:23 SCOUT    DexScreener errore: HTTP 429
-17:30:23 SCOUT    DexScreener errore: HTTP 429
-17:30:22 SCOUT    DexScreener errore: HTTP 429
-17:30:22 SCOUT    DexScreener errore: HTTP 429
-17:30:22 SCOUT    DexScreener errore: HTTP 429
-17:30:22 SCOUT    DexScreener errore: HTTP 429
-17:30:22 SCOUT    DexScreener errore: HTTP 429
-17:30:22 SCOUT    DexScreener errore: HTTP 429
-17:30:22 SCOUT    profili: HTTP 429
-17:30:02 ORACLE   360 raccolti, 0 analizzati, 0 BUY, 0 veto
-17:30:02 SCOUT    DexScreener errore: HTTP 429
-17:30:02 SCOUT    DexScreener errore: HTTP 429
-17:30:02 SCOUT    DexScreener errore: HTTP 429
-17:30:02 SCOUT    DexScreener errore: HTTP 429
-17:30:02 SCOUT    DexScreener errore: HTTP 429
-17:30:02 SCOUT    DexScreener errore: HTTP 429
-17:30:02 SCOUT    DexScreener errore: HTTP 429
-17:30:02 SCOUT    DexScreener errore: HTTP 429
+17:36:35 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
+17:36:24 ORACLE   360 raccolti, 273 analizzati, 1 BUY, 270 veto
+17:36:03 ORACLE   360 raccolti, 228 analizzati, 1 BUY, 225 veto
+17:35:41 ORACLE   360 raccolti, 244 analizzati, 1 BUY, 241 veto
+17:35:20 ORACLE   360 raccolti, 242 analizzati, 1 BUY, 239 veto
+17:34:58 ORACLE   360 raccolti, 244 analizzati, 1 BUY, 241 veto
+17:34:37 ORACLE   360 raccolti, 245 analizzati, 1 BUY, 242 veto
+17:34:15 ORACLE   360 raccolti, 264 analizzati, 1 BUY, 261 veto
+17:33:54 ORACLE   360 raccolti, 197 analizzati, 1 BUY, 194 veto
+17:33:33 ORACLE   360 raccolti, 222 analizzati, 1 BUY, 219 veto
+17:33:11 ORACLE   360 raccolti, 0 analizzati, 0 BUY, 0 veto
+17:33:11 SCOUT    DexScreener errore: HTTP 429
+17:33:11 SCOUT    DexScreener errore: HTTP 429
+17:33:11 SCOUT    DexScreener errore: HTTP 429
+17:33:11 SCOUT    DexScreener errore: HTTP 429
+17:33:11 SCOUT    DexScreener errore: HTTP 429
+17:33:11 SCOUT    DexScreener errore: HTTP 429
+17:33:11 SCOUT    DexScreener errore: HTTP 429
+17:33:11 SCOUT    DexScreener errore: HTTP 429
+17:33:11 SCOUT    DexScreener errore: HTTP 429
+17:33:11 SCOUT    DexScreener errore: HTTP 429
+17:33:11 SCOUT    DexScreener errore: HTTP 429
+17:33:11 SCOUT    DexScreener errore: HTTP 429
+17:33:11 SCOUT    profili: HTTP 429
+17:32:51 ORACLE   360 raccolti, 0 analizzati, 0 BUY, 0 veto
+17:32:51 SCOUT    DexScreener errore: HTTP 429
+17:32:51 SCOUT    DexScreener errore: HTTP 429
+17:32:51 SCOUT    DexScreener errore: HTTP 429
+17:32:51 SCOUT    DexScreener errore: HTTP 429
+17:32:51 SCOUT    DexScreener errore: HTTP 429
+17:32:51 SCOUT    DexScreener errore: HTTP 429
+17:32:51 SCOUT    DexScreener errore: HTTP 429
+17:32:51 SCOUT    DexScreener errore: HTTP 429
+17:32:51 SCOUT    DexScreener errore: HTTP 429
+17:32:51 SCOUT    DexScreener errore: HTTP 429
+17:32:51 SCOUT    DexScreener errore: HTTP 429
+17:32:51 SCOUT    DexScreener errore: HTTP 429
+17:32:51 SCOUT    profili: HTTP 429
+17:32:30 ORACLE   360 raccolti, 138 analizzati, 1 BUY, 135 veto
+17:32:30 SCOUT    DexScreener errore: HTTP 429
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
