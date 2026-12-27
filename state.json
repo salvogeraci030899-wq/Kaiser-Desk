@@ -953,20 +953,6 @@
  "signals": [
   {
    "t": 1798327015791,
-   "mint": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump",
-   "sym": "1SOL",
-   "score": 79,
-   "priceNative": 0.00002598
-  },
-  {
-   "t": 1798327015791,
-   "mint": "G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump",
-   "sym": "$1T",
-   "score": 77,
-   "priceNative": 0.0000284
-  },
-  {
-   "t": 1798327015791,
    "mint": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
    "sym": "$1PILLY",
    "score": 73,
@@ -7950,6 +7936,20 @@
    "sym": "Hedwig",
    "score": 63,
    "priceNative": 0.00001202
+  },
+  {
+   "t": 1798381975380,
+   "mint": "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump",
+   "sym": "Hedwig",
+   "score": 63,
+   "priceNative": 0.00001191
+  },
+  {
+   "t": 1798381996786,
+   "mint": "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump",
+   "sym": "Hedwig",
+   "score": 63,
+   "priceNative": 0.00001191
   }
  ],
  "alerts": [
@@ -9357,6 +9357,17 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "14:36:24 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL",
+  "14:36:07 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 268 veto",
+  "14:35:45 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 272 veto",
+  "14:35:24 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 276 veto",
+  "14:35:03 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 268 veto",
+  "14:34:41 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 268 veto",
+  "14:34:20 ORACLE   360 raccolti, 245 analizzati, 0 BUY, 244 veto",
+  "14:33:59 ORACLE   360 raccolti, 242 analizzati, 0 BUY, 241 veto",
+  "14:33:38 ORACLE   360 raccolti, 251 analizzati, 0 BUY, 250 veto",
+  "14:33:16 ORACLE   360 raccolti, 255 analizzati, 1 BUY, 254 veto",
+  "14:32:55 ORACLE   360 raccolti, 255 analizzati, 1 BUY, 254 veto",
   "14:32:33 ORACLE   360 raccolti, 263 analizzati, 1 BUY, 262 veto",
   "14:32:12 ORACLE   360 raccolti, 242 analizzati, 1 BUY, 241 veto",
   "14:31:50 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 262 veto",
@@ -9645,18 +9656,7 @@
   "12:55:03 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 280 veto",
   "12:54:42 ORACLE   360 raccolti, 286 analizzati, 0 BUY, 286 veto",
   "12:54:20 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 288 veto",
-  "12:53:58 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 283 veto",
-  "12:53:37 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 281 veto",
-  "12:53:15 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 281 veto",
-  "12:52:54 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 281 veto",
-  "12:52:32 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 279 veto",
-  "12:52:11 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 282 veto",
-  "12:51:49 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 279 veto",
-  "12:51:27 ORACLE   360 raccolti, 281 analizzati, 0 BUY, 281 veto",
-  "12:51:05 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 282 veto",
-  "12:50:43 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 277 veto",
-  "12:50:22 ORACLE   360 raccolti, 288 analizzati, 0 BUY, 288 veto",
-  "12:50:00 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 289 veto"
+  "12:53:58 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 283 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
