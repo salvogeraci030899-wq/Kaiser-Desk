@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-27 04:02 UTC · in esecuzione da 34.3 giorni · 1300 run
+Aggiornato: 2026-12-27 04:07 UTC · in esecuzione da 34.3 giorni · 1300 run
 
 | | |
 |---|---|
@@ -59,11 +59,11 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 | Prendo chiusi | 20 di 50, netto medio -3.6% (intervallo -14.2% / +7.0%), in utile 30% |
 | Scarto simulati chiusi | 0; ancora aperti 0 |
 | Prendo meno Scarto (limite inferiore) | n/d |
-| Avvisi senza risposta | 59 |
+| Avvisi senza risposta | 60 |
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 792661 lanci noti, 115228 creatori; 410 Coin in fascia alta viste (272 creatori), 121 raddoppiate (71 creatori). Creatore trovato: tabella 50, richiesta esterna 0, sconosciuto 0.
+Memoria: 792858 lanci noti, 115259 creatori; 410 Coin in fascia alta viste (272 creatori), 121 raddoppiate (71 creatori). Creatore trovato: tabella 50, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,22 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+04:07:13 ORACLE   360 raccolti, 271 analizzati, 0 BUY, 271 veto
+04:07:12 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)
+04:06:52 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 279 veto
+04:06:31 ORACLE   360 raccolti, 289 analizzati, 0 BUY, 289 veto
+04:06:10 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 269 veto
+04:05:48 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 280 veto
+04:05:27 ORACLE   360 raccolti, 290 analizzati, 0 BUY, 290 veto
+04:05:06 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 264 veto
+04:04:45 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 279 veto
+04:04:24 ORACLE   360 raccolti, 297 analizzati, 0 BUY, 297 veto
+04:04:03 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 265 veto
+04:03:42 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 277 veto
+04:03:21 ORACLE   360 raccolti, 279 analizzati, 0 BUY, 279 veto
+04:03:00 ORACLE   360 raccolti, 283 analizzati, 0 BUY, 283 veto
+04:02:39 ORACLE   360 raccolti, 292 analizzati, 0 BUY, 292 veto
+04:02:18 ORACLE   360 raccolti, 277 analizzati, 0 BUY, 277 veto
 04:01:56 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 273 veto
 04:01:35 ORACLE   360 raccolti, 296 analizzati, 0 BUY, 296 veto
 04:01:14 ORACLE   360 raccolti, 282 analizzati, 0 BUY, 282 veto
@@ -131,22 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 03:54:30 ORACLE   360 raccolti, 257 analizzati, 0 BUY, 256 veto
 03:54:08 ORACLE   360 raccolti, 257 analizzati, 0 BUY, 256 veto
 03:53:47 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 255 veto
-03:53:26 ORACLE   360 raccolti, 248 analizzati, 0 BUY, 247 veto
-03:53:04 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 268 veto
-03:52:42 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 255 veto
-03:52:21 ORACLE   360 raccolti, 260 analizzati, 0 BUY, 259 veto
-03:52:20 SCOUT    gecko top: HTTP 429 (riuso l'ultimo elenco)
-03:51:59 ORACLE   360 raccolti, 258 analizzati, 0 BUY, 257 veto
-03:51:38 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 261 veto
-03:51:17 ORACLE   360 raccolti, 245 analizzati, 0 BUY, 244 veto
-03:50:55 ORACLE   360 raccolti, 269 analizzati, 0 BUY, 268 veto
-03:50:34 ORACLE   360 raccolti, 248 analizzati, 0 BUY, 247 veto
-03:50:13 ORACLE   360 raccolti, 245 analizzati, 0 BUY, 244 veto
-03:49:51 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 264 veto
-03:49:30 ORACLE   360 raccolti, 272 analizzati, 0 BUY, 271 veto
-03:49:09 ORACLE   360 raccolti, 253 analizzati, 0 BUY, 252 veto
-03:48:47 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 273 veto
-03:48:26 ORACLE   360 raccolti, 288 analizzati, 1 BUY, 286 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
