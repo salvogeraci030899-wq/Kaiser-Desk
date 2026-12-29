@@ -952,20 +952,6 @@
  ],
  "signals": [
   {
-   "t": 1798535166728,
-   "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-   "sym": "2027",
-   "score": 63,
-   "priceNative": 0.00002477
-  },
-  {
-   "t": 1798535188449,
-   "mint": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
-   "sym": "MEOWZILLA",
-   "score": 86,
-   "priceNative": 0.00002962
-  },
-  {
    "t": 1798535188449,
    "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
    "sym": "2027",
@@ -7950,33 +7936,23 @@
    "sym": "2027",
    "score": 64,
    "priceNative": 0.00003497
+  },
+  {
+   "t": 1798579788161,
+   "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
+   "sym": "Max",
+   "score": 65,
+   "priceNative": 0.00001005
+  },
+  {
+   "t": 1798579917623,
+   "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
+   "sym": "Max",
+   "score": 78,
+   "priceNative": 0.00001117
   }
  ],
  "alerts": [
-  {
-   "id": "atqfuu8",
-   "band": "500K-1M",
-   "cr": "CznPgJz4AzXm64D3seXvHUHymkFZzK4HkDhNivfbUMRV",
-   "cline": "creatore: 4 Coin in fascia alta, 2 raddoppiate; 30 token lanciati, 0 arrivati in alto",
-   "t": 1797928928694,
-   "mint": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
-   "sym": "SPILLY",
-   "name": "Santa Pilly",
-   "score": 81,
-   "pair": "CpwRwknno29U5gcuRN56yroo9FbVuEpYtLs9AcFPEjfo",
-   "priceNative": 0.00001621,
-   "mc": 928352,
-   "liq": 62661.35,
-   "ageMin": 326.1,
-   "why": [
-    "turnover 11.5x/h",
-    "pressione in acquisto"
-   ],
-   "last": 46.3,
-   "min": -10.1,
-   "p5": -4.9,
-   "p15": 46.3
-  },
   {
    "id": "atqfwcg",
    "band": "500K-1M",
@@ -9341,6 +9317,27 @@
    "min": -25.3,
    "p5": 14.4,
    "p15": -7.1
+  },
+  {
+   "id": "atqtt1o",
+   "band": "500K-1M",
+   "cr": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
+   "cline": "creatore: 23 Coin in fascia alta, 9 raddoppiate; 77 token lanciati, 0 arrivati in alto",
+   "t": 1798579788161,
+   "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
+   "sym": "Max",
+   "name": "Pontifex Maximus",
+   "score": 65,
+   "pair": "ArFbfr7Yg9XMEZWRYJzRnSdhBWCrczLfiXxx5VHi2CPm",
+   "priceNative": 0.00001005,
+   "mc": 593490,
+   "liq": 50045.84,
+   "ageMin": 17,
+   "why": [
+    "turnover 9.2x/h"
+   ],
+   "last": 11.1,
+   "min": -4.4
   }
  ],
  "grokLog": [],
@@ -9352,6 +9349,21 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "21:31:57 ORACLE   360 raccolti, 258 analizzati, 1 BUY, 256 veto",
+  "21:31:35 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 255 veto",
+  "21:31:14 ORACLE   360 raccolti, 252 analizzati, 0 BUY, 251 veto",
+  "21:30:52 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 264 veto",
+  "21:30:31 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 255 veto",
+  "21:30:10 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 255 veto",
+  "21:29:48 QUARTER  SEGNALE $Max score 65 (semi-automatico)",
+  "21:29:48 ORACLE   360 raccolti, 262 analizzati, 1 BUY, 260 veto",
+  "21:29:26 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 265 veto",
+  "21:29:04 ORACLE   360 raccolti, 250 analizzati, 0 BUY, 249 veto",
+  "21:28:43 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 261 veto",
+  "21:28:21 ORACLE   360 raccolti, 274 analizzati, 0 BUY, 273 veto",
+  "21:28:00 ORACLE   360 raccolti, 246 analizzati, 0 BUY, 245 veto",
+  "21:27:38 ORACLE   360 raccolti, 261 analizzati, 0 BUY, 260 veto",
+  "21:27:17 ORACLE   360 raccolti, 280 analizzati, 0 BUY, 279 veto",
   "21:26:55 ORACLE   360 raccolti, 264 analizzati, 0 BUY, 263 veto",
   "21:26:34 ORACLE   360 raccolti, 273 analizzati, 0 BUY, 272 veto",
   "21:26:12 ORACLE   360 raccolti, 266 analizzati, 0 BUY, 265 veto",
@@ -9636,22 +9648,7 @@
   "19:48:16 ORACLE   360 raccolti, 117 analizzati, 1 BUY, 114 veto",
   "19:47:55 ORACLE   360 raccolti, 121 analizzati, 1 BUY, 118 veto",
   "19:47:33 ORACLE   360 raccolti, 119 analizzati, 1 BUY, 116 veto",
-  "19:47:11 ORACLE   360 raccolti, 120 analizzati, 1 BUY, 117 veto",
-  "19:46:49 ORACLE   360 raccolti, 121 analizzati, 1 BUY, 118 veto",
-  "19:46:27 ORACLE   360 raccolti, 121 analizzati, 1 BUY, 118 veto",
-  "19:46:05 ORACLE   360 raccolti, 118 analizzati, 1 BUY, 115 veto",
-  "19:45:43 ORACLE   360 raccolti, 118 analizzati, 1 BUY, 115 veto",
-  "19:45:21 ORACLE   360 raccolti, 119 analizzati, 1 BUY, 116 veto",
-  "19:44:59 ORACLE   360 raccolti, 121 analizzati, 1 BUY, 118 veto",
-  "19:44:37 ORACLE   360 raccolti, 124 analizzati, 1 BUY, 121 veto",
-  "19:44:16 ORACLE   360 raccolti, 123 analizzati, 1 BUY, 120 veto",
-  "19:43:54 ORACLE   360 raccolti, 116 analizzati, 1 BUY, 113 veto",
-  "19:43:32 ORACLE   360 raccolti, 116 analizzati, 1 BUY, 113 veto",
-  "19:43:10 ORACLE   360 raccolti, 114 analizzati, 1 BUY, 111 veto",
-  "19:43:09 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)",
-  "19:42:48 ORACLE   360 raccolti, 119 analizzati, 1 BUY, 116 veto",
-  "19:42:27 ORACLE   360 raccolti, 117 analizzati, 1 BUY, 114 veto",
-  "19:42:04 ORACLE   360 raccolti, 116 analizzati, 1 BUY, 113 veto"
+  "19:47:11 ORACLE   360 raccolti, 120 analizzati, 1 BUY, 117 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -22153,8 +22150,8 @@
    ]
   },
   "2026-12-29": {
-   "c": 13,
-   "nv": 10,
+   "c": 14,
+   "nv": 11,
    "m": [
     "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
     "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
@@ -22168,7 +22165,8 @@
     "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump",
     "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
     "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump",
-    "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump"
+    "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
+    "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump"
    ],
    "q": [
     "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
@@ -22180,7 +22178,8 @@
     "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump",
     "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
     "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump",
-    "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump"
+    "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
+    "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump"
    ]
   }
  },
