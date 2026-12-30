@@ -953,20 +953,6 @@
  "signals": [
   {
    "t": 1798598906404,
-   "mint": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
-   "sym": "Claudinator",
-   "score": 73,
-   "priceNative": 0.000008895
-  },
-  {
-   "t": 1798598906404,
-   "mint": "7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump",
-   "sym": "QZEC",
-   "score": 69,
-   "priceNative": 0.00001856
-  },
-  {
-   "t": 1798598906404,
    "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
    "sym": "Max",
    "score": 64,
@@ -7950,6 +7936,20 @@
    "sym": "Claudinator",
    "score": 71,
    "priceNative": 0.000008315
+  },
+  {
+   "t": 1798620847168,
+   "mint": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
+   "sym": "Claudinator",
+   "score": 70,
+   "priceNative": 0.0000084
+  },
+  {
+   "t": 1798620868469,
+   "mint": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
+   "sym": "Claudinator",
+   "score": 70,
+   "priceNative": 0.0000084
   }
  ],
  "alerts": [
@@ -9350,6 +9350,18 @@
  "halted": null,
  "seq": 690,
  "events": [
+  "08:57:43 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL",
+  "08:57:39 ORACLE   360 raccolti, 143 analizzati, 0 BUY, 142 veto",
+  "08:57:18 ORACLE   360 raccolti, 161 analizzati, 0 BUY, 160 veto",
+  "08:56:57 ORACLE   360 raccolti, 166 analizzati, 0 BUY, 165 veto",
+  "08:56:35 ORACLE   360 raccolti, 169 analizzati, 0 BUY, 168 veto",
+  "08:56:14 ORACLE   360 raccolti, 170 analizzati, 0 BUY, 169 veto",
+  "08:55:53 ORACLE   360 raccolti, 182 analizzati, 0 BUY, 181 veto",
+  "08:55:32 ORACLE   360 raccolti, 174 analizzati, 0 BUY, 173 veto",
+  "08:55:11 ORACLE   360 raccolti, 191 analizzati, 0 BUY, 190 veto",
+  "08:54:49 ORACLE   360 raccolti, 196 analizzati, 0 BUY, 195 veto",
+  "08:54:28 ORACLE   360 raccolti, 198 analizzati, 1 BUY, 196 veto",
+  "08:54:07 ORACLE   360 raccolti, 206 analizzati, 1 BUY, 204 veto",
   "08:53:45 ORACLE   360 raccolti, 209 analizzati, 0 BUY, 208 veto",
   "08:53:24 ORACLE   360 raccolti, 212 analizzati, 0 BUY, 211 veto",
   "08:53:23 SCOUT    gecko top: HTTP 429 (riuso l'ultimo elenco)",
@@ -9637,19 +9649,7 @@
   "07:17:02 CREATORI memoria: 803813 lanci, 113726 creatori, 436 Coin in fascia alta",
   "07:16:21 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL",
   "07:16:10 ORACLE   360 raccolti, 228 analizzati, 0 BUY, 226 veto",
-  "07:15:49 ORACLE   360 raccolti, 217 analizzati, 0 BUY, 215 veto",
-  "07:15:27 ORACLE   360 raccolti, 213 analizzati, 0 BUY, 211 veto",
-  "07:15:06 ORACLE   360 raccolti, 178 analizzati, 0 BUY, 176 veto",
-  "07:14:44 ORACLE   360 raccolti, 208 analizzati, 0 BUY, 206 veto",
-  "07:14:23 ORACLE   360 raccolti, 203 analizzati, 0 BUY, 201 veto",
-  "07:14:01 ORACLE   360 raccolti, 197 analizzati, 0 BUY, 195 veto",
-  "07:13:40 ORACLE   360 raccolti, 180 analizzati, 0 BUY, 178 veto",
-  "07:13:18 ORACLE   360 raccolti, 202 analizzati, 0 BUY, 200 veto",
-  "07:12:57 ORACLE   360 raccolti, 218 analizzati, 0 BUY, 216 veto",
-  "07:12:35 ORACLE   360 raccolti, 243 analizzati, 0 BUY, 241 veto",
-  "07:12:13 ORACLE   360 raccolti, 235 analizzati, 0 BUY, 233 veto",
-  "07:11:52 ORACLE   360 raccolti, 231 analizzati, 0 BUY, 229 veto",
-  "07:11:30 ORACLE   360 raccolti, 241 analizzati, 0 BUY, 239 veto"
+  "07:15:49 ORACLE   360 raccolti, 217 analizzati, 0 BUY, 215 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
