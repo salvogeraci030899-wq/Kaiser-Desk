@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2026-12-31 14:07 UTC · in esecuzione da 38.7 giorni · 1426 run
+Aggiornato: 2026-12-31 14:12 UTC · in esecuzione da 38.7 giorni · 1426 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2026-12-31 14:07 UTC · in esecuzione da 38.7 giorni · 1426 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.45) |
+| P&L realizzato | -0.0870 SOL (~$-5.46) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 840023 lanci noti, 114024 creatori; 444 Coin in fascia alta viste (293 creatori), 132 raddoppiate (75 creatori). Creatore trovato: tabella 125, richiesta esterna 0, sconosciuto 0.
+Memoria: 840303 lanci noti, 114049 creatori; 444 Coin in fascia alta viste (293 creatori), 132 raddoppiate (75 creatori). Creatore trovato: tabella 140, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -72,7 +72,7 @@ Richieste esterne per il creatore: nessuna ancora.
 | 1M-2M | 6 | 0 / 0 | 1 | -19.6% |
 | 2M+ | 0 | 0 / 0 | 0 | n/d |
 
-Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 12-28: 12 / 9; 12-29: 17 / 14; 12-30: 12 / 11; 12-31: 8 / 5.
+Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 12-28: 12 / 9; 12-29: 17 / 14; 12-30: 12 / 11; 12-31: 9 / 5.
 
 ## Uscite per motivo
 | Motivo | Trade | P&L SOL |
@@ -107,6 +107,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+14:12:06 ORACLE   360 raccolti, 228 analizzati, 0 BUY, 226 veto
+14:11:43 ORACLE   360 raccolti, 203 analizzati, 0 BUY, 202 veto
+14:11:22 ORACLE   360 raccolti, 200 analizzati, 0 BUY, 199 veto
+14:11:00 ORACLE   360 raccolti, 221 analizzati, 0 BUY, 220 veto
+14:10:38 ORACLE   360 raccolti, 200 analizzati, 0 BUY, 199 veto
+14:10:16 ORACLE   360 raccolti, 214 analizzati, 0 BUY, 213 veto
+14:09:55 ORACLE   360 raccolti, 206 analizzati, 0 BUY, 205 veto
+14:09:33 ORACLE   360 raccolti, 214 analizzati, 0 BUY, 213 veto
+14:09:12 ORACLE   360 raccolti, 207 analizzati, 0 BUY, 206 veto
+14:08:50 ORACLE   360 raccolti, 222 analizzati, 0 BUY, 221 veto
+14:08:29 ORACLE   360 raccolti, 200 analizzati, 0 BUY, 199 veto
+14:08:27 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
+14:08:07 ORACLE   360 raccolti, 221 analizzati, 0 BUY, 220 veto
+14:07:45 ORACLE   360 raccolti, 201 analizzati, 0 BUY, 200 veto
+14:07:24 ORACLE   360 raccolti, 217 analizzati, 0 BUY, 216 veto
 14:07:02 ORACLE   360 raccolti, 250 analizzati, 0 BUY, 249 veto
 14:06:40 ORACLE   360 raccolti, 231 analizzati, 0 BUY, 230 veto
 14:06:18 ORACLE   360 raccolti, 235 analizzati, 0 BUY, 234 veto
@@ -132,21 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 13:59:03 ORACLE   360 raccolti, 204 analizzati, 0 BUY, 202 veto
 13:58:41 ORACLE   360 raccolti, 210 analizzati, 0 BUY, 209 veto
 13:58:19 ORACLE   360 raccolti, 232 analizzati, 0 BUY, 231 veto
-13:57:57 ORACLE   360 raccolti, 233 analizzati, 0 BUY, 231 veto
-13:57:35 ORACLE   360 raccolti, 211 analizzati, 0 BUY, 209 veto
-13:57:13 ORACLE   360 raccolti, 237 analizzati, 0 BUY, 235 veto
-13:56:51 ORACLE   360 raccolti, 265 analizzati, 0 BUY, 264 veto
-13:56:29 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 255 veto
-13:56:07 ORACLE   360 raccolti, 257 analizzati, 0 BUY, 256 veto
-13:55:45 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 260 veto
-13:55:23 ORACLE   360 raccolti, 268 analizzati, 0 BUY, 266 veto
-13:55:01 ORACLE   360 raccolti, 259 analizzati, 0 BUY, 258 veto
-13:54:39 ORACLE   360 raccolti, 249 analizzati, 0 BUY, 248 veto
-13:54:18 ORACLE   360 raccolti, 243 analizzati, 0 BUY, 242 veto
-13:53:56 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 255 veto
-13:53:34 ORACLE   360 raccolti, 250 analizzati, 0 BUY, 249 veto
-13:53:13 ORACLE   360 raccolti, 230 analizzati, 0 BUY, 229 veto
-13:53:11 SCOUT    gecko trend: HTTP 429 (riuso l'ultimo elenco)
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
