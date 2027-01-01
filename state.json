@@ -952,20 +952,6 @@
  ],
  "signals": [
   {
-   "t": 1798605172833,
-   "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
-   "sym": "Max",
-   "score": 66,
-   "priceNative": 0.0000274
-  },
-  {
-   "t": 1798605195356,
-   "mint": "7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump",
-   "sym": "QZEC",
-   "score": 74,
-   "priceNative": 0.00002082
-  },
-  {
    "t": 1798605195356,
    "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
    "sym": "Max",
@@ -7950,6 +7936,20 @@
    "sym": "$LEANBOY",
    "score": 65,
    "priceNative": 0.00001404
+  },
+  {
+   "t": 1798761450154,
+   "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+   "sym": "$LEANBOY",
+   "score": 63,
+   "priceNative": 0.00001376
+  },
+  {
+   "t": 1798761472427,
+   "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+   "sym": "$LEANBOY",
+   "score": 63,
+   "priceNative": 0.00001376
   }
  ],
  "alerts": [
@@ -9344,13 +9344,26 @@
  ],
  "grokLog": [],
  "day": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "startEq": 5.912984842693462
  },
  "cooldownUntil": 1796388988912,
  "halted": null,
  "seq": 690,
  "events": [
+  "00:01:18 ORACLE   360 raccolti, 237 analizzati, 0 BUY, 233 veto",
+  "00:00:55 ORACLE   360 raccolti, 220 analizzati, 0 BUY, 216 veto",
+  "00:00:32 ORACLE   360 raccolti, 213 analizzati, 0 BUY, 209 veto",
+  "00:00:09 ORACLE   360 raccolti, 199 analizzati, 0 BUY, 195 veto",
+  "23:59:46 ORACLE   360 raccolti, 209 analizzati, 0 BUY, 205 veto",
+  "23:59:23 ORACLE   360 raccolti, 189 analizzati, 0 BUY, 185 veto",
+  "23:59:00 ORACLE   360 raccolti, 213 analizzati, 0 BUY, 209 veto",
+  "23:58:38 ORACLE   360 raccolti, 200 analizzati, 0 BUY, 196 veto",
+  "23:58:15 ORACLE   360 raccolti, 218 analizzati, 0 BUY, 214 veto",
+  "23:57:52 ORACLE   360 raccolti, 200 analizzati, 1 BUY, 196 veto",
+  "23:57:30 ORACLE   360 raccolti, 210 analizzati, 1 BUY, 206 veto",
+  "23:57:07 ORACLE   360 raccolti, 209 analizzati, 0 BUY, 205 veto",
+  "23:56:44 ORACLE   360 raccolti, 237 analizzati, 0 BUY, 233 veto",
   "23:56:21 ORACLE   360 raccolti, 217 analizzati, 0 BUY, 213 veto",
   "23:55:58 ORACLE   360 raccolti, 202 analizzati, 0 BUY, 198 veto",
   "23:55:35 ORACLE   360 raccolti, 195 analizzati, 0 BUY, 192 veto",
@@ -9637,20 +9650,7 @@
   "22:16:57 ORACLE   360 raccolti, 177 analizzati, 0 BUY, 174 veto",
   "22:16:32 ORACLE   360 raccolti, 202 analizzati, 0 BUY, 199 veto",
   "22:16:10 ORACLE   360 raccolti, 188 analizzati, 0 BUY, 185 veto",
-  "22:15:48 ORACLE   360 raccolti, 216 analizzati, 0 BUY, 213 veto",
-  "22:15:25 ORACLE   360 raccolti, 211 analizzati, 0 BUY, 208 veto",
-  "22:15:03 ORACLE   360 raccolti, 213 analizzati, 0 BUY, 210 veto",
-  "22:14:41 ORACLE   360 raccolti, 219 analizzati, 0 BUY, 216 veto",
-  "22:14:20 ORACLE   360 raccolti, 239 analizzati, 0 BUY, 236 veto",
-  "22:13:58 ORACLE   360 raccolti, 224 analizzati, 0 BUY, 221 veto",
-  "22:13:36 ORACLE   360 raccolti, 218 analizzati, 0 BUY, 215 veto",
-  "22:13:14 ORACLE   360 raccolti, 227 analizzati, 0 BUY, 224 veto",
-  "22:12:52 ORACLE   360 raccolti, 215 analizzati, 0 BUY, 212 veto",
-  "22:12:30 ORACLE   360 raccolti, 252 analizzati, 0 BUY, 249 veto",
-  "22:12:08 ORACLE   360 raccolti, 217 analizzati, 0 BUY, 214 veto",
-  "22:11:46 ORACLE   360 raccolti, 192 analizzati, 0 BUY, 189 veto",
-  "22:11:24 ORACLE   360 raccolti, 229 analizzati, 0 BUY, 226 veto",
-  "22:11:02 ORACLE   360 raccolti, 187 analizzati, 0 BUY, 184 veto"
+  "22:15:48 ORACLE   360 raccolti, 216 analizzati, 0 BUY, 213 veto"
  ],
  "capital": 6,
  "resetId": "C-0120",
@@ -21867,39 +21867,6 @@
  "snipeNotified": 2,
  "topups": null,
  "bandDays": {
-  "2026-12-21": {
-   "c": 13,
-   "nv": 12,
-   "m": [
-    "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
-    "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
-    "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump",
-    "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
-    "T9UMzDijiXQPXWQve3A6VskU2dUWiobSn5ToHFKpump",
-    "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
-    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-    "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
-    "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump",
-    "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-    "FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump",
-    "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
-    "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump"
-   ],
-   "q": [
-    "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
-    "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
-    "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump",
-    "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
-    "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
-    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-    "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
-    "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump",
-    "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-    "FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump",
-    "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
-    "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump"
-   ]
-  },
   "2026-12-22": {
    "c": 12,
    "nv": 11,
@@ -22198,6 +22165,19 @@
     "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
     "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
     "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+    "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump"
+   ]
+  },
+  "2027-01-01": {
+   "c": 4,
+   "nv": 1,
+   "m": [
+    "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+    "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+    "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
+    "4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump"
+   ],
+   "q": [
     "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump"
    ]
   }
