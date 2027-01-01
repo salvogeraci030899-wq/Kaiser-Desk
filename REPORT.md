@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2027-01-01 11:30 UTC · in esecuzione da 39.6 giorni · 1452 run
+Aggiornato: 2027-01-01 11:36 UTC · in esecuzione da 39.6 giorni · 1452 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 857923 lanci noti, 112406 creatori; 449 Coin in fascia alta viste (298 creatori), 134 raddoppiate (77 creatori). Creatore trovato: tabella 116, richiesta esterna 0, sconosciuto 0.
+Memoria: 858220 lanci noti, 112416 creatori; 449 Coin in fascia alta viste (298 creatori), 134 raddoppiate (77 creatori). Creatore trovato: tabella 172, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,20 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+11:36:09 ORACLE   360 raccolti, 189 analizzati, 1 BUY, 185 veto
+11:35:46 ORACLE   360 raccolti, 170 analizzati, 1 BUY, 166 veto
+11:35:24 ORACLE   360 raccolti, 176 analizzati, 1 BUY, 172 veto
+11:35:02 ORACLE   360 raccolti, 181 analizzati, 1 BUY, 177 veto
+11:34:40 ORACLE   360 raccolti, 190 analizzati, 1 BUY, 186 veto
+11:34:18 ORACLE   360 raccolti, 203 analizzati, 1 BUY, 199 veto
+11:33:56 ORACLE   360 raccolti, 210 analizzati, 1 BUY, 206 veto
+11:33:33 ORACLE   360 raccolti, 214 analizzati, 1 BUY, 210 veto
+11:33:11 ORACLE   360 raccolti, 229 analizzati, 1 BUY, 225 veto
+11:32:49 ORACLE   360 raccolti, 240 analizzati, 1 BUY, 236 veto
+11:32:27 ORACLE   360 raccolti, 257 analizzati, 1 BUY, 253 veto
+11:32:05 ORACLE   360 raccolti, 253 analizzati, 1 BUY, 249 veto
+11:31:43 ORACLE   360 raccolti, 246 analizzati, 1 BUY, 242 veto
+11:31:20 ORACLE   360 raccolti, 240 analizzati, 1 BUY, 236 veto
 11:30:58 ORACLE   360 raccolti, 231 analizzati, 1 BUY, 227 veto
 11:30:35 ORACLE   360 raccolti, 244 analizzati, 1 BUY, 240 veto
 11:30:13 ORACLE   360 raccolti, 261 analizzati, 1 BUY, 257 veto
@@ -133,20 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 11:22:27 ORACLE   260 raccolti, 196 analizzati, 1 BUY, 192 veto
 11:22:05 ORACLE   247 raccolti, 153 analizzati, 1 BUY, 149 veto
 11:21:44 ORACLE   241 raccolti, 132 analizzati, 1 BUY, 128 veto
-11:21:22 ORACLE   204 raccolti, 125 analizzati, 1 BUY, 121 veto
-11:21:01 ORACLE   192 raccolti, 113 analizzati, 1 BUY, 109 veto
-11:20:39 ORACLE   185 raccolti, 113 analizzati, 1 BUY, 109 veto
-11:20:37 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
-11:20:36 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-11:20:36 KAISER   run #1452 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off
-11:20:36 CREATORI memoria: 857574 lanci, 112377 creatori, 449 Coin in fascia alta
-11:20:17 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
-11:19:58 ORACLE   360 raccolti, 200 analizzati, 1 BUY, 196 veto
-11:19:35 ORACLE   360 raccolti, 185 analizzati, 1 BUY, 181 veto
-11:19:12 ORACLE   360 raccolti, 196 analizzati, 1 BUY, 192 veto
-11:18:50 ORACLE   360 raccolti, 200 analizzati, 1 BUY, 196 veto
-11:18:27 ORACLE   360 raccolti, 209 analizzati, 1 BUY, 205 veto
-11:18:05 ORACLE   360 raccolti, 200 analizzati, 1 BUY, 196 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
