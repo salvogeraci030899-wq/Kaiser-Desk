@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2027-01-01 19:24 UTC · in esecuzione da 39.9 giorni · 1461 run
+Aggiornato: 2027-01-01 19:29 UTC · in esecuzione da 39.9 giorni · 1461 run
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 859580 lanci noti, 102718 creatori; 449 Coin in fascia alta viste (298 creatori), 135 raddoppiate (78 creatori). Creatore trovato: tabella 315, richiesta esterna 0, sconosciuto 0.
+Memoria: 860043 lanci noti, 102775 creatori; 450 Coin in fascia alta viste (299 creatori), 135 raddoppiate (78 creatori). Creatore trovato: tabella 376, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -72,7 +72,7 @@ Richieste esterne per il creatore: nessuna ancora.
 | 1M-2M | 7 | 0 / 0 | 1 | -19.6% |
 | 2M+ | 0 | 0 / 0 | 0 | n/d |
 
-Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 12-29: 17 / 14; 12-30: 12 / 11; 12-31: 13 / 8; 01-01: 9 / 5.
+Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 12-29: 17 / 14; 12-30: 12 / 11; 12-31: 13 / 8; 01-01: 10 / 5.
 
 ## Uscite per motivo
 | Motivo | Trade | P&L SOL |
@@ -107,6 +107,20 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+19:29:14 ORACLE   360 raccolti, 232 analizzati, 0 BUY, 228 veto
+19:28:52 ORACLE   360 raccolti, 256 analizzati, 0 BUY, 252 veto
+19:28:30 ORACLE   360 raccolti, 249 analizzati, 0 BUY, 245 veto
+19:28:08 ORACLE   360 raccolti, 195 analizzati, 0 BUY, 191 veto
+19:27:46 ORACLE   360 raccolti, 191 analizzati, 0 BUY, 187 veto
+19:27:23 ORACLE   360 raccolti, 174 analizzati, 0 BUY, 170 veto
+19:27:01 ORACLE   360 raccolti, 175 analizzati, 0 BUY, 171 veto
+19:26:39 ORACLE   360 raccolti, 195 analizzati, 0 BUY, 190 veto
+19:26:16 ORACLE   360 raccolti, 170 analizzati, 0 BUY, 165 veto
+19:25:54 ORACLE   360 raccolti, 163 analizzati, 0 BUY, 158 veto
+19:25:32 ORACLE   360 raccolti, 171 analizzati, 0 BUY, 166 veto
+19:25:10 ORACLE   360 raccolti, 179 analizzati, 0 BUY, 174 veto
+19:24:47 ORACLE   360 raccolti, 186 analizzati, 0 BUY, 182 veto
+19:24:25 ORACLE   360 raccolti, 222 analizzati, 0 BUY, 218 veto
 19:24:02 ORACLE   360 raccolti, 210 analizzati, 0 BUY, 206 veto
 19:23:40 ORACLE   360 raccolti, 214 analizzati, 0 BUY, 210 veto
 19:23:18 ORACLE   360 raccolti, 221 analizzati, 0 BUY, 217 veto
@@ -133,20 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 19:15:50 ORACLE   360 raccolti, 194 analizzati, 0 BUY, 190 veto
 19:15:34 ORACLE   360 raccolti, 212 analizzati, 0 BUY, 208 veto
 19:15:16 ORACLE   360 raccolti, 211 analizzati, 0 BUY, 207 veto
-19:14:39 ORACLE   360 raccolti, 177 analizzati, 0 BUY, 173 veto
-19:14:10 ORACLE   360 raccolti, 190 analizzati, 0 BUY, 186 veto
-19:13:45 ORACLE   360 raccolti, 151 analizzati, 0 BUY, 147 veto
-19:13:31 ORACLE   360 raccolti, 146 analizzati, 0 BUY, 142 veto
-19:13:25 SCOUT    gecko nuovi: HTTP 429 (riuso l'ultimo elenco)
-19:13:14 ORACLE   360 raccolti, 172 analizzati, 0 BUY, 168 veto
-19:12:41 ORACLE   360 raccolti, 173 analizzati, 0 BUY, 169 veto
-19:12:19 ORACLE   360 raccolti, 180 analizzati, 0 BUY, 176 veto
-19:11:56 ORACLE   360 raccolti, 190 analizzati, 0 BUY, 186 veto
-19:11:35 ORACLE   360 raccolti, 181 analizzati, 0 BUY, 177 veto
-19:11:12 ORACLE   360 raccolti, 160 analizzati, 0 BUY, 156 veto
-19:10:49 ORACLE   360 raccolti, 139 analizzati, 0 BUY, 135 veto
-19:10:27 ORACLE   360 raccolti, 163 analizzati, 0 BUY, 159 veto
-19:10:05 ORACLE   360 raccolti, 161 analizzati, 0 BUY, 157 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
