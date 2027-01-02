@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2027-01-02 03:27 UTC · in esecuzione da 40.2 giorni · 1471 run
+Aggiornato: 2027-01-02 03:32 UTC · in esecuzione da 40.2 giorni · 1471 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2027-01-02 03:27 UTC · in esecuzione da 40.2 giorni · 1471 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.03) |
+| P&L realizzato | -0.0870 SOL (~$-5.04) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 877590 lanci noti, 103314 creatori; 450 Coin in fascia alta viste (299 creatori), 135 raddoppiate (78 creatori). Creatore trovato: tabella 29, richiesta esterna 0, sconosciuto 0.
+Memoria: 877814 lanci noti, 103340 creatori; 451 Coin in fascia alta viste (300 creatori), 135 raddoppiate (78 creatori). Creatore trovato: tabella 45, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -72,7 +72,7 @@ Richieste esterne per il creatore: nessuna ancora.
 | 1M-2M | 7 | 0 / 0 | 1 | -19.6% |
 | 2M+ | 0 | 0 / 0 | 0 | n/d |
 
-Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 12-30: 12 / 11; 12-31: 13 / 8; 01-01: 10 / 5; 01-02: 3 / 3.
+Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, per giorno: 12-30: 12 / 11; 12-31: 13 / 8; 01-01: 10 / 5; 01-02: 4 / 3.
 
 ## Uscite per motivo
 | Motivo | Trade | P&L SOL |
@@ -107,6 +107,20 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+03:32:13 ORACLE   360 raccolti, 221 analizzati, 0 BUY, 219 veto
+03:31:51 ORACLE   360 raccolti, 226 analizzati, 0 BUY, 224 veto
+03:31:28 ORACLE   360 raccolti, 237 analizzati, 0 BUY, 236 veto
+03:31:06 ORACLE   360 raccolti, 243 analizzati, 0 BUY, 242 veto
+03:30:44 ORACLE   360 raccolti, 257 analizzati, 0 BUY, 256 veto
+03:30:22 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 261 veto
+03:30:00 ORACLE   360 raccolti, 262 analizzati, 0 BUY, 261 veto
+03:29:38 ORACLE   360 raccolti, 223 analizzati, 0 BUY, 222 veto
+03:29:17 ORACLE   360 raccolti, 207 analizzati, 0 BUY, 206 veto
+03:28:54 ORACLE   360 raccolti, 213 analizzati, 0 BUY, 212 veto
+03:28:33 ORACLE   360 raccolti, 202 analizzati, 0 BUY, 201 veto
+03:28:11 ORACLE   360 raccolti, 219 analizzati, 0 BUY, 218 veto
+03:27:49 ORACLE   360 raccolti, 220 analizzati, 0 BUY, 219 veto
+03:27:27 ORACLE   360 raccolti, 246 analizzati, 0 BUY, 245 veto
 03:27:05 ORACLE   360 raccolti, 231 analizzati, 0 BUY, 230 veto
 03:26:43 ORACLE   360 raccolti, 253 analizzati, 0 BUY, 252 veto
 03:26:21 ORACLE   360 raccolti, 243 analizzati, 0 BUY, 242 veto
@@ -133,20 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 03:19:05 ORACLE   360 raccolti, 204 analizzati, 0 BUY, 203 veto
 03:18:43 ORACLE   352 raccolti, 225 analizzati, 0 BUY, 224 veto
 03:18:20 ORACLE   337 raccolti, 211 analizzati, 0 BUY, 210 veto
-03:17:59 ORACLE   327 raccolti, 184 analizzati, 0 BUY, 183 veto
-03:17:37 ORACLE   267 raccolti, 161 analizzati, 0 BUY, 160 veto
-03:17:15 ORACLE   234 raccolti, 150 analizzati, 0 BUY, 149 veto
-03:16:54 ORACLE   219 raccolti, 150 analizzati, 0 BUY, 149 veto
-03:16:52 KAISER   parametri dall'app: scanSec 30→15, minScore 68→63, sizePct 5→2, maxPos 3→1, slippageBps 300→200, prioritySOL 0.0005→0.001, cooldownMin 10→5, sl 25→30, tp1 40→60, tp1Sell 50→100, timeStopMin 45→5, minLiq 40000→50000, minAgeMin 5→1, srcGmgnTrenches false→true, rugLiqDrop 45→30, realApprove true→false, maxMcap 50000000→2000000, gmgnInterval 1h→1m, maxAgeH 720→72, minTxH1 40→50, entryGapSec 60→120, semiAuto spento→avvisi e paper
-03:16:52 SCOUT    token giovani: collegato a RPC mainnet.helius-rpc.com
-03:16:52 KAISER   run #1471 · 0 posizioni · equity 5.9130 SOL · GMGN spenta (nessuna chiave) · Grok off
-03:16:52 CREATORI memoria: 877031 lanci, 103273 creatori, 450 Coin in fascia alta
-03:16:15 SCRIBE   fine run · trade 20 · win 30% · P&L -0.0870 SOL · equity 5.9130 SOL
-03:16:07 ORACLE   360 raccolti, 228 analizzati, 0 BUY, 227 veto
-03:15:45 ORACLE   360 raccolti, 218 analizzati, 0 BUY, 217 veto
-03:15:23 ORACLE   360 raccolti, 207 analizzati, 0 BUY, 206 veto
-03:15:01 ORACLE   360 raccolti, 226 analizzati, 0 BUY, 225 veto
-03:14:39 ORACLE   360 raccolti, 220 analizzati, 0 BUY, 219 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
