@@ -1,6 +1,6 @@
 # KAISER · report paper trading
 
-Aggiornato: 2027-01-02 07:33 UTC · in esecuzione da 40.4 giorni · 1476 run
+Aggiornato: 2027-01-02 07:38 UTC · in esecuzione da 40.4 giorni · 1476 run
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Aggiornato: 2027-01-02 07:33 UTC · in esecuzione da 40.4 giorni · 1476 run
 | Cassa | 5.9130 SOL |
 | Trade chiusi | 20 |
 | Win rate | 30% |
-| P&L realizzato | -0.0870 SOL (~$-5.00) |
+| P&L realizzato | -0.0870 SOL (~$-4.99) |
 | Media vincite / perdite | +24.6% / -15.6% |
 | Profit factor | 0.67 |
 | Circuit breaker | no |
@@ -63,7 +63,7 @@ Diagnosi dei prezzi: 4 trade chiusi con le letture registrate, 0 con almeno un c
 
 ## Coin di fascia alta e ricerca sui creatori
 Il Radar guarda le Coin da 500000 dollari di market cap in su. Per ognuna si risale al creatore e si registra la market cap: una Coin e' «raddoppiata» se supera il doppio della prima lettura in fascia. Il profilo del creatore compare nell'avviso.
-Memoria: 882780 lanci noti, 103456 creatori; 451 Coin in fascia alta viste (300 creatori), 135 raddoppiate (78 creatori). Creatore trovato: tabella 0, richiesta esterna 0, sconosciuto 0.
+Memoria: 883044 lanci noti, 103471 creatori; 451 Coin in fascia alta viste (300 creatori), 135 raddoppiate (78 creatori). Creatore trovato: tabella 0, richiesta esterna 0, sconosciuto 0.
 Richieste esterne per il creatore: nessuna ancora.
 
 | Fascia | Avvisi | Prendo / Scarto | Tuoi trade chiusi | Netto medio |
@@ -107,6 +107,21 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 
 ## Ultimi eventi
 ```
+07:38:31 ORACLE   360 raccolti, 216 analizzati, 0 BUY, 216 veto
+07:38:10 ORACLE   360 raccolti, 211 analizzati, 0 BUY, 211 veto
+07:37:49 ORACLE   360 raccolti, 208 analizzati, 0 BUY, 208 veto
+07:37:28 ORACLE   360 raccolti, 211 analizzati, 0 BUY, 211 veto
+07:37:07 ORACLE   360 raccolti, 216 analizzati, 0 BUY, 216 veto
+07:36:46 ORACLE   360 raccolti, 214 analizzati, 0 BUY, 214 veto
+07:36:25 ORACLE   360 raccolti, 212 analizzati, 0 BUY, 212 veto
+07:36:04 ORACLE   360 raccolti, 216 analizzati, 0 BUY, 216 veto
+07:35:42 ORACLE   360 raccolti, 221 analizzati, 0 BUY, 221 veto
+07:35:20 ORACLE   360 raccolti, 242 analizzati, 0 BUY, 242 veto
+07:34:59 ORACLE   360 raccolti, 237 analizzati, 0 BUY, 237 veto
+07:34:38 ORACLE   360 raccolti, 228 analizzati, 0 BUY, 228 veto
+07:34:17 ORACLE   360 raccolti, 227 analizzati, 0 BUY, 227 veto
+07:33:56 ORACLE   360 raccolti, 235 analizzati, 0 BUY, 235 veto
+07:33:34 ORACLE   360 raccolti, 233 analizzati, 0 BUY, 233 veto
 07:33:13 ORACLE   360 raccolti, 245 analizzati, 0 BUY, 245 veto
 07:32:52 ORACLE   360 raccolti, 236 analizzati, 0 BUY, 236 veto
 07:32:31 ORACLE   360 raccolti, 245 analizzati, 0 BUY, 245 veto
@@ -132,21 +147,6 @@ Coin di fascia alta viste (diverse) e con punteggio sufficiente per l'avviso, pe
 07:27:10 ORACLE   360 raccolti, 217 analizzati, 0 BUY, 217 veto
 07:26:48 ORACLE   360 raccolti, 190 analizzati, 0 BUY, 190 veto
 07:26:26 ORACLE   360 raccolti, 221 analizzati, 0 BUY, 221 veto
-07:26:05 ORACLE   360 raccolti, 208 analizzati, 0 BUY, 208 veto
-07:25:43 ORACLE   360 raccolti, 211 analizzati, 0 BUY, 211 veto
-07:25:22 ORACLE   360 raccolti, 203 analizzati, 0 BUY, 203 veto
-07:25:00 ORACLE   360 raccolti, 210 analizzati, 0 BUY, 210 veto
-07:24:39 ORACLE   360 raccolti, 201 analizzati, 0 BUY, 201 veto
-07:24:17 ORACLE   360 raccolti, 205 analizzati, 0 BUY, 205 veto
-07:23:56 ORACLE   360 raccolti, 207 analizzati, 0 BUY, 207 veto
-07:23:34 ORACLE   360 raccolti, 191 analizzati, 0 BUY, 191 veto
-07:23:13 ORACLE   360 raccolti, 192 analizzati, 0 BUY, 192 veto
-07:22:51 ORACLE   360 raccolti, 204 analizzati, 0 BUY, 204 veto
-07:22:30 ORACLE   360 raccolti, 184 analizzati, 0 BUY, 184 veto
-07:22:08 ORACLE   360 raccolti, 186 analizzati, 0 BUY, 186 veto
-07:21:47 ORACLE   360 raccolti, 180 analizzati, 0 BUY, 180 veto
-07:21:25 ORACLE   360 raccolti, 175 analizzati, 0 BUY, 175 veto
-07:21:03 ORACLE   360 raccolti, 187 analizzati, 0 BUY, 187 veto
 ```
 
 Regole attive: config.json su questo branch. Solo paper trading.
